@@ -1,0 +1,27 @@
+bc_dt_elem_i([ 0,7,0 ],'Shoppingcarteq1id',allownulls,no).
+bc_dt_elem_i([ 0,7,0 ],'Shoppingcarteq1date',allownulls,no).
+bc_dt_elem_i([ 0,7,0 ],'Customereq1id',allownulls,no).
+bc_dt_elem_i([ 0,7,0 ],'Customereq1name',readonly,yes).
+bc_dt_elem_i([ 0,7,0 ],'Customereq1name',allownulls,no).
+bc_dt_elem_i([ 0,7,0 ],'Customereq1address',readonly,yes).
+bc_dt_elem_i([ 0,7,0 ],'Customereq1address',allownulls,no).
+bc_dt_elem_i([ 0,7,0 ],'Customereq1phone',readonly,yes).
+bc_dt_elem_i([ 0,7,0 ],'Customereq1phone',allownulls,no).
+bc_dt_elem_i([ 0,7,0 ],'Countryeq1id',readonly,yes).
+bc_dt_elem_i([ 0,7,0 ],'Countryeq1id',allownulls,no).
+bc_dt_elem_i([ 0,7,0 ],'Countryeq1name',readonly,yes).
+bc_dt_elem_i([ 0,7,0 ],'Countryeq1name',allownulls,no).
+bc_dt_elem_i([ 0,7,0 ],'Shoppingcarteq1total',readonly,yes).
+bc_dt_elem_i([ 0,7,0 ],'Shoppingcarteq1deliverydate',readonly,yes).
+bc_dt_elem_i([ 0,7,[ 9,13 ] ],'Producteq1id',allownulls,no).
+bc_dt_elem_i([ 0,7,[ 9,13 ] ],'Producteq1name',readonly,yes).
+bc_dt_elem_i([ 0,7,[ 9,13 ] ],'Producteq1name',allownulls,no).
+bc_dt_elem_i([ 0,7,[ 9,13 ] ],'Producteq1price',readonly,yes).
+bc_dt_elem_i([ 0,7,[ 9,13 ] ],'Producteq1price',allownulls,no).
+bc_dt_elem_i([ 0,7,[ 9,13 ] ],'Categoryeq1id',readonly,yes).
+bc_dt_elem_i([ 0,7,[ 9,13 ] ],'Categoryeq1id',allownulls,no).
+bc_dt_elem_i([ 0,7,[ 9,13 ] ],'Categoryeq1name',readonly,yes).
+bc_dt_elem_i([ 0,7,[ 9,13 ] ],'Categoryeq1name',allownulls,no).
+bc_dt_elem_i([ 0,7,[ 9,13 ] ],'Shoppingcarteq1productqty',allownulls,no).
+bc_dt_elem_i([ 0,7,[ 9,13 ] ],'Shoppingcarteq1producttotal',readonly,yes).
+ 

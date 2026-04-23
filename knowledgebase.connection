@@ -1,0 +1,11 @@
+﻿<ConnectionInformation>
+	<DBName>GX_KB_EP8.ADCH_SHC_CMGI</DBName>
+	<IntegratedSecurity>True</IntegratedSecurity>
+	<ServerInstance>(LocalDB)\MSSQLLocalDB</ServerInstance>
+	<CreateDbInKbFolder>True</CreateDbInKbFolder>
+	<Directory>C:\KBs\EP8.ADCH_SHC_CMGI</Directory>
+	<DataFile>GX_KB_EP8.ADCH_SHC_CMGI.mdf</DataFile>
+	<LogFile>GX_KB_EP8.ADCH_SHC_CMGI_log.ldf</LogFile>
+	<HostName>SANTI_HDEZ24</HostName>
+	<DetachOnClose>False</DetachOnClose>
+</ConnectionInformation>

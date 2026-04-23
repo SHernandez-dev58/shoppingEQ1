@@ -1,0 +1,7 @@
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\al4_customerslist\bin\Release\net8.0\al4_customerslist.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\al4_customerslist\obj\Release\net8.0\al4_customerslist.csproj.AssemblyReference.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\al4_customerslist\obj\Release\net8.0\al4_customerslist.GeneratedMSBuildEditorConfig.editorconfig
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\al4_customerslist\obj\Release\net8.0\al4_customerslist.csproj.CoreCompileInputs.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\al4_customerslist\obj\Release\net8.0\al4_customerslist.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\al4_customerslist\obj\Release\net8.0\refint\al4_customerslist.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\al4_customerslist\obj\Release\net8.0\ref\al4_customerslist.dll

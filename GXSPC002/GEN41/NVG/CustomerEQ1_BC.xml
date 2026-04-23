@@ -1,0 +1,164 @@
+
+<ObjectSpec>
+<SpecVersion>18_0_10-184260</SpecVersion>
+<Object>
+<ObjClsGuid>1db606f2-af09-4cf9-a3b5-b481519d28f6</ObjClsGuid>
+<ObjCls>0</ObjCls>
+<ObjId>4</ObjId>
+<ObjName>CustomerEQ1_BC</ObjName>
+<ObjDesc>Customer EQ1</ObjDesc>
+<ObjPgmName>CustomerEQ1_BC</ObjPgmName>
+<ObjClsName>Transaction</ObjClsName></Object>
+<Result>genreq</Result>
+<Warnings></Warnings>
+<Errors></Errors>
+<Generator>
+<GenId>41</GenId>
+<GenName>Default (.NET)</GenName></Generator>
+<FormClass>HTML</FormClass>
+<Parameters></Parameters>
+<Levels>
+<Level>
+<LevelType>Trn</LevelType>
+<LevelNumber>4</LevelNumber>
+<BaseTable>
+<Table>
+<TableId>4</TableId>
+<TableName>CustomerEQ1</TableName>
+<Description>Customer EQ1</Description></Table></BaseTable>
+<NavigationTree>
+<Table>
+<TableId>4</TableId>
+<TableName>CustomerEQ1</TableName>
+<Description>Customer EQ1</Description>
+<Updated>Yes</Updated>
+<RecordsToRead>many</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CustomerEQ1Id</AttriName>
+<Description>Customer EQ1 Id</Description></Attribute></KeyAttributes>
+<Tables>
+<Table>
+<TableId>2</TableId>
+<TableName>CountryEQ1</TableName>
+<Description>Country EQ1</Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>3</AttriId>
+<AttriName>CountryEQ1Id</AttriName>
+<Description>Country EQ1 Id</Description></Attribute></KeyAttributes>
+<Tables></Tables></Table></Tables></Table></NavigationTree>
+<Formulas>
+<VerticalFormulas></VerticalFormulas>
+<AggSelFormulas></AggSelFormulas></Formulas>
+<DynamicLoads></DynamicLoads>
+<Rules>
+<ActionType>BusinessRule</ActionType>
+<CALL>
+<Object>
+<ObjClsGuid>84a12160-f59b-4ad7-a683-ea4481ac23e9</ObjClsGuid>
+<ObjCls>1</ObjCls>
+<ObjId>16</ObjId>
+<ObjName>PAddPointCard</ObjName>
+<ObjPgmName>PAddPointCard</ObjPgmName>
+<ObjClsName>Procedure</ObjClsName></Object>
+<Expression>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CustomerEQ1Id</AttriName>
+<Description>Customer EQ1 Id</Description></Attribute></Expression>
+<IF></IF></CALL></Rules>
+<AfterAttributeRules></AfterAttributeRules>
+<AfterConfirmRules></AfterConfirmRules>
+<TablesToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>4</TableId>
+<TableName>CustomerEQ1</TableName>
+<Description>Customer EQ1</Description></Table>
+<TableAction>insert</TableAction>
+<AttrisToUpdate>
+<Attribute>
+<AttriId>16</AttriId>
+<AttriName>CustomerEQ1Name</AttriName>
+<Description>Customer EQ1 Name</Description></Attribute>
+<Attribute>
+<AttriId>17</AttriId>
+<AttriName>CustomerEQ1Address</AttriName>
+<Description>Customer EQ1 Address</Description></Attribute>
+<Attribute>
+<AttriId>18</AttriId>
+<AttriName>CustomerEQ1Email</AttriName>
+<Description>Customer EQ1 Email</Description></Attribute>
+<Attribute>
+<AttriId>19</AttriId>
+<AttriName>CustomerEQ1Phone</AttriName>
+<Description>Customer EQ1 Phone</Description></Attribute>
+<Attribute>
+<AttriId>3</AttriId>
+<AttriName>CountryEQ1Id</AttriName>
+<Description>Country EQ1 Id</Description></Attribute></AttrisToUpdate></TableToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>4</TableId>
+<TableName>CustomerEQ1</TableName>
+<Description>Customer EQ1</Description></Table>
+<TableAction>update</TableAction>
+<AttrisToUpdate>
+<Attribute>
+<AttriId>16</AttriId>
+<AttriName>CustomerEQ1Name</AttriName>
+<Description>Customer EQ1 Name</Description></Attribute>
+<Attribute>
+<AttriId>17</AttriId>
+<AttriName>CustomerEQ1Address</AttriName>
+<Description>Customer EQ1 Address</Description></Attribute>
+<Attribute>
+<AttriId>18</AttriId>
+<AttriName>CustomerEQ1Email</AttriName>
+<Description>Customer EQ1 Email</Description></Attribute>
+<Attribute>
+<AttriId>19</AttriId>
+<AttriName>CustomerEQ1Phone</AttriName>
+<Description>Customer EQ1 Phone</Description></Attribute>
+<Attribute>
+<AttriId>3</AttriId>
+<AttriName>CountryEQ1Id</AttriName>
+<Description>Country EQ1 Id</Description></Attribute></AttrisToUpdate></TableToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>4</TableId>
+<TableName>CustomerEQ1</TableName>
+<Description>Customer EQ1</Description></Table>
+<TableAction>delete</TableAction>
+<AttrisToUpdate></AttrisToUpdate></TableToUpdate></TablesToUpdate>
+<AfterInsertRules></AfterInsertRules>
+<AfterUpdateRules></AfterUpdateRules>
+<AfterDeleteRules></AfterDeleteRules>
+<TablesToControlOnDelete>
+<Table>
+<TableId>10</TableId>
+<TableName>ShoppingCartEQ1</TableName>
+<Description>Shopping Cart EQ1</Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CustomerEQ1Id</AttriName>
+<Description>Customer EQ1 Id</Description></Attribute></KeyAttributes></Table>
+<Table>
+<TableId>3</TableId>
+<TableName>PointCardEQ1</TableName>
+<Description>Point Card EQ1</Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CustomerEQ1Id</AttriName>
+<Description>Customer EQ1 Id</Description></Attribute></KeyAttributes></Table></TablesToControlOnDelete>
+<Levels></Levels>
+<AfterTrnRules></AfterTrnRules>
+<AfterLevelRules></AfterLevelRules></Level></Levels>
+<Suggests></Suggests></ObjectSpec>

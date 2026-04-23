@@ -1,0 +1,7 @@
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wp_customersandcarts\bin\Release\net8.0\wp_customersandcarts.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wp_customersandcarts\obj\Release\net8.0\wp_customersandcarts.csproj.AssemblyReference.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wp_customersandcarts\obj\Release\net8.0\wp_customersandcarts.GeneratedMSBuildEditorConfig.editorconfig
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wp_customersandcarts\obj\Release\net8.0\wp_customersandcarts.csproj.CoreCompileInputs.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wp_customersandcarts\obj\Release\net8.0\wp_customersandcarts.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wp_customersandcarts\obj\Release\net8.0\refint\wp_customersandcarts.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wp_customersandcarts\obj\Release\net8.0\ref\wp_customersandcarts.dll

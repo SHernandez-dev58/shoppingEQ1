@@ -1,0 +1,7 @@
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wwsuppliereq1\bin\Release\net8.0\wwsuppliereq1.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wwsuppliereq1\obj\Release\net8.0\wwsuppliereq1.csproj.AssemblyReference.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wwsuppliereq1\obj\Release\net8.0\wwsuppliereq1.GeneratedMSBuildEditorConfig.editorconfig
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wwsuppliereq1\obj\Release\net8.0\wwsuppliereq1.csproj.CoreCompileInputs.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wwsuppliereq1\obj\Release\net8.0\wwsuppliereq1.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wwsuppliereq1\obj\Release\net8.0\refint\wwsuppliereq1.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wwsuppliereq1\obj\Release\net8.0\ref\wwsuppliereq1.dll

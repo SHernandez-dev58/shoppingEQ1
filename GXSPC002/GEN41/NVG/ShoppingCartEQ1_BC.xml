@@ -1,0 +1,887 @@
+
+<ObjectSpec>
+<SpecVersion>18_0_10-184260</SpecVersion>
+<Object>
+<ObjClsGuid>1db606f2-af09-4cf9-a3b5-b481519d28f6</ObjClsGuid>
+<ObjCls>0</ObjCls>
+<ObjId>7</ObjId>
+<ObjName>ShoppingCartEQ1_BC</ObjName>
+<ObjDesc>Shopping Cart EQ1</ObjDesc>
+<ObjPgmName>ShoppingCartEQ1_BC</ObjPgmName>
+<ObjClsName>Transaction</ObjClsName></Object>
+<Result>genreq</Result>
+<Warnings></Warnings>
+<Errors></Errors>
+<Generator>
+<GenId>41</GenId>
+<GenName>Default (.NET)</GenName></Generator>
+<FormClass>HTML</FormClass>
+<Parameters></Parameters>
+<Levels>
+<Level>
+<LevelType>Trn</LevelType>
+<LevelNumber>10</LevelNumber>
+<BaseTable>
+<Table>
+<TableId>10</TableId>
+<TableName>ShoppingCartEQ1</TableName>
+<Description>Shopping Cart EQ1</Description></Table></BaseTable>
+<StandAloneRules>
+<Action>
+<ActionType>Formula</ActionType>
+<FormulaName>
+<Variable>
+<VarId>GxBScreen</VarId>
+<VarName>&amp;Gxbscreen</VarName></Variable></FormulaName>
+<FormulaExpression>
+<Token>0</Token></FormulaExpression></Action></StandAloneRules>
+<BaseTableRule>
+<Action>
+<ActionType>ReadBaseTable</ActionType>
+<Table>
+<TableId>10</TableId>
+<TableName>ShoppingCartEQ1</TableName>
+<Description>Shopping Cart EQ1</Description></Table>
+<JoinConditions>
+<Table>
+<TableId>10</TableId>
+<TableName>ShoppingCartEQ1</TableName>
+<Description>Shopping Cart EQ1</Description></Table>
+<JoinCondition>
+<AttributeTo>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute></AttributeTo>
+<Table></Table>
+<AttributeFrom>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute></AttributeFrom></JoinCondition></JoinConditions>
+<Into>
+<Attribute>
+<AttriId>36</AttriId>
+<AttriName>ShoppingCartEQ1Date</AttriName>
+<Description>Shopping Cart EQ1 Date</Description></Attribute>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CustomerEQ1Id</AttriName>
+<Description>Customer EQ1 Id</Description></Attribute></Into></Action></BaseTableRule>
+<StandAloneWithModeRules>
+<Action>
+<ActionType>Formula</ActionType>
+<FormulaName>
+<Attribute>
+<AttriId>36</AttriId>
+<AttriName>ShoppingCartEQ1Date</AttriName>
+<Description>Shopping Cart EQ1 Date</Description></Attribute></FormulaName>
+<FormulaExpression>
+<Token>today(</Token>
+<Token>)</Token>
+<Token>IF</Token>
+<Token>insert</Token>
+<Token>and</Token>
+<Token>null1(</Token>
+<Attribute>
+<AttriId>36</AttriId>
+<AttriName>ShoppingCartEQ1Date</AttriName>
+<Description>Shopping Cart EQ1 Date</Description></Attribute>
+<Token>)</Token>
+<Token>and</Token>
+<Variable>
+<VarId>GxBScreen</VarId>
+<VarName>&amp;Gxbscreen</VarName></Variable>
+<Token>=</Token>
+<Token>0</Token>
+<Token>;</Token></FormulaExpression></Action></StandAloneWithModeRules>
+<Rules>
+<Action>
+<ActionType>ReadTable</ActionType>
+<JoinType>Outer</JoinType>
+<Table>
+<TableId>10</TableId>
+<TableName>sum( ShoppingCartEQ1ProductTotal )  navigation</TableName>
+<Description>Shopping Cart EQ1</Description></Table>
+<JoinConditions>
+<Table>
+<TableId>10</TableId>
+<TableName>sum( ShoppingCartEQ1ProductTotal )  navigation</TableName>
+<Description>Shopping Cart EQ1</Description></Table>
+<JoinCondition>
+<AttributeTo>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute></AttributeTo>
+<Table>
+<TableId>10</TableId>
+<TableName>ShoppingCartEQ1</TableName>
+<Description>Shopping Cart EQ1</Description></Table>
+<AttributeFrom>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute></AttributeFrom></JoinCondition></JoinConditions>
+<Into>
+<Token>sum(</Token>
+<Sp></Sp>
+<Attribute>
+<AttriId>43</AttriId>
+<AttriName>ShoppingCartEQ1ProductTotal</AttriName>
+<Description>Shopping Cart EQ1 Product Total</Description></Attribute>
+<Token>)</Token></Into></Action>
+<Action>
+<ActionType>Formula</ActionType>
+<FormulaName>
+<Attribute>
+<AttriId>37</AttriId>
+<AttriName>ShoppingCartEQ1Total</AttriName>
+<Description>Shopping Cart EQ1 Total</Description></Attribute></FormulaName>
+<FormulaExpression>
+<Token>sum(</Token>
+<Sp></Sp>
+<Attribute>
+<AttriId>43</AttriId>
+<AttriName>ShoppingCartEQ1ProductTotal</AttriName>
+<Description>Shopping Cart EQ1 Product Total</Description></Attribute>
+<Token>)</Token>
+<Token>;</Token></FormulaExpression></Action>
+<Action>
+<ActionType>VerticalFormulas</ActionType>
+<VerticalFormulasToCalc>
+<Attribute>
+<AttriId>37</AttriId>
+<AttriName>ShoppingCartEQ1Total</AttriName>
+<Description>Shopping Cart EQ1 Total</Description></Attribute></VerticalFormulasToCalc></Action>
+<Action>
+<ActionType>ReadTable</ActionType>
+<Table>
+<TableId>4</TableId>
+<TableName>CustomerEQ1</TableName>
+<Description>Customer EQ1</Description></Table>
+<JoinConditions>
+<Table>
+<TableId>4</TableId>
+<TableName>CustomerEQ1</TableName>
+<Description>Customer EQ1</Description></Table>
+<JoinCondition>
+<AttributeTo>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CustomerEQ1Id</AttriName>
+<Description>Customer EQ1 Id</Description></Attribute></AttributeTo>
+<Table>
+<TableId>10</TableId>
+<TableName>ShoppingCartEQ1</TableName>
+<Description>Shopping Cart EQ1</Description></Table>
+<AttributeFrom>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CustomerEQ1Id</AttriName>
+<Description>Customer EQ1 Id</Description></Attribute></AttributeFrom></JoinCondition></JoinConditions>
+<Into>
+<Attribute>
+<AttriId>16</AttriId>
+<AttriName>CustomerEQ1Name</AttriName>
+<Description>Customer EQ1 Name</Description></Attribute>
+<Attribute>
+<AttriId>17</AttriId>
+<AttriName>CustomerEQ1Address</AttriName>
+<Description>Customer EQ1 Address</Description></Attribute>
+<Attribute>
+<AttriId>19</AttriId>
+<AttriName>CustomerEQ1Phone</AttriName>
+<Description>Customer EQ1 Phone</Description></Attribute>
+<Attribute>
+<AttriId>3</AttriId>
+<AttriName>CountryEQ1Id</AttriName>
+<Description>Country EQ1 Id</Description></Attribute></Into></Action>
+<Action>
+<ActionType>ReadTable</ActionType>
+<Table>
+<TableId>2</TableId>
+<TableName>CountryEQ1</TableName>
+<Description>Country EQ1</Description></Table>
+<JoinConditions>
+<Table>
+<TableId>2</TableId>
+<TableName>CountryEQ1</TableName>
+<Description>Country EQ1</Description></Table>
+<JoinCondition>
+<AttributeTo>
+<Attribute>
+<AttriId>3</AttriId>
+<AttriName>CountryEQ1Id</AttriName>
+<Description>Country EQ1 Id</Description></Attribute></AttributeTo>
+<Table>
+<TableId>4</TableId>
+<TableName>CustomerEQ1</TableName>
+<Description>Customer EQ1</Description></Table>
+<AttributeFrom>
+<Attribute>
+<AttriId>3</AttriId>
+<AttriName>CountryEQ1Id</AttriName>
+<Description>Country EQ1 Id</Description></Attribute></AttributeFrom></JoinCondition></JoinConditions>
+<Into>
+<Attribute>
+<AttriId>4</AttriId>
+<AttriName>CountryEQ1Name</AttriName>
+<Description>Country EQ1 Name</Description></Attribute></Into></Action>
+<Action>
+<ActionType>BusinessRule</ActionType>
+<RuleType>ErrorRule</RuleType>
+<Expression>
+<Token>&quot;Campo Shopping Cart EQ1 Date fuera de rango&quot;</Token>
+<Token>,</Token>
+<Sp></Sp>
+<Token>OutOfRange</Token></Expression>
+<Condition>
+<Token>not</Token>
+<Token>(</Token>
+<Sp></Sp>
+<Attribute>
+<AttriId>36</AttriId>
+<AttriName>ShoppingCartEQ1Date</AttriName>
+<Description>Shopping Cart EQ1 Date</Description></Attribute>
+<Token>.</Token>
+<Token>isempty(</Token>
+<Token>)</Token>
+<Sp></Sp>
+<Token>or</Token>
+<Sp></Sp>
+<Attribute>
+<AttriId>36</AttriId>
+<AttriName>ShoppingCartEQ1Date</AttriName>
+<Description>Shopping Cart EQ1 Date</Description></Attribute>
+<Sp></Sp>
+<Token>&gt;=</Token>
+<Sp></Sp>
+<Token>ymdtod(</Token>
+<Sp></Sp>
+<Token>1753</Token>
+<Token>,</Token>
+<Sp></Sp>
+<Token>01</Token>
+<Token>,</Token>
+<Sp></Sp>
+<Token>01</Token>
+<Token>)</Token>
+<Token>)</Token></Condition></Action>
+<Action>
+<ActionType>Formula</ActionType>
+<FormulaName>
+<Attribute>
+<AttriId>38</AttriId>
+<AttriName>ShoppingCartEQ1DeliveryDate</AttriName>
+<Description>Shopping Cart EQ1 Delivery Date</Description></Attribute></FormulaName>
+<FormulaExpression>
+<Attribute>
+<AttriId>36</AttriId>
+<AttriName>ShoppingCartEQ1Date</AttriName>
+<Description>Shopping Cart EQ1 Date</Description></Attribute>
+<Token>+</Token>
+<Token>5</Token></FormulaExpression></Action></Rules>
+<BeforeConfirmRules></BeforeConfirmRules>
+<AfterConfirmRules></AfterConfirmRules>
+<TablesToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>10</TableId>
+<TableName>ShoppingCartEQ1</TableName>
+<Description>Shopping Cart EQ1</Description></Table>
+<TableAction>insert</TableAction>
+<AttrisToUpdate>
+<Attribute>
+<AttriId>36</AttriId>
+<AttriName>ShoppingCartEQ1Date</AttriName>
+<Description>Shopping Cart EQ1 Date</Description></Attribute>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CustomerEQ1Id</AttriName>
+<Description>Customer EQ1 Id</Description></Attribute></AttrisToUpdate></TableToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>10</TableId>
+<TableName>ShoppingCartEQ1</TableName>
+<Description>Shopping Cart EQ1</Description></Table>
+<TableAction>update</TableAction>
+<AttrisToUpdate>
+<Attribute>
+<AttriId>36</AttriId>
+<AttriName>ShoppingCartEQ1Date</AttriName>
+<Description>Shopping Cart EQ1 Date</Description></Attribute>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CustomerEQ1Id</AttriName>
+<Description>Customer EQ1 Id</Description></Attribute></AttrisToUpdate></TableToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>10</TableId>
+<TableName>ShoppingCartEQ1</TableName>
+<Description>Shopping Cart EQ1</Description></Table>
+<TableAction>delete</TableAction>
+<AttrisToUpdate></AttrisToUpdate></TableToUpdate></TablesToUpdate>
+<BeforeInsertRules></BeforeInsertRules>
+<AfterInsertRules></AfterInsertRules>
+<BeforeUpdateRules></BeforeUpdateRules>
+<AfterUpdateRules></AfterUpdateRules>
+<BeforeDeleteRules>
+<After>bdelete</After>
+<Action>
+<ActionType>BusinessRule</ActionType>
+<RuleType>ErrorRule</RuleType>
+<Expression>
+<Token>'No se puede eliminar carrito del dia'</Token></Expression>
+<Condition>
+<Attribute>
+<AttriId>36</AttriId>
+<AttriName>ShoppingCartEQ1Date</AttriName>
+<Description>Shopping Cart EQ1 Date</Description></Attribute>
+<Sp></Sp>
+<Token>=</Token>
+<Sp></Sp>
+<Token>today(</Token>
+<Token>)</Token></Condition></Action></BeforeDeleteRules>
+<AfterDeleteRules></AfterDeleteRules>
+<AfterDisplayRules></AfterDisplayRules>
+<TablesToControlOnDelete></TablesToControlOnDelete>
+<Levels>
+<Level>
+<LevelType>Trn</LevelType>
+<LevelNumber>11</LevelNumber>
+<BaseTable>
+<Table>
+<TableId>11</TableId>
+<TableName>ShoppingCartEQ1ProductEQ1</TableName>
+<Description>Product EQ1</Description></Table></BaseTable>
+<StandAloneRules></StandAloneRules>
+<BaseTableRule>
+<Action>
+<ActionType>ReadBaseTable</ActionType>
+<Table>
+<TableId>11</TableId>
+<TableName>ShoppingCartEQ1ProductEQ1</TableName>
+<Description>Product EQ1</Description></Table>
+<JoinConditions>
+<Table>
+<TableId>11</TableId>
+<TableName>ShoppingCartEQ1ProductEQ1</TableName>
+<Description>Product EQ1</Description></Table>
+<JoinCondition>
+<AttributeTo>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute></AttributeTo>
+<Table></Table>
+<AttributeFrom>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute></AttributeFrom></JoinCondition>
+<JoinCondition>
+<AttributeTo>
+<Attribute>
+<AttriId>9</AttriId>
+<AttriName>ProductEQ1Id</AttriName>
+<Description>Product EQ1 Id</Description></Attribute></AttributeTo>
+<Table></Table>
+<AttributeFrom>
+<Attribute>
+<AttriId>9</AttriId>
+<AttriName>ProductEQ1Id</AttriName>
+<Description>Product EQ1 Id</Description></Attribute></AttributeFrom></JoinCondition></JoinConditions>
+<Into>
+<Attribute>
+<AttriId>46</AttriId>
+<AttriName>ShoppingCartEQ1ProductQty</AttriName>
+<Description>Shopping Cart EQ1 Product Qty</Description></Attribute></Into></Action></BaseTableRule>
+<StandAloneWithModeRules></StandAloneWithModeRules>
+<Rules>
+<Action>
+<ActionType>ReadTable</ActionType>
+<Table>
+<TableId>7</TableId>
+<TableName>ProductEQ1</TableName>
+<Description></Description></Table>
+<JoinConditions>
+<Table>
+<TableId>7</TableId>
+<TableName>ProductEQ1</TableName>
+<Description></Description></Table>
+<JoinCondition>
+<AttributeTo>
+<Attribute>
+<AttriId>9</AttriId>
+<AttriName>ProductEQ1Id</AttriName>
+<Description>Product EQ1 Id</Description></Attribute></AttributeTo>
+<Table>
+<TableId>11</TableId>
+<TableName>ShoppingCartEQ1ProductEQ1</TableName>
+<Description>Product EQ1</Description></Table>
+<AttributeFrom>
+<Attribute>
+<AttriId>9</AttriId>
+<AttriName>ProductEQ1Id</AttriName>
+<Description>Product EQ1 Id</Description></Attribute></AttributeFrom></JoinCondition></JoinConditions>
+<Into>
+<Attribute>
+<AttriId>11</AttriId>
+<AttriName>ProductEQ1Name</AttriName>
+<Description>Product EQ1 Name</Description></Attribute>
+<Attribute>
+<AttriId>29</AttriId>
+<AttriName>ProductEQ1Price</AttriName>
+<Description>Product EQ1 Price</Description></Attribute>
+<Attribute>
+<AttriId>1</AttriId>
+<AttriName>CategoryEQ1Id</AttriName>
+<Description>Category EQ1 Id</Description></Attribute></Into></Action>
+<Action>
+<ActionType>ReadTable</ActionType>
+<Table>
+<TableId>1</TableId>
+<TableName>CategoryEQ1</TableName>
+<Description>Category EQ1</Description></Table>
+<JoinConditions>
+<Table>
+<TableId>1</TableId>
+<TableName>CategoryEQ1</TableName>
+<Description>Category EQ1</Description></Table>
+<JoinCondition>
+<AttributeTo>
+<Attribute>
+<AttriId>1</AttriId>
+<AttriName>CategoryEQ1Id</AttriName>
+<Description>Category EQ1 Id</Description></Attribute></AttributeTo>
+<Table>
+<TableId>7</TableId>
+<TableName>ProductEQ1</TableName>
+<Description></Description></Table>
+<AttributeFrom>
+<Attribute>
+<AttriId>1</AttriId>
+<AttriName>CategoryEQ1Id</AttriName>
+<Description>Category EQ1 Id</Description></Attribute></AttributeFrom></JoinCondition></JoinConditions>
+<Into>
+<Attribute>
+<AttriId>2</AttriId>
+<AttriName>CategoryEQ1Name</AttriName>
+<Description>Category EQ1 Name</Description></Attribute></Into></Action>
+<Action>
+<ActionType>Formula</ActionType>
+<FormulaName>
+<Attribute>
+<AttriId>43</AttriId>
+<AttriName>ShoppingCartEQ1ProductTotal</AttriName>
+<Description>Shopping Cart EQ1 Product Total</Description></Attribute></FormulaName>
+<FormulaExpression>
+<Token>iif(</Token>
+<Attribute>
+<AttriId>2</AttriId>
+<AttriName>CategoryEQ1Name</AttriName>
+<Description>Category EQ1 Name</Description></Attribute>
+<Token>=</Token>
+<Token>'Joyeria'</Token>
+<Token>,</Token>
+<Attribute>
+<AttriId>29</AttriId>
+<AttriName>ProductEQ1Price</AttriName>
+<Description>Product EQ1 Price</Description></Attribute>
+<Token>*</Token>
+<Attribute>
+<AttriId>46</AttriId>
+<AttriName>ShoppingCartEQ1ProductQty</AttriName>
+<Description>Shopping Cart EQ1 Product Qty</Description></Attribute>
+<Token>*</Token>
+<Token>1.05</Token>
+<Token>,</Token>
+<Token>iif(</Token>
+<Attribute>
+<AttriId>2</AttriId>
+<AttriName>CategoryEQ1Name</AttriName>
+<Description>Category EQ1 Name</Description></Attribute>
+<Token>=</Token>
+<Token>'Entretenimiento'</Token>
+<Token>,</Token>
+<Attribute>
+<AttriId>29</AttriId>
+<AttriName>ProductEQ1Price</AttriName>
+<Description>Product EQ1 Price</Description></Attribute>
+<Token>*</Token>
+<Attribute>
+<AttriId>46</AttriId>
+<AttriName>ShoppingCartEQ1ProductQty</AttriName>
+<Description>Shopping Cart EQ1 Product Qty</Description></Attribute>
+<Token>*</Token>
+<Token>0.90</Token>
+<Token>,</Token>
+<Attribute>
+<AttriId>29</AttriId>
+<AttriName>ProductEQ1Price</AttriName>
+<Description>Product EQ1 Price</Description></Attribute>
+<Token>*</Token>
+<Attribute>
+<AttriId>46</AttriId>
+<AttriName>ShoppingCartEQ1ProductQty</AttriName>
+<Description>Shopping Cart EQ1 Product Qty</Description></Attribute>
+<Token>)</Token>
+<Token>)</Token>
+<Token>;</Token></FormulaExpression></Action>
+<Action>
+<ActionType>Formula</ActionType>
+<FormulaName>
+<Attribute>
+<AttriId>37</AttriId>
+<AttriName>ShoppingCartEQ1Total</AttriName>
+<Description>Shopping Cart EQ1 Total</Description></Attribute></FormulaName>
+<FormulaExpression>
+<Attribute>
+<AttriId>37</AttriId>
+<AttriName>ShoppingCartEQ1Total</AttriName>
+<Description>Shopping Cart EQ1 Total</Description></Attribute>
+<Token>.</Token>
+<Token>getoldvalue(</Token>
+<Token>)</Token>
+<Token>+</Token>
+<Attribute>
+<AttriId>43</AttriId>
+<AttriName>ShoppingCartEQ1ProductTotal</AttriName>
+<Description>Shopping Cart EQ1 Product Total</Description></Attribute>
+<Token>IF</Token>
+<Token>insert</Token>
+<Token>;</Token>
+<Attribute>
+<AttriId>37</AttriId>
+<AttriName>ShoppingCartEQ1Total</AttriName>
+<Description>Shopping Cart EQ1 Total</Description></Attribute>
+<Token>.</Token>
+<Token>getoldvalue(</Token>
+<Token>)</Token>
+<Token>+</Token>
+<Attribute>
+<AttriId>43</AttriId>
+<AttriName>ShoppingCartEQ1ProductTotal</AttriName>
+<Description>Shopping Cart EQ1 Product Total</Description></Attribute>
+<Token>-</Token>
+<Attribute>
+<AttriId>43</AttriId>
+<AttriName>ShoppingCartEQ1ProductTotal</AttriName>
+<Description>Shopping Cart EQ1 Product Total</Description></Attribute>
+<Token>.</Token>
+<Token>getoldvalue(</Token>
+<Token>)</Token>
+<Token>IF</Token>
+<Token>update</Token>
+<Token>;</Token>
+<Attribute>
+<AttriId>37</AttriId>
+<AttriName>ShoppingCartEQ1Total</AttriName>
+<Description>Shopping Cart EQ1 Total</Description></Attribute>
+<Token>.</Token>
+<Token>getoldvalue(</Token>
+<Token>)</Token>
+<Token>-</Token>
+<Attribute>
+<AttriId>43</AttriId>
+<AttriName>ShoppingCartEQ1ProductTotal</AttriName>
+<Description>Shopping Cart EQ1 Product Total</Description></Attribute>
+<Token>.</Token>
+<Token>getoldvalue(</Token>
+<Token>)</Token>
+<Token>IF</Token>
+<Token>delete</Token>
+<Token>;</Token></FormulaExpression></Action>
+<Action>
+<ActionType>Formula</ActionType>
+<FormulaName>
+<Token>sum(</Token>
+<Sp></Sp>
+<Attribute>
+<AttriId>43</AttriId>
+<AttriName>ShoppingCartEQ1ProductTotal</AttriName>
+<Description>Shopping Cart EQ1 Product Total</Description></Attribute>
+<Token>)</Token></FormulaName>
+<FormulaExpression>
+<Token>sum(</Token>
+<Sp></Sp>
+<Attribute>
+<AttriId>43</AttriId>
+<AttriName>ShoppingCartEQ1ProductTotal</AttriName>
+<Description>Shopping Cart EQ1 Product Total</Description></Attribute>
+<Token>)</Token>
+<Token>.</Token>
+<Token>getoldvalue(</Token>
+<Token>)</Token>
+<Token>+</Token>
+<Attribute>
+<AttriId>43</AttriId>
+<AttriName>ShoppingCartEQ1ProductTotal</AttriName>
+<Description>Shopping Cart EQ1 Product Total</Description></Attribute>
+<Token>IF</Token>
+<Token>insert</Token>
+<Token>;</Token>
+<Token>sum(</Token>
+<Sp></Sp>
+<Attribute>
+<AttriId>43</AttriId>
+<AttriName>ShoppingCartEQ1ProductTotal</AttriName>
+<Description>Shopping Cart EQ1 Product Total</Description></Attribute>
+<Token>)</Token>
+<Token>.</Token>
+<Token>getoldvalue(</Token>
+<Token>)</Token>
+<Token>+</Token>
+<Attribute>
+<AttriId>43</AttriId>
+<AttriName>ShoppingCartEQ1ProductTotal</AttriName>
+<Description>Shopping Cart EQ1 Product Total</Description></Attribute>
+<Token>-</Token>
+<Attribute>
+<AttriId>43</AttriId>
+<AttriName>ShoppingCartEQ1ProductTotal</AttriName>
+<Description>Shopping Cart EQ1 Product Total</Description></Attribute>
+<Token>.</Token>
+<Token>getoldvalue(</Token>
+<Token>)</Token>
+<Token>IF</Token>
+<Token>update</Token>
+<Token>;</Token>
+<Token>sum(</Token>
+<Sp></Sp>
+<Attribute>
+<AttriId>43</AttriId>
+<AttriName>ShoppingCartEQ1ProductTotal</AttriName>
+<Description>Shopping Cart EQ1 Product Total</Description></Attribute>
+<Token>)</Token>
+<Token>.</Token>
+<Token>getoldvalue(</Token>
+<Token>)</Token>
+<Token>-</Token>
+<Attribute>
+<AttriId>43</AttriId>
+<AttriName>ShoppingCartEQ1ProductTotal</AttriName>
+<Description>Shopping Cart EQ1 Product Total</Description></Attribute>
+<Token>.</Token>
+<Token>getoldvalue(</Token>
+<Token>)</Token>
+<Token>IF</Token>
+<Token>delete</Token>
+<Token>;</Token></FormulaExpression></Action>
+<Action>
+<ActionType>Formula</ActionType>
+<FormulaName>
+<Attribute>
+<AttriId>37</AttriId>
+<AttriName>ShoppingCartEQ1Total</AttriName>
+<Description>Shopping Cart EQ1 Total</Description></Attribute></FormulaName>
+<FormulaExpression>
+<Token>sum(</Token>
+<Sp></Sp>
+<Attribute>
+<AttriId>43</AttriId>
+<AttriName>ShoppingCartEQ1ProductTotal</AttriName>
+<Description>Shopping Cart EQ1 Product Total</Description></Attribute>
+<Token>)</Token>
+<Token>;</Token></FormulaExpression></Action></Rules>
+<BeforeConfirmRules></BeforeConfirmRules>
+<AfterConfirmRules></AfterConfirmRules>
+<TablesToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>11</TableId>
+<TableName>ShoppingCartEQ1ProductEQ1</TableName>
+<Description>Product EQ1</Description></Table>
+<TableAction>insert</TableAction>
+<AttrisToUpdate>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute>
+<Attribute>
+<AttriId>46</AttriId>
+<AttriName>ShoppingCartEQ1ProductQty</AttriName>
+<Description>Shopping Cart EQ1 Product Qty</Description></Attribute>
+<Attribute>
+<AttriId>9</AttriId>
+<AttriName>ProductEQ1Id</AttriName>
+<Description>Product EQ1 Id</Description></Attribute></AttrisToUpdate></TableToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>11</TableId>
+<TableName>ShoppingCartEQ1ProductEQ1</TableName>
+<Description>Product EQ1</Description></Table>
+<TableAction>update</TableAction>
+<AttrisToUpdate>
+<Attribute>
+<AttriId>46</AttriId>
+<AttriName>ShoppingCartEQ1ProductQty</AttriName>
+<Description>Shopping Cart EQ1 Product Qty</Description></Attribute></AttrisToUpdate></TableToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>11</TableId>
+<TableName>ShoppingCartEQ1ProductEQ1</TableName>
+<Description>Product EQ1</Description></Table>
+<TableAction>delete</TableAction>
+<AttrisToUpdate></AttrisToUpdate></TableToUpdate></TablesToUpdate>
+<BeforeInsertRules></BeforeInsertRules>
+<AfterInsertRules></AfterInsertRules>
+<BeforeUpdateRules></BeforeUpdateRules>
+<AfterUpdateRules></AfterUpdateRules>
+<BeforeDeleteRules></BeforeDeleteRules>
+<AfterDeleteRules></AfterDeleteRules>
+<AfterDisplayRules></AfterDisplayRules>
+<TablesToControlOnDelete></TablesToControlOnDelete>
+<Levels></Levels>
+<AfterLevelRules>
+<After>level</After>
+<Action>
+<ActionType>ReadTable</ActionType>
+<JoinType>Outer</JoinType>
+<Table>
+<TableId>10</TableId>
+<TableName>sum( ShoppingCartEQ1ProductTotal )  navigation</TableName>
+<Description>Shopping Cart EQ1</Description></Table>
+<JoinConditions>
+<Table>
+<TableId>10</TableId>
+<TableName>sum( ShoppingCartEQ1ProductTotal )  navigation</TableName>
+<Description>Shopping Cart EQ1</Description></Table>
+<JoinCondition>
+<AttributeTo>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute></AttributeTo>
+<Table>
+<TableId>10</TableId>
+<TableName>ShoppingCartEQ1</TableName>
+<Description>Shopping Cart EQ1</Description></Table>
+<AttributeFrom>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute></AttributeFrom></JoinCondition></JoinConditions>
+<Into>
+<Token>sum(</Token>
+<Sp></Sp>
+<Attribute>
+<AttriId>43</AttriId>
+<AttriName>ShoppingCartEQ1ProductTotal</AttriName>
+<Description>Shopping Cart EQ1 Product Total</Description></Attribute>
+<Token>)</Token></Into></Action></AfterLevelRules>
+<Formulas>
+<AggSelFormulas></AggSelFormulas></Formulas></Level></Levels>
+<BeforeTrnRules></BeforeTrnRules>
+<AfterTrnRules></AfterTrnRules>
+<AfterLevelRules></AfterLevelRules>
+<Formulas>
+<AggSelFormulas>
+<Formula>
+<FormulaAttri>
+<Attribute>
+<AttriId>37</AttriId>
+<AttriName>ShoppingCartEQ1Total</AttriName>
+<Description>Shopping Cart EQ1 Total</Description></Attribute></FormulaAttri>
+<FormulaType>aggsel</FormulaType>
+<FormulaExpression>
+<Token>SUM</Token>
+<Token>(</Token>
+<Sp></Sp>
+<Attribute>
+<AttriId>43</AttriId>
+<AttriName>ShoppingCartEQ1ProductTotal</AttriName>
+<Description>Shopping Cart EQ1 Product Total</Description></Attribute>
+<Token>)</Token></FormulaExpression>
+<FormulaGivenAttris>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute></FormulaGivenAttris>
+<FormulaGroupByAttris>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute></FormulaGroupByAttris>
+<FormulaIndex></FormulaIndex>
+<NavigationTree>
+<Table>
+<TableId>11</TableId>
+<TableName>ShoppingCartEQ1ProductEQ1</TableName>
+<Description>Product EQ1</Description>
+<RecordsToRead>many</RecordsToRead>
+<Tables>
+<Table>
+<TableId>7</TableId>
+<TableName>ProductEQ1</TableName>
+<Description></Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>9</AttriId>
+<AttriName>ProductEQ1Id</AttriName>
+<Description>Product EQ1 Id</Description></Attribute></KeyAttributes>
+<Tables>
+<Table>
+<TableId>1</TableId>
+<TableName>CategoryEQ1</TableName>
+<Description>Category EQ1</Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>1</AttriId>
+<AttriName>CategoryEQ1Id</AttriName>
+<Description>Category EQ1 Id</Description></Attribute></KeyAttributes>
+<Tables></Tables></Table></Tables></Table></Tables></Table></NavigationTree></Formula>
+<Formula>
+<FormulaAttri>
+<Token>sum(</Token>
+<Sp></Sp>
+<Attribute>
+<AttriId>43</AttriId>
+<AttriName>ShoppingCartEQ1ProductTotal</AttriName>
+<Description>Shopping Cart EQ1 Product Total</Description></Attribute>
+<Token>)</Token></FormulaAttri>
+<FormulaType>aggsel</FormulaType>
+<FormulaGivenAttris>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute></FormulaGivenAttris>
+<FormulaGroupByAttris>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute></FormulaGroupByAttris>
+<FormulaIndex>ISHOPPINGCARTEQ1</FormulaIndex>
+<NavigationTree>
+<Table>
+<TableId>11</TableId>
+<TableName>ShoppingCartEQ1ProductEQ1</TableName>
+<Description>Product EQ1</Description>
+<RecordsToRead>many</RecordsToRead>
+<Tables>
+<Table>
+<TableId>7</TableId>
+<TableName>ProductEQ1</TableName>
+<Description></Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>9</AttriId>
+<AttriName>ProductEQ1Id</AttriName>
+<Description>Product EQ1 Id</Description></Attribute></KeyAttributes>
+<Tables>
+<Table>
+<TableId>1</TableId>
+<TableName>CategoryEQ1</TableName>
+<Description>Category EQ1</Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>1</AttriId>
+<AttriName>CategoryEQ1Id</AttriName>
+<Description>Category EQ1 Id</Description></Attribute></KeyAttributes>
+<Tables></Tables></Table></Tables></Table></Tables></Table></NavigationTree></Formula></AggSelFormulas></Formulas></Level></Levels>
+<Suggests></Suggests></ObjectSpec>

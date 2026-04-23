@@ -1,0 +1,105 @@
+
+<ObjectSpec>
+<SpecVersion>18_0_10-184260</SpecVersion>
+<Object>
+<ObjClsGuid>c9584656-94b6-4ccd-890f-332d11fc2c25</ObjClsGuid>
+<ObjCls>13</ObjCls>
+<ObjId>27</ObjId>
+<ObjName>CustomerEQ1PointCardEQ1WC</ObjName>
+<ObjDesc>Customer EQ1 Point Card EQ1 WC</ObjDesc>
+<ObjPgmName>CustomerEQ1PointCardEQ1WC</ObjPgmName>
+<ObjClsName>Web Panel</ObjClsName></Object>
+<Result>genreq</Result>
+<Warnings></Warnings>
+<Errors></Errors>
+<Generator>
+<GenId>41</GenId>
+<GenName>Default (.NET)</GenName></Generator>
+<FormClass>HTML</FormClass>
+<Parameters>
+<Parameter>
+<IO>in</IO>
+<Variable>
+<VarId>Customereq1id</VarId>
+<VarName>&amp;CustomerEQ1Id</VarName></Variable></Parameter></Parameters>
+<StandAloneRules></StandAloneRules>
+<Event>
+<EventName>Start</EventName>
+<CALL>
+<Object>
+<ObjClsGuid>c9584656-94b6-4ccd-890f-332d11fc2c25</ObjClsGuid>
+<ObjCls>13</ObjCls>
+<ObjId>3</ObjId>
+<ObjName>General.Security.NotAuthorized</ObjName>
+<ObjPgmName>General.Security.NotAuthorized</ObjPgmName>
+<ObjClsName>Web Panel</ObjClsName></Object>
+<Expression>
+<Variable>
+<VarId>Pgmname</VarId>
+<VarName>&amp;Pgmname</VarName></Variable></Expression>
+<IF></IF></CALL></Event>
+<Event>
+<EventName>Grid.Load</EventName>
+<LoadMethod>Auto</LoadMethod>
+<ImplicitForEach>
+<LevelType>For First</LevelType>
+<LevelBeginRow>0</LevelBeginRow>
+<BaseTable>
+<Table>
+<TableId>3</TableId>
+<TableName>PointCardEQ1</TableName>
+<Description>Point Card EQ1</Description></Table></BaseTable>
+<Order>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CustomerEQ1Id</AttriName>
+<Description>Customer EQ1 Id</Description></Attribute></Order>
+<Condition></Condition>
+<IndexName>IPOINTCARDCUSTOMER</IndexName>
+<LevelOptions></LevelOptions>
+<Optimizations>
+<Optimization>
+<Type>ServerPaging</Type></Optimization></Optimizations>
+<OptimizedWhere>
+<StartFrom>
+<Condition>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CustomerEQ1Id</AttriName>
+<Description>Customer EQ1 Id</Description></Attribute>
+<Sp></Sp>
+<Token>=</Token>
+<Sp></Sp>
+<Variable>
+<VarId>Customereq1id</VarId>
+<VarName>&amp;CustomerEQ1Id</VarName></Variable></Condition></StartFrom>
+<LoopWhile>
+<Condition>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CustomerEQ1Id</AttriName>
+<Description>Customer EQ1 Id</Description></Attribute>
+<Sp></Sp>
+<Token>=</Token>
+<Sp></Sp>
+<Variable>
+<VarId>Customereq1id</VarId>
+<VarName>&amp;CustomerEQ1Id</VarName></Variable></Condition></LoopWhile></OptimizedWhere>
+<NonOptimizedWhere></NonOptimizedWhere>
+<NavigationTree>
+<Table>
+<TableId>3</TableId>
+<TableName>PointCardEQ1</TableName>
+<Description>Point Card EQ1</Description>
+<RecordsToRead>many</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>5</AttriId>
+<AttriName>PointCardEQ1Id</AttriName>
+<Description>Point Card EQ1 Id</Description></Attribute></KeyAttributes>
+<Tables></Tables></Table></NavigationTree>
+<TablesToUpdate></TablesToUpdate>
+<Formulas>
+<VerticalFormulas></VerticalFormulas>
+<AggSelFormulas></AggSelFormulas></Formulas></ImplicitForEach></Event>
+<Suggests></Suggests></ObjectSpec>

@@ -1,0 +1,7 @@
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wp_increaseprices\bin\Release\net8.0\wp_increaseprices.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wp_increaseprices\obj\Release\net8.0\wp_increaseprices.csproj.AssemblyReference.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wp_increaseprices\obj\Release\net8.0\wp_increaseprices.GeneratedMSBuildEditorConfig.editorconfig
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wp_increaseprices\obj\Release\net8.0\wp_increaseprices.csproj.CoreCompileInputs.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wp_increaseprices\obj\Release\net8.0\wp_increaseprices.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wp_increaseprices\obj\Release\net8.0\refint\wp_increaseprices.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wp_increaseprices\obj\Release\net8.0\ref\wp_increaseprices.dll

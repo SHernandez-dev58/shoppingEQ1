@@ -1,0 +1,245 @@
+
+<ObjectSpec>
+<SpecVersion>18_0_10-184260</SpecVersion>
+<Object>
+<ObjClsGuid>84a12160-f59b-4ad7-a683-ea4481ac23e9</ObjClsGuid>
+<ObjCls>1</ObjCls>
+<ObjId>20</ObjId>
+<ObjName>L4_CustomersList</ObjName>
+<ObjDesc>L4_Customers List</ObjDesc>
+<ObjPgmName>L4_CustomersList</ObjPgmName>
+<ObjClsName>Procedure</ObjClsName></Object>
+<Result>genreq</Result>
+<Warnings></Warnings>
+<Errors></Errors>
+<OutputDevices>
+<Device>File</Device></OutputDevices>
+<Main>Yes</Main>
+<CallProtocol>HTTP</CallProtocol>
+<Generator>
+<GenId>41</GenId>
+<GenName>Default (.NET)</GenName></Generator>
+<FormClass>Graphic</FormClass>
+<Parameters>
+<Parameter>
+<IO>in</IO>
+<Variable>
+<VarId>Fromdate</VarId>
+<VarName>&amp;FromDate</VarName></Variable></Parameter>
+<Parameter>
+<IO>in</IO>
+<Variable>
+<VarId>Todate</VarId>
+<VarName>&amp;ToDate</VarName></Variable></Parameter></Parameters>
+<Levels>
+<Level>
+<LevelNumber>2</LevelNumber>
+<Optimizations></Optimizations>
+<LevelType>For Each</LevelType>
+<LevelBeginRow>3</LevelBeginRow>
+<BaseTable>
+<Table>
+<TableId>4</TableId>
+<TableName>CustomerEQ1</TableName>
+<Description>Customer EQ1</Description></Table></BaseTable>
+<Order>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CustomerEQ1Id</AttriName>
+<Description>Customer EQ1 Id</Description></Attribute></Order>
+<Condition></Condition>
+<IndexName>ICUSTOMEREQ1</IndexName>
+<LevelOptions></LevelOptions>
+<OptimizedWhere>
+<StartFrom>
+<Condition>
+<Token>FirstRecord</Token></Condition></StartFrom>
+<LoopWhile>
+<Condition>
+<Token>NotEndOfTable</Token></Condition></LoopWhile></OptimizedWhere>
+<NonOptimizedWhere></NonOptimizedWhere>
+<NavigationTree>
+<Table>
+<TableId>4</TableId>
+<TableName>CustomerEQ1</TableName>
+<Description>Customer EQ1</Description>
+<RecordsToRead>many</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CustomerEQ1Id</AttriName>
+<Description>Customer EQ1 Id</Description></Attribute></KeyAttributes>
+<Into>
+<Attribute>
+<AttriId>19</AttriId>
+<AttriName>CustomerEQ1Phone</AttriName>
+<Description>Customer EQ1 Phone</Description></Attribute>
+<Attribute>
+<AttriId>18</AttriId>
+<AttriName>CustomerEQ1Email</AttriName>
+<Description>Customer EQ1 Email</Description></Attribute>
+<Attribute>
+<AttriId>17</AttriId>
+<AttriName>CustomerEQ1Address</AttriName>
+<Description>Customer EQ1 Address</Description></Attribute>
+<Attribute>
+<AttriId>16</AttriId>
+<AttriName>CustomerEQ1Name</AttriName>
+<Description>Customer EQ1 Name</Description></Attribute></Into>
+<Tables></Tables></Table></NavigationTree>
+<TablesToUpdate></TablesToUpdate>
+<Formulas>
+<VerticalFormulas></VerticalFormulas>
+<AggSelFormulas></AggSelFormulas></Formulas>
+<Levels>
+<Level>
+<LevelNumber>3</LevelNumber>
+<Optimizations></Optimizations>
+<LevelType>For Each</LevelType>
+<LevelBeginRow>7</LevelBeginRow>
+<BaseTable>
+<Table>
+<TableId>10</TableId>
+<TableName>ShoppingCartEQ1</TableName>
+<Description>Shopping Cart EQ1</Description></Table></BaseTable>
+<Order>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute></Order>
+<Condition></Condition>
+<IndexName>ISHOPPINGCARTEQ1</IndexName>
+<LevelOptions></LevelOptions>
+<Warning>No direct relation with parent group</Warning>
+<NonOptimizedWhere>
+<Condition>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CustomerEQ1Id</AttriName>
+<Description>Customer EQ1 Id</Description></Attribute>
+<Sp></Sp>
+<Token>=</Token>
+<Sp></Sp>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CustomerEQ1Id</AttriName>
+<Description>Customer EQ1 Id</Description></Attribute></Condition>
+<Condition>
+<Attribute>
+<AttriId>36</AttriId>
+<AttriName>ShoppingCartEQ1Date</AttriName>
+<Description>Shopping Cart EQ1 Date</Description></Attribute>
+<Sp></Sp>
+<Token>&gt;=</Token>
+<Sp></Sp>
+<Variable>
+<VarId>Fromdate</VarId>
+<VarName>&amp;FromDate</VarName></Variable></Condition>
+<Condition>
+<Attribute>
+<AttriId>36</AttriId>
+<AttriName>ShoppingCartEQ1Date</AttriName>
+<Description>Shopping Cart EQ1 Date</Description></Attribute>
+<Sp></Sp>
+<Token>&lt;=</Token>
+<Sp></Sp>
+<Variable>
+<VarId>Todate</VarId>
+<VarName>&amp;ToDate</VarName></Variable></Condition></NonOptimizedWhere>
+<JoinLocation>1</JoinLocation>
+<NavigationTree>
+<Table>
+<TableId>10</TableId>
+<TableName>ShoppingCartEQ1</TableName>
+<Description>Shopping Cart EQ1</Description>
+<RecordsToRead>many</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute></KeyAttributes>
+<Into>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute>
+<Attribute>
+<AttriId>36</AttriId>
+<AttriName>ShoppingCartEQ1Date</AttriName>
+<Description>Shopping Cart EQ1 Date</Description></Attribute>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CustomerEQ1Id</AttriName>
+<Description>Customer EQ1 Id</Description></Attribute></Into>
+<Tables>
+<Table>
+<TableId>10</TableId>
+<TableName>ShoppingCartEQ1Total navigation</TableName>
+<Description>Shopping Cart EQ1</Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute></KeyAttributes></Table></Tables></Table></NavigationTree>
+<TablesToUpdate></TablesToUpdate>
+<Formulas>
+<VerticalFormulas></VerticalFormulas>
+<AggSelFormulas>
+<Formula>
+<FormulaAttri>
+<Attribute>
+<AttriId>37</AttriId>
+<AttriName>ShoppingCartEQ1Total</AttriName>
+<Description>Shopping Cart EQ1 Total</Description></Attribute></FormulaAttri>
+<FormulaType>aggsel</FormulaType>
+<FormulaExpression>
+<Token>SUM</Token>
+<Token>(</Token>
+<Sp></Sp>
+<Attribute>
+<AttriId>43</AttriId>
+<AttriName>ShoppingCartEQ1ProductTotal</AttriName>
+<Description>Shopping Cart EQ1 Product Total</Description></Attribute>
+<Token>)</Token></FormulaExpression>
+<FormulaGivenAttris>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute></FormulaGivenAttris>
+<FormulaGroupByAttris>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute></FormulaGroupByAttris>
+<FormulaIndex>ISHOPPINGCARTEQ1</FormulaIndex>
+<NavigationTree>
+<Table>
+<TableId>11</TableId>
+<TableName>ShoppingCartEQ1ProductEQ1</TableName>
+<Description>Product EQ1</Description>
+<RecordsToRead>many</RecordsToRead>
+<Tables>
+<Table>
+<TableId>7</TableId>
+<TableName>ProductEQ1</TableName>
+<Description></Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>9</AttriId>
+<AttriName>ProductEQ1Id</AttriName>
+<Description>Product EQ1 Id</Description></Attribute></KeyAttributes>
+<Tables>
+<Table>
+<TableId>1</TableId>
+<TableName>CategoryEQ1</TableName>
+<Description>Category EQ1</Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>1</AttriId>
+<AttriName>CategoryEQ1Id</AttriName>
+<Description>Category EQ1 Id</Description></Attribute></KeyAttributes>
+<Tables></Tables></Table></Tables></Table></Tables></Table></NavigationTree></Formula></AggSelFormulas></Formulas>
+<Levels></Levels></Level></Levels></Level></Levels></ObjectSpec>

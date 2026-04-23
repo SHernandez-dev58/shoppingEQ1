@@ -1,0 +1,7 @@
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l5_customersandcarts\bin\Release\net8.0\l5_customersandcarts.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l5_customersandcarts\obj\Release\net8.0\l5_customersandcarts.csproj.AssemblyReference.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l5_customersandcarts\obj\Release\net8.0\l5_customersandcarts.GeneratedMSBuildEditorConfig.editorconfig
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l5_customersandcarts\obj\Release\net8.0\l5_customersandcarts.csproj.CoreCompileInputs.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l5_customersandcarts\obj\Release\net8.0\l5_customersandcarts.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l5_customersandcarts\obj\Release\net8.0\refint\l5_customersandcarts.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l5_customersandcarts\obj\Release\net8.0\ref\l5_customersandcarts.dll

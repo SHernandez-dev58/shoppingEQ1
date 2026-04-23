@@ -1,0 +1,191 @@
+
+<ReorgSpec>
+<SpecVersion>18_0_10-184260</SpecVersion>
+<Table>
+<TableId>10</TableId>
+<TableName>ShoppingCartEQ1</TableName>
+<Description>Shopping Cart EQ1</Description></Table>
+<ReorgCls>c</ReorgCls>
+<ReorgCode>pk</ReorgCode>
+<ReorgMsg>ShoppingCartEQ1 needs conversion</ReorgMsg>
+<ReorgAction>#</ReorgAction>
+<TableAttributes>
+<AttrisInTable>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description>
+<TakesValueFrom>
+<Table>
+<TableId>10</TableId>
+<TableName>ShoppingCartEQ1</TableName>
+<Description>Shopping Cart EQ1</Description></Table>
+<FromValue>
+<Token>.</Token>
+<Sp></Sp>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute></FromValue></TakesValueFrom>
+<OnPrimaryKey>Yes</OnPrimaryKey>
+<AttriType>
+<DataType>N</DataType>
+<Presicion>4</Presicion>
+<Scale>0</Scale>
+<Properties>
+<Property>
+<Name>Autonumber</Name>
+<Value>Yes</Value></Property>
+<Property>
+<Name>Autogenerate</Name>
+<Value>No</Value></Property>
+<Property>
+<Name>AllowNulls</Name>
+<Value>No</Value></Property></Properties></AttriType></Attribute>
+<Attribute>
+<AttriId>36</AttriId>
+<AttriName>ShoppingCartEQ1Date</AttriName>
+<Description>Shopping Cart EQ1 Date</Description>
+<TakesValueFrom>
+<Table>
+<TableId>10</TableId>
+<TableName>ShoppingCartEQ1</TableName>
+<Description>Shopping Cart EQ1</Description></Table>
+<FromValue>
+<Token>.</Token>
+<Sp></Sp>
+<Attribute>
+<AttriId>36</AttriId>
+<AttriName>ShoppingCartEQ1Date</AttriName>
+<Description>Shopping Cart EQ1 Date</Description></Attribute></FromValue></TakesValueFrom>
+<AttriType>
+<DataType>D</DataType>
+<Presicion>8</Presicion>
+<Scale>0</Scale>
+<Properties>
+<Property>
+<Name>Autonumber</Name>
+<Value>No</Value></Property>
+<Property>
+<Name>Autogenerate</Name>
+<Value>No</Value></Property>
+<Property>
+<Name>AllowNulls</Name>
+<Value>No</Value></Property></Properties></AttriType></Attribute>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CustomerEQ1Id</AttriName>
+<Description>Customer EQ1 Id</Description>
+<TakesValueFrom>
+<Table>
+<TableId>10</TableId>
+<TableName>ShoppingCartEQ1</TableName>
+<Description>Shopping Cart EQ1</Description></Table>
+<FromValue>
+<Token>.</Token>
+<Sp></Sp>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CustomerEQ1Id</AttriName>
+<Description>Customer EQ1 Id</Description></Attribute></FromValue></TakesValueFrom>
+<AttriType>
+<DataType>N</DataType>
+<Presicion>4</Presicion>
+<Scale>0</Scale>
+<Properties>
+<Property>
+<Name>Autonumber</Name>
+<Value>No</Value></Property>
+<Property>
+<Name>Autogenerate</Name>
+<Value>No</Value></Property>
+<Property>
+<Name>AllowNulls</Name>
+<Value>No</Value></Property></Properties></AttriType></Attribute></AttrisInTable>
+<AttrisNoLongerInTable>
+<Attribute>
+<AttriId>37</AttriId>
+<AttriName>ShoppingCartEQ1Total</AttriName>
+<Description>Shopping Cart EQ1 Total</Description>
+<AttriType>
+<DataType>N</DataType>
+<Presicion>12</Presicion>
+<Scale>2</Scale>
+<Properties>
+<Property>
+<Name>Autonumber</Name>
+<Value>No</Value></Property>
+<Property>
+<Name>Autogenerate</Name>
+<Value>No</Value></Property>
+<Property>
+<Name>AllowNulls</Name>
+<Value>No</Value></Property></Properties></AttriType>
+<AttriChangeType>del</AttriChangeType></Attribute></AttrisNoLongerInTable>
+<AttrisInManyTables></AttrisInManyTables></TableAttributes>
+<NavigationTree>
+<Table>
+<TableId>10</TableId>
+<TableName>ShoppingCartEQ1</TableName>
+<Description>Shopping Cart EQ1</Description>
+<RecordsToRead>many</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute></KeyAttributes>
+<Tables></Tables></Table></NavigationTree>
+<TablesToUpdate></TablesToUpdate>
+<TableIndices>
+<Indices>
+<Index>
+<IndexName>ISHOPPINGCARTEQ1</IndexName>
+<IndexType>u</IndexType>
+<IndexAttris>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute></IndexAttris>
+<IndexExistance>AlreadyExist</IndexExistance>
+<Clustered>Yes</Clustered></Index>
+<Index>
+<IndexName>ISHOPPINGCARTEQ2</IndexName>
+<IndexType>d</IndexType>
+<IndexAttris>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CustomerEQ1Id</AttriName>
+<Description>Customer EQ1 Id</Description></Attribute></IndexAttris>
+<IndexExistance>AlreadyExist</IndexExistance>
+<Clustered>No</Clustered></Index></Indices></TableIndices>
+<FKConstraints>
+<FKConstraint>
+<ChangeType>none</ChangeType>
+<Table>
+<TableId>4</TableId>
+<TableName>CustomerEQ1</TableName>
+<Description>Customer EQ1</Description></Table>
+<Attributes>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CustomerEQ1Id</AttriName>
+<Description>Customer EQ1 Id</Description></Attribute></Attributes></FKConstraint></FKConstraints>
+<Statements>
+<Statement>ALTER TABLE [ShoppingCartEQ1] DROP COLUMN [ShoppingCartEQ1Total]</Statement></Statements>
+<NeedReorganizationProgram>False</NeedReorganizationProgram>
+<Warnings></Warnings>
+<Errors></Errors>
+<Information>
+<InfoMsg>
+<MsgCode>nfo0003</MsgCode>
+<Message>
+<Token>The reorganization for this table makes the schema not backward compatible.</Token></Message>
+<AdditionalInfo>
+<Title>The following operations are not backward compatible:</Title>
+<Info>
+<Token>Delete</Token>
+<Token>attribute</Token>
+<Attribute>
+<AttriId>37</AttriId>
+<AttriName>ShoppingCartEQ1Total</AttriName>
+<Description>Shopping Cart EQ1 Total</Description></Attribute></Info></AdditionalInfo></InfoMsg></Information></ReorgSpec>

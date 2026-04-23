@@ -1,0 +1,7 @@
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l6_productspercountry\bin\Release\net8.0\l6_productspercountry.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l6_productspercountry\obj\Release\net8.0\l6_productspercountry.csproj.AssemblyReference.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l6_productspercountry\obj\Release\net8.0\l6_productspercountry.GeneratedMSBuildEditorConfig.editorconfig
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l6_productspercountry\obj\Release\net8.0\l6_productspercountry.csproj.CoreCompileInputs.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l6_productspercountry\obj\Release\net8.0\l6_productspercountry.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l6_productspercountry\obj\Release\net8.0\refint\l6_productspercountry.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l6_productspercountry\obj\Release\net8.0\ref\l6_productspercountry.dll

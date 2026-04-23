@@ -1,0 +1,7 @@
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\shoppingcarteq1_bc\bin\Release\net8.0\shoppingcarteq1_bc.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\shoppingcarteq1_bc\obj\Release\net8.0\shoppingcarteq1_bc.csproj.AssemblyReference.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\shoppingcarteq1_bc\obj\Release\net8.0\shoppingcarteq1_bc.GeneratedMSBuildEditorConfig.editorconfig
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\shoppingcarteq1_bc\obj\Release\net8.0\shoppingcarteq1_bc.csproj.CoreCompileInputs.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\shoppingcarteq1_bc\obj\Release\net8.0\shoppingcarteq1_bc.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\shoppingcarteq1_bc\obj\Release\net8.0\refint\shoppingcarteq1_bc.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\shoppingcarteq1_bc\obj\Release\net8.0\ref\shoppingcarteq1_bc.dll

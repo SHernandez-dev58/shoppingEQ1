@@ -1,0 +1,7 @@
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l1_wp_productsandcategory\bin\Release\net8.0\l1_wp_productsandcategory.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l1_wp_productsandcategory\obj\Release\net8.0\l1_wp_productsandcategory.csproj.AssemblyReference.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l1_wp_productsandcategory\obj\Release\net8.0\l1_wp_productsandcategory.GeneratedMSBuildEditorConfig.editorconfig
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l1_wp_productsandcategory\obj\Release\net8.0\l1_wp_productsandcategory.csproj.CoreCompileInputs.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l1_wp_productsandcategory\obj\Release\net8.0\l1_wp_productsandcategory.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l1_wp_productsandcategory\obj\Release\net8.0\refint\l1_wp_productsandcategory.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l1_wp_productsandcategory\obj\Release\net8.0\ref\l1_wp_productsandcategory.dll

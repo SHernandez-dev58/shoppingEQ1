@@ -1,0 +1,133 @@
+ 
+spec_i([ sdt,[ 0,8,0 ],'PromotionEQ1','PromotionEQ1',0,spa,'18_0_10-184260' ]).
+ 
+struct_dt_i([ 0,8,0 ],name,'PromotionEQ1').
+struct_dt_i([ 0,8,0 ],namespace,'EP8ADCH_SHC_CMGI').
+struct_dt_i([ 0,8,0 ],significantName,'PromotionEQ1').
+struct_dt_i([ 0,8,0 ],'ObjName','PromotionEQ1').
+struct_dt_i([ 0,8,0 ],'ObjDesc','Promotion EQ1').
+struct_dt_i([ 0,8,0 ],'ExternalName','PromotionEQ1').
+struct_dt_i([ 0,8,0 ],'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_i([ 0,8,0 ],key,[ 12 ]).
+struct_dt_i([ 0,8,0 ],lvl,8).
+struct_dt_i([ 0,8,[ 9,12 ] ],name,'PromotionProduct').
+struct_dt_i([ 0,8,[ 9,12 ] ],namespace,'EP8ADCH_SHC_CMGI.PromotionEQ1').
+struct_dt_i([ 0,8,[ 9,12 ] ],lvl,9).
+struct_dt_i([ 0,8,0 ],fullname,'PromotionEQ1').
+struct_dt_i([ 0,8,[ 9,12 ] ],fullname,'PromotionEQ1.PromotionProduct').
+ 
+struct_dt_elem_i([ 0,8,0 ],1,name,'Promotioneq1id').
+struct_dt_elem_i([ 0,8,0 ],1,camelname,'PromotionEQ1Id').
+struct_dt_elem_i([ 0,8,0 ],1,length,4).
+struct_dt_elem_i([ 0,8,0 ],1,decimals,0).
+struct_dt_elem_i([ 0,8,0 ],1,sign,0).
+struct_dt_elem_i([ 0,8,0 ],1,type,[ 4,4,0 ]).
+struct_dt_elem_i([ 0,8,0 ],1,pic,'ZZZ9').
+struct_dt_elem_i([ 0,8,0 ],1,collection,'False').
+struct_dt_elem_i([ 0,8,0 ],1,attributeid,'12').
+struct_dt_elem_i([ 0,8,0 ],1,'ExternalName','PromotionEQ1Id').
+struct_dt_elem_i([ 0,8,0 ],1,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,8,0 ],2,name,'Promotioneq1description').
+struct_dt_elem_i([ 0,8,0 ],2,camelname,'PromotionEQ1Description').
+struct_dt_elem_i([ 0,8,0 ],2,length,200).
+struct_dt_elem_i([ 0,8,0 ],2,decimals,0).
+struct_dt_elem_i([ 0,8,0 ],2,type,[ 5,200,0 ]).
+struct_dt_elem_i([ 0,8,0 ],2,pic,'').
+struct_dt_elem_i([ 0,8,0 ],2,collection,'False').
+struct_dt_elem_i([ 0,8,0 ],2,attributeid,'31').
+struct_dt_elem_i([ 0,8,0 ],2,'ExternalName','PromotionEQ1Description').
+struct_dt_elem_i([ 0,8,0 ],2,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,8,0 ],3,name,'Promotioneq1image').
+struct_dt_elem_i([ 0,8,0 ],3,camelname,'PromotionEQ1Image').
+struct_dt_elem_i([ 0,8,0 ],3,length,4).
+struct_dt_elem_i([ 0,8,0 ],3,decimals,0).
+struct_dt_elem_i([ 0,8,0 ],3,type,[ 7,4,0 ]).
+struct_dt_elem_i([ 0,8,0 ],3,pic,'').
+struct_dt_elem_i([ 0,8,0 ],3,collection,'False').
+struct_dt_elem_i([ 0,8,0 ],3,attributeid,'32').
+struct_dt_elem_i([ 0,8,0 ],3,'ExternalName','PromotionEQ1Image').
+struct_dt_elem_i([ 0,8,0 ],3,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,8,0 ],4,name,'Promotioneq1image_gxi').
+struct_dt_elem_i([ 0,8,0 ],4,camelname,'PromotionEQ1Image_GXI').
+struct_dt_elem_i([ 0,8,0 ],4,collection,'False').
+struct_dt_elem_i([ 0,8,0 ],4,isadd,'True').
+struct_dt_elem_i([ 0,8,0 ],4,length,2048).
+struct_dt_elem_i([ 0,8,0 ],4,decimals,0).
+struct_dt_elem_i([ 0,8,0 ],4,type,[ 13,2048,0 ]).
+struct_dt_elem_i([ 0,8,0 ],5,name,'Promotioneq1startedate').
+struct_dt_elem_i([ 0,8,0 ],5,camelname,'PromotionEQ1StarteDate').
+struct_dt_elem_i([ 0,8,0 ],5,length,8).
+struct_dt_elem_i([ 0,8,0 ],5,decimals,0).
+struct_dt_elem_i([ 0,8,0 ],5,type,[ 6,8,0 ]).
+struct_dt_elem_i([ 0,8,0 ],5,pic,'99/99/99').
+struct_dt_elem_i([ 0,8,0 ],5,collection,'False').
+struct_dt_elem_i([ 0,8,0 ],5,attributeid,'33').
+struct_dt_elem_i([ 0,8,0 ],5,'ExternalName','PromotionEQ1StarteDate').
+struct_dt_elem_i([ 0,8,0 ],5,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,8,0 ],6,name,'Promotioneq1enddate').
+struct_dt_elem_i([ 0,8,0 ],6,camelname,'PromotionEQ1EndDate').
+struct_dt_elem_i([ 0,8,0 ],6,length,8).
+struct_dt_elem_i([ 0,8,0 ],6,decimals,0).
+struct_dt_elem_i([ 0,8,0 ],6,type,[ 6,8,0 ]).
+struct_dt_elem_i([ 0,8,0 ],6,pic,'99/99/99').
+struct_dt_elem_i([ 0,8,0 ],6,collection,'False').
+struct_dt_elem_i([ 0,8,0 ],6,attributeid,'34').
+struct_dt_elem_i([ 0,8,0 ],6,'ExternalName','PromotionEQ1EndDate').
+struct_dt_elem_i([ 0,8,0 ],6,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,8,0 ],7,name,'Promotionlastline').
+struct_dt_elem_i([ 0,8,0 ],7,camelname,'PromotionLastLine').
+struct_dt_elem_i([ 0,8,0 ],7,length,4).
+struct_dt_elem_i([ 0,8,0 ],7,decimals,0).
+struct_dt_elem_i([ 0,8,0 ],7,sign,0).
+struct_dt_elem_i([ 0,8,0 ],7,type,[ 4,4,0 ]).
+struct_dt_elem_i([ 0,8,0 ],7,pic,'ZZZ9').
+struct_dt_elem_i([ 0,8,0 ],7,collection,'False').
+struct_dt_elem_i([ 0,8,0 ],7,attributeid,'44').
+struct_dt_elem_i([ 0,8,0 ],7,'ExternalName','PromotionLastLine').
+struct_dt_elem_i([ 0,8,0 ],7,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,8,0 ],8,name,'Promotionproduct').
+struct_dt_elem_i([ 0,8,0 ],8,camelname,'PromotionProduct').
+struct_dt_elem_i([ 0,8,0 ],8,type,[ [ 0,8,[ 9,12 ] ],0,0 ]).
+struct_dt_elem_i([ 0,8,0 ],8,pic,'').
+struct_dt_elem_i([ 0,8,0 ],8,collection,'True').
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],1,name,'Producteq1id').
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],1,camelname,'ProductEQ1Id').
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],1,length,4).
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],1,decimals,0).
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],1,sign,0).
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],1,type,[ 4,4,0 ]).
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],1,pic,'ZZZ9').
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],1,collection,'False').
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],1,attributeid,'9').
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],1,'ExternalName','ProductEQ1Id').
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],1,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],2,name,'Producteq1name').
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],2,camelname,'ProductEQ1Name').
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],2,length,80).
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],2,decimals,0).
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],2,type,[ 5,80,0 ]).
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],2,pic,'').
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],2,collection,'False').
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],2,attributeid,'11').
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],2,'ExternalName','ProductEQ1Name').
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],2,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],3,name,'Promotionlineid').
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],3,camelname,'PromotionLineId').
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],3,length,4).
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],3,decimals,0).
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],3,sign,0).
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],3,type,[ 4,4,0 ]).
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],3,pic,'ZZZ9').
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],3,collection,'False').
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],3,attributeid,'45').
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],3,'ExternalName','PromotionLineId').
+struct_dt_elem_i([ 0,8,[ 9,12 ] ],3,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,8,0 ],4,attributeid,'40000').
+ 
+ 
+ 
+ 
+ 
+ 
+module_info_i('GeneXus\Common','CSHARP_NAME_SPACE','GeneXus.Core').
+module_info_i('GeneXus\Common','AssemblyName','GeneXus.dll').

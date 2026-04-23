@@ -1,0 +1,7 @@
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wp_cargaeq1\bin\Release\net8.0\wp_cargaeq1.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wp_cargaeq1\obj\Release\net8.0\wp_cargaeq1.csproj.AssemblyReference.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wp_cargaeq1\obj\Release\net8.0\wp_cargaeq1.GeneratedMSBuildEditorConfig.editorconfig
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wp_cargaeq1\obj\Release\net8.0\wp_cargaeq1.csproj.CoreCompileInputs.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wp_cargaeq1\obj\Release\net8.0\wp_cargaeq1.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wp_cargaeq1\obj\Release\net8.0\refint\wp_cargaeq1.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\wp_cargaeq1\obj\Release\net8.0\ref\wp_cargaeq1.dll

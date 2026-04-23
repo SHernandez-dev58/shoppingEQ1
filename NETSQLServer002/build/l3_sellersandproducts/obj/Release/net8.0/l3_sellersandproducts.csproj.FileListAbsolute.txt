@@ -1,0 +1,7 @@
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l3_sellersandproducts\bin\Release\net8.0\l3_sellersandproducts.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l3_sellersandproducts\obj\Release\net8.0\l3_sellersandproducts.csproj.AssemblyReference.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l3_sellersandproducts\obj\Release\net8.0\l3_sellersandproducts.GeneratedMSBuildEditorConfig.editorconfig
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l3_sellersandproducts\obj\Release\net8.0\l3_sellersandproducts.csproj.CoreCompileInputs.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l3_sellersandproducts\obj\Release\net8.0\l3_sellersandproducts.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l3_sellersandproducts\obj\Release\net8.0\refint\l3_sellersandproducts.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\l3_sellersandproducts\obj\Release\net8.0\ref\l3_sellersandproducts.dll

@@ -1,0 +1,7 @@
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\categoryeq1general\bin\Release\net8.0\categoryeq1general.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\categoryeq1general\obj\Release\net8.0\categoryeq1general.csproj.AssemblyReference.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\categoryeq1general\obj\Release\net8.0\categoryeq1general.GeneratedMSBuildEditorConfig.editorconfig
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\categoryeq1general\obj\Release\net8.0\categoryeq1general.csproj.CoreCompileInputs.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\categoryeq1general\obj\Release\net8.0\categoryeq1general.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\categoryeq1general\obj\Release\net8.0\refint\categoryeq1general.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\categoryeq1general\obj\Release\net8.0\ref\categoryeq1general.dll

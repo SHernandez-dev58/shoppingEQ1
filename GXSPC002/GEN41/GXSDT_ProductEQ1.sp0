@@ -1,0 +1,205 @@
+ 
+spec_i([ sdt,[ 0,2,0 ],'ProductEQ1','ProductEQ1',0,spa,'18_0_10-184260' ]).
+ 
+struct_dt_i([ 0,2,0 ],name,'ProductEQ1').
+struct_dt_i([ 0,2,0 ],namespace,'EP8ADCH_SHC_CMGI').
+struct_dt_i([ 0,2,0 ],significantName,'ProductEQ1').
+struct_dt_i([ 0,2,0 ],'ObjName','ProductEQ1').
+struct_dt_i([ 0,2,0 ],'ObjDesc','').
+struct_dt_i([ 0,2,0 ],'ExternalName','ProductEQ1').
+struct_dt_i([ 0,2,0 ],'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_i([ 0,2,0 ],key,[ 9 ]).
+struct_dt_i([ 0,2,0 ],lvl,7).
+struct_dt_i([ 0,2,0 ],fullname,'ProductEQ1').
+ 
+struct_dt_elem_i([ 0,2,0 ],1,name,'Producteq1id').
+struct_dt_elem_i([ 0,2,0 ],1,camelname,'ProductEQ1Id').
+struct_dt_elem_i([ 0,2,0 ],1,length,4).
+struct_dt_elem_i([ 0,2,0 ],1,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],1,sign,0).
+struct_dt_elem_i([ 0,2,0 ],1,type,[ 4,4,0 ]).
+struct_dt_elem_i([ 0,2,0 ],1,pic,'ZZZ9').
+struct_dt_elem_i([ 0,2,0 ],1,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],1,attributeid,'9').
+struct_dt_elem_i([ 0,2,0 ],1,'ExternalName','ProductEQ1Id').
+struct_dt_elem_i([ 0,2,0 ],1,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],2,name,'Producteq1name').
+struct_dt_elem_i([ 0,2,0 ],2,camelname,'ProductEQ1Name').
+struct_dt_elem_i([ 0,2,0 ],2,length,80).
+struct_dt_elem_i([ 0,2,0 ],2,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],2,type,[ 5,80,0 ]).
+struct_dt_elem_i([ 0,2,0 ],2,pic,'').
+struct_dt_elem_i([ 0,2,0 ],2,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],2,attributeid,'11').
+struct_dt_elem_i([ 0,2,0 ],2,'ExternalName','ProductEQ1Name').
+struct_dt_elem_i([ 0,2,0 ],2,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],3,name,'Producteq1description').
+struct_dt_elem_i([ 0,2,0 ],3,camelname,'ProductEQ1Description').
+struct_dt_elem_i([ 0,2,0 ],3,length,200).
+struct_dt_elem_i([ 0,2,0 ],3,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],3,type,[ 5,200,0 ]).
+struct_dt_elem_i([ 0,2,0 ],3,pic,'').
+struct_dt_elem_i([ 0,2,0 ],3,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],3,attributeid,'28').
+struct_dt_elem_i([ 0,2,0 ],3,'ExternalName','ProductEQ1Description').
+struct_dt_elem_i([ 0,2,0 ],3,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],4,name,'Producteq1price').
+struct_dt_elem_i([ 0,2,0 ],4,camelname,'ProductEQ1Price').
+struct_dt_elem_i([ 0,2,0 ],4,length,10).
+struct_dt_elem_i([ 0,2,0 ],4,decimals,2).
+struct_dt_elem_i([ 0,2,0 ],4,sign,0).
+struct_dt_elem_i([ 0,2,0 ],4,type,[ 4,10,2 ]).
+struct_dt_elem_i([ 0,2,0 ],4,pic,'ZZZZZZ9.99').
+struct_dt_elem_i([ 0,2,0 ],4,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],4,attributeid,'29').
+struct_dt_elem_i([ 0,2,0 ],4,'ExternalName','ProductEQ1Price').
+struct_dt_elem_i([ 0,2,0 ],4,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],5,name,'Producteq1photo').
+struct_dt_elem_i([ 0,2,0 ],5,camelname,'ProductEQ1Photo').
+struct_dt_elem_i([ 0,2,0 ],5,length,4).
+struct_dt_elem_i([ 0,2,0 ],5,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],5,type,[ 7,4,0 ]).
+struct_dt_elem_i([ 0,2,0 ],5,pic,'').
+struct_dt_elem_i([ 0,2,0 ],5,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],5,attributeid,'30').
+struct_dt_elem_i([ 0,2,0 ],5,'ExternalName','ProductEQ1Photo').
+struct_dt_elem_i([ 0,2,0 ],5,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],6,name,'Producteq1photo_gxi').
+struct_dt_elem_i([ 0,2,0 ],6,camelname,'ProductEQ1Photo_GXI').
+struct_dt_elem_i([ 0,2,0 ],6,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],6,isadd,'True').
+struct_dt_elem_i([ 0,2,0 ],6,length,2048).
+struct_dt_elem_i([ 0,2,0 ],6,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],6,type,[ 13,2048,0 ]).
+struct_dt_elem_i([ 0,2,0 ],7,name,'Sellereq1id').
+struct_dt_elem_i([ 0,2,0 ],7,camelname,'SellerEQ1Id').
+struct_dt_elem_i([ 0,2,0 ],7,length,4).
+struct_dt_elem_i([ 0,2,0 ],7,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],7,sign,0).
+struct_dt_elem_i([ 0,2,0 ],7,type,[ 4,4,0 ]).
+struct_dt_elem_i([ 0,2,0 ],7,pic,'ZZZ9').
+struct_dt_elem_i([ 0,2,0 ],7,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],7,attributeid,'8').
+struct_dt_elem_i([ 0,2,0 ],7,'ExternalName','SellerEQ1Id').
+struct_dt_elem_i([ 0,2,0 ],7,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],8,name,'Sellereq1name').
+struct_dt_elem_i([ 0,2,0 ],8,camelname,'SellerEQ1Name').
+struct_dt_elem_i([ 0,2,0 ],8,length,50).
+struct_dt_elem_i([ 0,2,0 ],8,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],8,type,[ 5,50,0 ]).
+struct_dt_elem_i([ 0,2,0 ],8,pic,'').
+struct_dt_elem_i([ 0,2,0 ],8,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],8,attributeid,'24').
+struct_dt_elem_i([ 0,2,0 ],8,'ExternalName','SellerEQ1Name').
+struct_dt_elem_i([ 0,2,0 ],8,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],9,name,'Sellereq1photo').
+struct_dt_elem_i([ 0,2,0 ],9,camelname,'SellerEQ1Photo').
+struct_dt_elem_i([ 0,2,0 ],9,length,4).
+struct_dt_elem_i([ 0,2,0 ],9,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],9,type,[ 7,4,0 ]).
+struct_dt_elem_i([ 0,2,0 ],9,pic,'').
+struct_dt_elem_i([ 0,2,0 ],9,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],9,attributeid,'25').
+struct_dt_elem_i([ 0,2,0 ],9,'ExternalName','SellerEQ1Photo').
+struct_dt_elem_i([ 0,2,0 ],9,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],10,name,'Sellereq1photo_gxi').
+struct_dt_elem_i([ 0,2,0 ],10,camelname,'SellerEQ1Photo_GXI').
+struct_dt_elem_i([ 0,2,0 ],10,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],10,isadd,'True').
+struct_dt_elem_i([ 0,2,0 ],10,length,2048).
+struct_dt_elem_i([ 0,2,0 ],10,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],10,type,[ 13,2048,0 ]).
+struct_dt_elem_i([ 0,2,0 ],11,name,'Suppliereq1id').
+struct_dt_elem_i([ 0,2,0 ],11,camelname,'SupplierEQ1Id').
+struct_dt_elem_i([ 0,2,0 ],11,length,4).
+struct_dt_elem_i([ 0,2,0 ],11,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],11,sign,0).
+struct_dt_elem_i([ 0,2,0 ],11,type,[ 4,4,0 ]).
+struct_dt_elem_i([ 0,2,0 ],11,pic,'ZZZ9').
+struct_dt_elem_i([ 0,2,0 ],11,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],11,attributeid,'7').
+struct_dt_elem_i([ 0,2,0 ],11,'ExternalName','SupplierEQ1Id').
+struct_dt_elem_i([ 0,2,0 ],11,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],12,name,'Suppliereq1name').
+struct_dt_elem_i([ 0,2,0 ],12,camelname,'SupplierEQ1Name').
+struct_dt_elem_i([ 0,2,0 ],12,length,100).
+struct_dt_elem_i([ 0,2,0 ],12,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],12,type,[ 5,100,0 ]).
+struct_dt_elem_i([ 0,2,0 ],12,pic,'').
+struct_dt_elem_i([ 0,2,0 ],12,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],12,attributeid,'20').
+struct_dt_elem_i([ 0,2,0 ],12,'ExternalName','SupplierEQ1Name').
+struct_dt_elem_i([ 0,2,0 ],12,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],13,name,'Countryeq1id').
+struct_dt_elem_i([ 0,2,0 ],13,camelname,'CountryEQ1Id').
+struct_dt_elem_i([ 0,2,0 ],13,length,4).
+struct_dt_elem_i([ 0,2,0 ],13,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],13,sign,0).
+struct_dt_elem_i([ 0,2,0 ],13,type,[ 4,4,0 ]).
+struct_dt_elem_i([ 0,2,0 ],13,pic,'ZZZ9').
+struct_dt_elem_i([ 0,2,0 ],13,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],13,attributeid,'3').
+struct_dt_elem_i([ 0,2,0 ],13,'ExternalName','CountryEQ1Id').
+struct_dt_elem_i([ 0,2,0 ],13,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],14,name,'Countryeq1name').
+struct_dt_elem_i([ 0,2,0 ],14,camelname,'CountryEQ1Name').
+struct_dt_elem_i([ 0,2,0 ],14,length,50).
+struct_dt_elem_i([ 0,2,0 ],14,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],14,type,[ 5,50,0 ]).
+struct_dt_elem_i([ 0,2,0 ],14,pic,'').
+struct_dt_elem_i([ 0,2,0 ],14,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],14,attributeid,'4').
+struct_dt_elem_i([ 0,2,0 ],14,'ExternalName','CountryEQ1Name').
+struct_dt_elem_i([ 0,2,0 ],14,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],15,name,'Producteq1countryid').
+struct_dt_elem_i([ 0,2,0 ],15,camelname,'ProductEQ1CountryId').
+struct_dt_elem_i([ 0,2,0 ],15,length,4).
+struct_dt_elem_i([ 0,2,0 ],15,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],15,sign,0).
+struct_dt_elem_i([ 0,2,0 ],15,type,[ 4,4,0 ]).
+struct_dt_elem_i([ 0,2,0 ],15,pic,'ZZZ9').
+struct_dt_elem_i([ 0,2,0 ],15,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],15,attributeid,'10').
+struct_dt_elem_i([ 0,2,0 ],15,'ExternalName','ProductEQ1CountryId').
+struct_dt_elem_i([ 0,2,0 ],15,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],16,name,'Producteq1countryname').
+struct_dt_elem_i([ 0,2,0 ],16,camelname,'ProductEQ1CountryName').
+struct_dt_elem_i([ 0,2,0 ],16,length,50).
+struct_dt_elem_i([ 0,2,0 ],16,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],16,type,[ 5,50,0 ]).
+struct_dt_elem_i([ 0,2,0 ],16,pic,'').
+struct_dt_elem_i([ 0,2,0 ],16,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],16,attributeid,'42').
+struct_dt_elem_i([ 0,2,0 ],16,'ExternalName','ProductEQ1CountryName').
+struct_dt_elem_i([ 0,2,0 ],16,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],17,name,'Categoryeq1id').
+struct_dt_elem_i([ 0,2,0 ],17,camelname,'CategoryEQ1Id').
+struct_dt_elem_i([ 0,2,0 ],17,length,4).
+struct_dt_elem_i([ 0,2,0 ],17,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],17,sign,0).
+struct_dt_elem_i([ 0,2,0 ],17,type,[ 4,4,0 ]).
+struct_dt_elem_i([ 0,2,0 ],17,pic,'ZZZ9').
+struct_dt_elem_i([ 0,2,0 ],17,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],17,attributeid,'1').
+struct_dt_elem_i([ 0,2,0 ],17,'ExternalName','CategoryEQ1Id').
+struct_dt_elem_i([ 0,2,0 ],17,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],18,name,'Categoryeq1name').
+struct_dt_elem_i([ 0,2,0 ],18,camelname,'CategoryEQ1Name').
+struct_dt_elem_i([ 0,2,0 ],18,length,50).
+struct_dt_elem_i([ 0,2,0 ],18,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],18,type,[ 5,50,0 ]).
+struct_dt_elem_i([ 0,2,0 ],18,pic,'').
+struct_dt_elem_i([ 0,2,0 ],18,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],18,attributeid,'2').
+struct_dt_elem_i([ 0,2,0 ],18,'ExternalName','CategoryEQ1Name').
+struct_dt_elem_i([ 0,2,0 ],18,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],6,attributeid,'40000').
+struct_dt_elem_i([ 0,2,0 ],10,attributeid,'40001').
+ 
+ 
+ 
+ 
+ 
+ 
+module_info_i('GeneXus\Common','CSHARP_NAME_SPACE','GeneXus.Core').
+module_info_i('GeneXus\Common','AssemblyName','GeneXus.dll').

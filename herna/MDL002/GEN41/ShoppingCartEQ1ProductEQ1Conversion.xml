@@ -1,0 +1,131 @@
+
+<ReorgSpec>
+<SpecVersion>18_0_10-184260</SpecVersion>
+<Table>
+<TableId>11</TableId>
+<TableName>ShoppingCartEQ1ProductEQ1</TableName>
+<Description>Product EQ1</Description></Table>
+<ReorgCls>c</ReorgCls>
+<ReorgCode>new</ReorgCode>
+<ReorgMsg>ShoppingCartEQ1ProductEQ1 is new</ReorgMsg>
+<ReorgAction>*</ReorgAction>
+<TableAttributes>
+<AttrisInTable>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description>
+<TakesValueFrom></TakesValueFrom>
+<OnPrimaryKey>Yes</OnPrimaryKey>
+<AttriType>
+<DataType>N</DataType>
+<Presicion>4</Presicion>
+<Scale>0</Scale>
+<Properties>
+<Property>
+<Name>Autonumber</Name>
+<Value>No</Value></Property>
+<Property>
+<Name>Autogenerate</Name>
+<Value>No</Value></Property>
+<Property>
+<Name>AllowNulls</Name>
+<Value>No</Value></Property></Properties></AttriType></Attribute>
+<Attribute>
+<AttriId>9</AttriId>
+<AttriName>ProductEQ1Id</AttriName>
+<Description>Product EQ1 Id</Description>
+<TakesValueFrom></TakesValueFrom>
+<OnPrimaryKey>Yes</OnPrimaryKey>
+<AttriType>
+<DataType>N</DataType>
+<Presicion>4</Presicion>
+<Scale>0</Scale>
+<Properties>
+<Property>
+<Name>Autonumber</Name>
+<Value>No</Value></Property>
+<Property>
+<Name>Autogenerate</Name>
+<Value>No</Value></Property>
+<Property>
+<Name>AllowNulls</Name>
+<Value>No</Value></Property></Properties></AttriType></Attribute>
+<Attribute>
+<AttriId>46</AttriId>
+<AttriName>ShoppingCartEQ1ProductQty</AttriName>
+<Description>Shopping Cart EQ1 Product Qty</Description>
+<TakesValueFrom></TakesValueFrom>
+<AttriType>
+<DataType>N</DataType>
+<Presicion>4</Presicion>
+<Scale>0</Scale>
+<Properties>
+<Property>
+<Name>Autonumber</Name>
+<Value>No</Value></Property>
+<Property>
+<Name>Autogenerate</Name>
+<Value>No</Value></Property>
+<Property>
+<Name>AllowNulls</Name>
+<Value>No</Value></Property></Properties></AttriType></Attribute></AttrisInTable>
+<AttrisNoLongerInTable></AttrisNoLongerInTable>
+<AttrisInManyTables></AttrisInManyTables></TableAttributes>
+<TableIndices>
+<Indices>
+<Index>
+<IndexName>ISHOPPINGCARTEQ1PRODUCTEQ1</IndexName>
+<IndexType>u</IndexType>
+<IndexAttris>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute>
+<Attribute>
+<AttriId>9</AttriId>
+<AttriName>ProductEQ1Id</AttriName>
+<Description>Product EQ1 Id</Description></Attribute></IndexAttris>
+<IndexExistance>AlreadyExist</IndexExistance>
+<Clustered>Yes</Clustered></Index>
+<Index>
+<IndexName>ISHOPPINGCARTEQ1PRODUCTEQ2</IndexName>
+<IndexType>d</IndexType>
+<IndexAttris>
+<Attribute>
+<AttriId>9</AttriId>
+<AttriName>ProductEQ1Id</AttriName>
+<Description>Product EQ1 Id</Description></Attribute></IndexAttris>
+<IndexExistance>AlreadyExist</IndexExistance>
+<Clustered>No</Clustered></Index></Indices></TableIndices>
+<FKConstraints>
+<FKConstraint>
+<ChangeType>none</ChangeType>
+<Table>
+<TableId>7</TableId>
+<TableName>ProductEQ1</TableName>
+<Description></Description></Table>
+<Attributes>
+<Attribute>
+<AttriId>9</AttriId>
+<AttriName>ProductEQ1Id</AttriName>
+<Description>Product EQ1 Id</Description></Attribute></Attributes></FKConstraint>
+<FKConstraint>
+<ChangeType>none</ChangeType>
+<Table>
+<TableId>10</TableId>
+<TableName>ShoppingCartEQ1</TableName>
+<Description>Shopping Cart EQ1</Description></Table>
+<Attributes>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute></Attributes></FKConstraint></FKConstraints>
+<Statements>
+<Statement>CREATE TABLE [ShoppingCartEQ1ProductEQ1] ([ShoppingCartEQ1Id] smallint NOT NULL , [ProductEQ1Id] smallint NOT NULL , [ShoppingCartEQ1ProductQty] smallint NOT NULL , PRIMARY KEY([ShoppingCartEQ1Id], [ProductEQ1Id])) </Statement>
+<Statement>CREATE NONCLUSTERED INDEX [ISHOPPINGCARTEQ1PRODUCTEQ2] ON [ShoppingCartEQ1ProductEQ1] ([ProductEQ1Id] )</Statement>
+<Statement>ALTER TABLE [ShoppingCartEQ1ProductEQ1] ADD CONSTRAINT [ISHOPPINGCARTEQ1PRODUCTEQ3] FOREIGN KEY ([ShoppingCartEQ1Id]) REFERENCES [ShoppingCartEQ1] ([ShoppingCartEQ1Id])</Statement>
+<Statement>ALTER TABLE [ShoppingCartEQ1ProductEQ1] ADD CONSTRAINT [ISHOPPINGCARTEQ1PRODUCTEQ2] FOREIGN KEY ([ProductEQ1Id]) REFERENCES [ProductEQ1] ([ProductEQ1Id])</Statement></Statements>
+<NeedReorganizationProgram>False</NeedReorganizationProgram>
+<Warnings></Warnings>
+<Errors></Errors></ReorgSpec>

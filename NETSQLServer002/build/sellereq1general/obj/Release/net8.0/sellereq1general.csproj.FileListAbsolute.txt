@@ -1,0 +1,7 @@
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\sellereq1general\bin\Release\net8.0\sellereq1general.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\sellereq1general\obj\Release\net8.0\sellereq1general.csproj.AssemblyReference.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\sellereq1general\obj\Release\net8.0\sellereq1general.GeneratedMSBuildEditorConfig.editorconfig
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\sellereq1general\obj\Release\net8.0\sellereq1general.csproj.CoreCompileInputs.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\sellereq1general\obj\Release\net8.0\sellereq1general.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\sellereq1general\obj\Release\net8.0\refint\sellereq1general.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\sellereq1general\obj\Release\net8.0\ref\sellereq1general.dll

@@ -1,0 +1,7 @@
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\countryeq1general\bin\Release\net8.0\countryeq1general.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\countryeq1general\obj\Release\net8.0\countryeq1general.csproj.AssemblyReference.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\countryeq1general\obj\Release\net8.0\countryeq1general.GeneratedMSBuildEditorConfig.editorconfig
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\countryeq1general\obj\Release\net8.0\countryeq1general.csproj.CoreCompileInputs.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\countryeq1general\obj\Release\net8.0\countryeq1general.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\countryeq1general\obj\Release\net8.0\refint\countryeq1general.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\countryeq1general\obj\Release\net8.0\ref\countryeq1general.dll

@@ -1,0 +1,7 @@
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\viewsellereq1\bin\Release\net8.0\viewsellereq1.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\viewsellereq1\obj\Release\net8.0\viewsellereq1.csproj.AssemblyReference.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\viewsellereq1\obj\Release\net8.0\viewsellereq1.GeneratedMSBuildEditorConfig.editorconfig
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\viewsellereq1\obj\Release\net8.0\viewsellereq1.csproj.CoreCompileInputs.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\viewsellereq1\obj\Release\net8.0\viewsellereq1.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\viewsellereq1\obj\Release\net8.0\refint\viewsellereq1.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\viewsellereq1\obj\Release\net8.0\ref\viewsellereq1.dll

@@ -1,0 +1,7 @@
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\producteq1_bc\bin\Release\net8.0\producteq1_bc.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\producteq1_bc\obj\Release\net8.0\producteq1_bc.csproj.AssemblyReference.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\producteq1_bc\obj\Release\net8.0\producteq1_bc.GeneratedMSBuildEditorConfig.editorconfig
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\producteq1_bc\obj\Release\net8.0\producteq1_bc.csproj.CoreCompileInputs.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\producteq1_bc\obj\Release\net8.0\producteq1_bc.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\producteq1_bc\obj\Release\net8.0\refint\producteq1_bc.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\producteq1_bc\obj\Release\net8.0\ref\producteq1_bc.dll

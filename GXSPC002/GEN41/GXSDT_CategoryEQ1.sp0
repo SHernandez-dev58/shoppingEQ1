@@ -1,0 +1,43 @@
+ 
+spec_i([ sdt,[ 0,1,0 ],'CategoryEQ1','CategoryEQ1',0,spa,'18_0_10-184260' ]).
+ 
+struct_dt_i([ 0,1,0 ],name,'CategoryEQ1').
+struct_dt_i([ 0,1,0 ],namespace,'EP8ADCH_SHC_CMGI').
+struct_dt_i([ 0,1,0 ],significantName,'CategoryEQ1').
+struct_dt_i([ 0,1,0 ],'ObjName','CategoryEQ1').
+struct_dt_i([ 0,1,0 ],'ObjDesc','Category EQ1').
+struct_dt_i([ 0,1,0 ],'ExternalName','CategoryEQ1').
+struct_dt_i([ 0,1,0 ],'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_i([ 0,1,0 ],key,[ 1 ]).
+struct_dt_i([ 0,1,0 ],lvl,1).
+struct_dt_i([ 0,1,0 ],fullname,'CategoryEQ1').
+ 
+struct_dt_elem_i([ 0,1,0 ],1,name,'Categoryeq1id').
+struct_dt_elem_i([ 0,1,0 ],1,camelname,'CategoryEQ1Id').
+struct_dt_elem_i([ 0,1,0 ],1,length,4).
+struct_dt_elem_i([ 0,1,0 ],1,decimals,0).
+struct_dt_elem_i([ 0,1,0 ],1,sign,0).
+struct_dt_elem_i([ 0,1,0 ],1,type,[ 4,4,0 ]).
+struct_dt_elem_i([ 0,1,0 ],1,pic,'ZZZ9').
+struct_dt_elem_i([ 0,1,0 ],1,collection,'False').
+struct_dt_elem_i([ 0,1,0 ],1,attributeid,'1').
+struct_dt_elem_i([ 0,1,0 ],1,'ExternalName','CategoryEQ1Id').
+struct_dt_elem_i([ 0,1,0 ],1,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,1,0 ],2,name,'Categoryeq1name').
+struct_dt_elem_i([ 0,1,0 ],2,camelname,'CategoryEQ1Name').
+struct_dt_elem_i([ 0,1,0 ],2,length,50).
+struct_dt_elem_i([ 0,1,0 ],2,decimals,0).
+struct_dt_elem_i([ 0,1,0 ],2,type,[ 5,50,0 ]).
+struct_dt_elem_i([ 0,1,0 ],2,pic,'').
+struct_dt_elem_i([ 0,1,0 ],2,collection,'False').
+struct_dt_elem_i([ 0,1,0 ],2,attributeid,'2').
+struct_dt_elem_i([ 0,1,0 ],2,'ExternalName','CategoryEQ1Name').
+struct_dt_elem_i([ 0,1,0 ],2,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+ 
+ 
+ 
+ 
+ 
+ 
+module_info_i('GeneXus\Common','CSHARP_NAME_SPACE','GeneXus.Core').
+module_info_i('GeneXus\Common','AssemblyName','GeneXus.dll').

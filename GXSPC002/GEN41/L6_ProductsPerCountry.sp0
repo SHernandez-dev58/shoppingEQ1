@@ -1,0 +1,910 @@
+spec_i([ web,47,'L6_Products Per Country','L6_ProductsPerCountry',0,spa,'18_0_10-184260' ]).
+ 
+struct_i(2,1,[],[]).
+struct_i(3,2,[ 11 ],[]).
+ 
+level_i(2,[ 7,[ [ 7,many ],[ 6,one ],[ 1,one ],[ 512,one ] ],[],[],[ [ [ 7,6,1,512 ],[ 10,40000,40001,30,29,42,2,25,11,8,1 ] ] ],[ [ [ 7,6,1,512 ],[] ] ],[ 11 ],'IPRODUCTNAME',[],[] ]).
+level_i(3,[ 7,[ [ 7,many ],[ 6,one ],[ 1,one ],[ 512,one ] ],[],[],[ [ [ 7,6,1,512 ],[ 11,10,40000,40001,30,29,42,2,25,8,1 ] ] ],[ [ [ 7,6,1,512 ],[] ] ],[ 11 ],'IPRODUCTNAME',[ 7,[ [ [],11,11 ] ] ],[] ]).
+ 
+tw_i(2,[ [ 6,[ [ 7,8,8 ] ] ],[ 1,[ [ 7,1,1 ] ] ],[ 512,[ [ 7,10,3 ] ] ] ]).
+tw_i(3,[ [ 6,[ [ 7,8,8 ] ] ],[ 1,[ [ 7,1,1 ] ] ],[ 512,[ [ 7,10,3 ] ] ] ]).
+ 
+lwi_i(3,[ [ c([ t('null(',1),t('Countryid',23),t(')',4),t('.OR.',9),t('(',0),t(10,2),t(=,10),t('Countryid',23),t(')',4) ],[ 10 ]) ] ]).
+lwi_i(2,[ [] ]).
+ 
+ 
+ 
+ 
+ta_i(2,[ [ [ 7,8 ],[ 7,1 ],[ 7,10 ],[ 7,40000 ],[ 6,40001 ],[ 7,30 ],[ 7,29 ],[ 512,42 ],[ 1,2 ],[ 6,25 ],[ 7,11 ] ] ]).
+ta_i(3,[ [ [ 7,8 ],[ 7,1 ],[ 7,11 ],[ 7,10 ],[ 7,40000 ],[ 6,40001 ],[ 7,30 ],[ 7,29 ],[ 512,42 ],[ 1,2 ],[ 6,25 ] ] ]).
+ 
+las_i(2,[ [ 'Countryid','Productname','Productprice','Productcountryname','Categoryname',10,40000,40001,30,29,42,2,25,11,8,1 ] ]).
+las_i(3,[ [ 'Countryid',11,10,40000,40001,30,29,42,2,25,8,1 ] ]).
+ 
+lac_i(2,[ [ 'Countryid','Productname','Productprice','Productcountryname','Categoryname' ] ]).
+lac_i(3,[ [ 'Countryid' ] ]).
+ 
+ 
+lits_i('Products per Country',5,10).
+ 
+cls_i([ 0,0 ],[ 5,2264 ]).
+ 
+pos_i('Countryid',[ 0,0,0 ]).
+pos_i('Productname',[ 1,2,0 ]).
+pos_i('Productphoto',[ 1,2,101 ]).
+pos_i('Productprice',[ 1,2,1126 ]).
+pos_i('Productcountryname',[ 1,2,1139 ]).
+pos_i('Categoryname',[ 1,2,1190 ]).
+pos_i('Sellerphoto',[ 1,2,1241 ]).
+ 
+repeat_i(2,[ 1,2,[ 'Productname','Productphoto','Productprice','Productcountryname','Categoryname','Sellerphoto' ],[ 'Productname','Productprice','Productcountryname','Categoryname' ] ]).
+repeat_i(3,[ 1,2,[ 'Productname','Productphoto','Productprice','Productcountryname','Categoryname','Sellerphoto' ],[] ]).
+ 
+ 
+rule_i(0,datastore(1,'DS_LAST_CHANGE','')).
+rule_i(0,datastore(1,'LOCK_RETRY','10')).
+rule_i(0,datastore(1,'WAIT_RECORD','0')).
+rule_i(0,datastore(1,'ISOLATION_LEVEL','CR')).
+rule_i(0,datastore(1,'SQLSERVER_VERSION','10')).
+rule_i(0,datastore(1,'COMMENT_ON','No')).
+rule_i(0,datastore(1,'DFT_TMP_TBLSPACE','')).
+rule_i(0,datastore(1,'DFT_IDX_TBLSPACE','')).
+rule_i(0,datastore(1,'DFT_TBL_TBLSPACE','')).
+rule_i(0,datastore(1,'DCL_REF_INT_DB','Yes')).
+rule_i(0,datastore(1,'PRIMARY_KEY_TYPE','PK')).
+rule_i(0,datastore(1,'CS_SCHEMA','')).
+rule_i(0,datastore(1,'SORT_ATTRIBUTES','Yes')).
+rule_i(0,datastore(1,'JRN400','QSQJRN')).
+rule_i(0,datastore(1,'CREATE_SAVF','Yes')).
+rule_i(0,datastore(1,'PGMLIB','')).
+rule_i(0,datastore(1,'DTALIB','')).
+rule_i(0,datastore(1,'RecycleRWMin','30')).
+rule_i(0,datastore(1,'RecycleRWType','1')).
+rule_i(0,datastore(1,'RecycleRW','-1')).
+rule_i(0,datastore(1,'POOL_STARTUP','No')).
+rule_i(0,datastore(1,'POOLSIZE_RW','10')).
+rule_i(0,datastore(1,'UnlimitedRWPool','-1')).
+rule_i(0,datastore(1,'PoolRWEnabled','-1')).
+rule_i(0,datastore(1,'CS_RPCPGML','')).
+rule_i(0,datastore(1,'DS_READ_REPLICA','No')).
+rule_i(0,datastore(1,'JDBC_DATASOURCE','')).
+rule_i(0,datastore(1,'USE_JDBC_DATASOURCE','0')).
+rule_i(0,datastore(1,'DS_DBMS_ADDINFO','')).
+rule_i(0,datastore(1,'USER_PASSWORD','')).
+rule_i(0,datastore(1,'USER_ID','')).
+rule_i(0,datastore(1,'TRUSTED_CONNECTION','Yes')).
+rule_i(0,datastore(1,'CS_CONNECT','First')).
+rule_i(0,datastore(1,'DBMS_PORT','')).
+rule_i(0,datastore(1,'CS_SERVER','.\SQLEXPRESS')).
+rule_i(0,datastore(1,'CS_DBNAME',shoppingeq1)).
+rule_i(0,datastore(1,'CS_FLEDSNAME','')).
+rule_i(0,datastore(1,'CS_DRVNAME','sql server')).
+rule_i(0,datastore(1,'CS_DSNAME','')).
+rule_i(0,datastore(1,'DB_URL','')).
+rule_i(0,datastore(1,'JDBC_CUSTOM_URL','0')).
+rule_i(0,datastore(1,'JDBC_CUSTOM_DRIVER','')).
+rule_i(0,datastore(1,'JDBC_DRIVER','com.microsoft.sqlserver.jdbc.SQLServerDriver')).
+rule_i(0,datastore(1,'CONNECT_METHOD','OPSYS')).
+rule_i(0,datastore(1,'ACCESS_TECHNO','ADONET')).
+rule_i(0,datastore(1,'MAIN_DS','-1')).
+rule_i(0,datastore(1,'REORG_GEN','8')).
+rule_i(0,datastore(1,'HelpKeyword','20')).
+rule_i(0,datastore(1,'DBMS',12)).
+rule_i(0,datastore(1,'NAME','Default')).
+rule_i(0,prop(idNULLS_BEHAVIOR,idNB_Current)).
+rule_i(0,prop('PWFCallable','0')).
+rule_i(0,prop('ObjectVisibility','KnowledgeBase')).
+rule_i(0,prop('FullyQualifiedName','L6_ProductsPerCountry')).
+rule_i(0,prop('GenerateObject','-1')).
+rule_i(0,prop('Hint_firstrows','UMPV')).
+rule_i(0,prop('JOIN_TYPE','UMPV')).
+rule_i(0,prop('DBMS_JOINS','UMPV')).
+rule_i(0,prop('REFRESH_TOUT_TRIG','ALL')).
+rule_i(0,prop('REFRESH_TOUT','')).
+rule_i(0,prop('KEY_ENTER','UMPV')).
+rule_i(0,prop('KEY_CANCEL','UMPV')).
+rule_i(0,prop('KEY_REFRESH','UMPV')).
+rule_i(0,prop('KEY_HELP','UMPV')).
+rule_i(0,prop('ASSIGNED_FNC_KEYS','UMPV')).
+rule_i(0,prop('WEB_SECURITY_LEVEL','High')).
+rule_i(0,prop('HTTP_PROTOCOL','Unsecure')).
+rule_i(0,prop('USE_ENCRYPTION','NO')).
+rule_i(0,prop('FIRST_WD_DATEPICKER','UMPV')).
+rule_i(0,prop('WNUM_DATEPICKER','UMPV')).
+rule_i(0,prop(idUSE_WEB_DATEPICKER,'UMPV')).
+rule_i(0,prop('WebUX','SMOOTH')).
+rule_i(0,prop('STD_FUNC_OBJECT','Yes')).
+rule_i(0,prop('SPC_WARNINGS_DISABLED','spc0096 spc0107 spc0142')).
+rule_i(0,prop('WebApplication',idDefault)).
+rule_i(0,prop('COMPRESS_HTML','UMPV')).
+rule_i(0,prop('AUTO_REFRESH','VARS_CHANGE')).
+rule_i(0,prop('CACHE_EXPIRES','')).
+rule_i(0,prop('WEB_AUTO_FOCUS','UMPV')).
+rule_i(0,prop('OnSessionTimeout','Ignore')).
+rule_i(0,prop('OBJECT_METADATA','')).
+rule_i(0,prop('IsMain','0')).
+rule_i(0,prop(sessiontype,'RW')).
+rule_i(0,prop('SHOWMASTERPAGE_POPUP','0')).
+rule_i(0,prop('MasterPage',o(13,'General.UI.MasterUnanimoSidebar'))).
+rule_i(0,prop('WEB_COMP','No')).
+rule_i(0,prop('Theme',o(102,'EP8ADCH_SHC_CMGI'))).
+rule_i(0,prop('Folder',o(120,'Root Module'))).
+rule_i(0,prop('ObjDesc','L6_Products Per Country')).
+rule_i(0,prop('ObjName','L6_ProductsPerCountry')).
+rule_i(0,maingen(41)).
+ 
+a_i(1,3,t,7,[],[ [ [ [],11,11 ] ],'IPRODUCTNAME',[] ]).
+a_i(2,3,r,6,[],[ [ [ 7,8,8 ] ],'ISELLEREQ1',[] ]).
+a_i(3,3,r,1,[],[ [ [ 7,1,1 ] ],'ICATEGORYEQ1',[] ]).
+a_i(4,3,r,512,[],[ [ [ 7,10,3 ] ],'ICOUNTRYEQ1',[] ]).
+a_i(5,2,d,t('Countryid',23),[],[ 3,4,[ [ [ 2,3 ],[ 2,4 ] ],n,[ [ 2,many ] ],[],[],[ 4 ],[],[],[] ],empty,'All' ]).
+a_i(6,2,t,7,[],[ [],'IPRODUCTNAME',[] ]).
+a_i(7,2,r,6,[],[ [ [ 7,8,8 ] ],'ISELLEREQ1',[] ]).
+a_i(8,2,r,1,[],[ [ [ 7,1,1 ] ],'ICATEGORYEQ1',[] ]).
+a_i(9,2,r,512,[],[ [ [ 7,10,3 ] ],'ICOUNTRYEQ1',[] ]).
+a_i(10,3,c,0,[],[ c([ t('null(',1),t('Countryid',23),t(')',4),t('.OR.',9),t('(',0),t(10,2),t(=,10),t('Countryid',23),t(')',4) ],[ 10 ]) ]).
+ 
+v_i(t,i,1,11).
+v_i(t,o,1,8).
+v_i(t,o,1,1).
+v_i(t,o,1,10).
+v_i(t,o,1,40000).
+v_i(t,o,1,30).
+v_i(t,o,1,29).
+v_i(r,i,2,8).
+v_i(r,o,2,40001).
+v_i(r,o,2,25).
+v_i(r,i,3,1).
+v_i(r,o,3,2).
+v_i(r,i,4,10).
+v_i(r,o,4,42).
+v_i(d,i,5,[]).
+v_i(d,o,5,'Countryid').
+v_i(t,i,6,[]).
+v_i(t,o,6,8).
+v_i(t,o,6,1).
+v_i(t,o,6,10).
+v_i(t,o,6,40000).
+v_i(t,o,6,30).
+v_i(t,o,6,29).
+v_i(t,o,6,11).
+v_i(r,i,7,8).
+v_i(r,o,7,40001).
+v_i(r,o,7,25).
+v_i(r,i,8,1).
+v_i(r,o,8,2).
+v_i(r,i,9,10).
+v_i(r,o,9,42).
+v_i(c,i,10,10).
+v_i(c,o,10,[]).
+ 
+ 
+ 
+ 
+ 
+ 
+attri_i(4,[ 'CountryEQ1Name',char,50,0,'',0,'Country EQ1 Name','',0 ]).
+attri_i(9,[ 'ProductEQ1Id',int,4,0,'ZZZ9',0,'Product EQ1 Id','',0 ]).
+attri_i(3,[ 'CountryEQ1Id',int,4,0,'ZZZ9',0,'Country EQ1 Id','',0 ]).
+attri_i(1,[ 'CategoryEQ1Id',int,4,0,'ZZZ9',0,'Category EQ1 Id','',0 ]).
+attri_i(8,[ 'SellerEQ1Id',int,4,0,'ZZZ9',0,'Seller EQ1 Id','',0 ]).
+attri_i(10,[ 'ProductEQ1CountryId',int,4,0,'ZZZ9',0,'Product EQ1 Country Id','',0 ]).
+attri_i(30,[ 'ProductEQ1Photo',bits,4,0,'',0,'Product EQ1 Photo','',0 ]).
+attri_i(29,[ 'ProductEQ1Price',int,10,2,'ZZZZZZ9.99',0,'Product EQ1 Price','',0 ]).
+attri_i(42,[ 'ProductEQ1CountryName',char,50,0,'',0,'Product EQ1 Country Name','',0 ]).
+attri_i(2,[ 'CategoryEQ1Name',char,50,0,'',0,'Category EQ1 Name','',0 ]).
+attri_i(25,[ 'SellerEQ1Photo',bits,4,0,'',0,'Seller EQ1 Photo','',0 ]).
+attri_i(11,[ 'ProductEQ1Name',char,80,0,'',0,'Product EQ1 Name','',0 ]).
+attri_i(40001,[ 'SellerEQ1Photo_GXI',svchar,2048,0,'',0,'',[],0 ]).
+attri_i('Sellerphoto_GXI',[ 'Sellerphoto_GXI',svchar,2048,0,'',0,'',[],14 ]).
+attri_i(40000,[ 'ProductEQ1Photo_GXI',svchar,2048,0,'',0,'',[],0 ]).
+attri_i('Productphoto_GXI',[ 'Productphoto_GXI',svchar,2048,0,'',0,'',[],13 ]).
+attri_i('Sellerphoto',[ 'SellerPhoto',bits,1024,0,'',0,'Seller Photo','',11 ]).
+attri_i('Categoryname',[ 'CategoryName',char,50,0,'',0,'Category Name','',10 ]).
+attri_i('Productcountryname',[ 'ProductCountryName',char,50,0,'',0,'Product Country Name','',9 ]).
+attri_i('Productprice',[ 'ProductPrice',int,12,2,'ZZZZZZZZ9.99',0,'Product Price','',8 ]).
+attri_i('Productphoto',[ 'ProductPhoto',bits,1024,0,'',0,'Product Photo','',7 ]).
+attri_i('Productname',[ 'ProductName',char,100,0,'',0,'Product Name','',6 ]).
+attri_i('Countryid',[ 'CountryId',int,4,0,'ZZZ9',0,'Country Id','',5 ]).
+ 
+table_i(2,[ 'CountryEQ1',[ 3,4 ],'Country EQ1','CountryEQ1' ]).
+table_i(1,[ 'CategoryEQ1',[ 1,2 ],'Category EQ1','CategoryEQ1' ]).
+table_i(512,[ 'CountryEQ1',[ 10,42 ],'Country EQ1','CountryEQ1' ]).
+table_i(6,[ 'SellerEQ1',[ 8,25,40001 ],'Seller EQ1','SellerEQ1' ]).
+table_i(7,[ 'ProductEQ1',[ 9,11,29,30,40000,8,10,1 ],'','ProductEQ1' ]).
+ 
+index_i(7,[ 'IPRODUCTEQ1',u,[ 9 ],'IProductEQ1' ]).
+index_i(7,[ 'IPRODUCTNAME',k,[ 11 ],'IProductName' ]).
+index_i(6,[ 'ISELLEREQ1',u,[ 8 ],'ISellerEQ1' ]).
+index_i(1,[ 'ICATEGORYEQ1',u,[ 1 ],'ICategoryEQ1' ]).
+index_i(512,[ 'ICOUNTRYEQ1',u,[ 10 ],'ICountryEQ1' ]).
+index_i(512,[ 'ICOUNTRYEQ1NAME',k,[ 42 ],'ICountryEQ1Name' ]).
+index_i(2,[ 'ICOUNTRYEQ1',u,[ 3 ],'ICountryEQ1' ]).
+index_i(2,[ 'ICOUNTRYEQ1NAME',k,[ 4 ],'ICountryEQ1Name' ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+add_att_i(bits,2,'Productphoto_GXI','Productphoto','Productphoto_GXI',[ svchar,2048,0,0 ]).
+add_att_i(bits,2,40000,30,'ProductEQ1Photo_GXI',[ svchar,2048,0,0 ]).
+add_att_i(bits,2,'Sellerphoto_GXI','Sellerphoto','Sellerphoto_GXI',[ svchar,2048,0,0 ]).
+add_att_i(bits,2,40001,25,'SellerEQ1Photo_GXI',[ svchar,2048,0,0 ]).
+add_att_i(bits,2,40002,15,'CountryEQ1Flag_GXI',[ svchar,2048,0,0 ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+map_i(512,a,42,[ 'CountryEQ1Name' ]).
+map_i(512,a,10,[ 'CountryEQ1Id' ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+break_i(3,nvg,2,[ 11 ],[ [ 11,25,2,42,29,30,40001,40000 ],[ 10 ],[] ]).
+break_i(2,nvg,1,[ 11 ],[ [ 11 ],[],[] ]).
+ 
+b_group_i(2,1,lit,0,1,1).
+b_group_i(2,2,lit,0,2,1).
+b_group_i(2,3,nvg,3,2,2).
+b_group_i(3,1,lit,0,3,7).
+b_group_i(2,4,lit,0,15,0).
+ 
+b_line_i(1,2,1,cmd,1,[ t('',146,1,0),t([ t('Grid1',3,1,7),t('Load',3,1,13) ],29,1,13) ]).
+b_line_i(2,3,1,cmd,3,[ t('',121,2,0),t(table,3,2,14),t(7,3,2,14),t('ORDER',39,2,34),t(11,2,2,40) ]).
+b_line_i(6,3,1,cmd,4,[ t('',107,6,0),t('Productname',23,4,0),t(=,10,4,0),t(11,2,4,0) ]).
+b_line_i(7,3,1,cmd,4,[ t('',107,7,0),t('Productphoto',23,4,0),t(=,10,4,0),t(30,2,4,0) ]).
+b_line_i([ 7,1 ],3,1,cmd,4,[ t('',107,7,0),t('Productphoto_GXI',23,4,0),t(=,10,4,0),t(40000,2,4,0) ]).
+b_line_i(8,3,1,cmd,5,[ t('',107,8,0),t('Productprice',23,5,0),t(=,10,5,0),t(29,2,5,0) ]).
+b_line_i(9,3,1,cmd,5,[ t('',107,9,0),t('Productcountryname',23,5,0),t(=,10,5,0),t(42,2,5,0) ]).
+b_line_i(10,3,1,cmd,5,[ t('',107,10,0),t('Categoryname',23,5,0),t(=,10,5,0),t(2,2,5,0) ]).
+b_line_i(11,3,1,cmd,5,[ t('',107,11,0),t('Sellerphoto',23,5,0),t(=,10,5,0),t(25,2,5,0) ]).
+b_line_i([ 11,1 ],3,1,cmd,5,[ t('',107,11,0),t('Sellerphoto_GXI',23,5,0),t(=,10,5,0),t(40001,2,5,0) ]).
+b_line_i(13,3,1,cmd,7,[ t('',107,13,0),t([ t('Grid1',3,0,0),t('load(',1,0,0) ],31,0,0),t(')',4,0,0) ]).
+b_line_i(14,3,1,cmd,7,[ t('',128,14,0) ]).
+b_line_i(15,2,4,cmd,14,[ t('',147,15,0) ]).
+ 
+sf_break_i(14,2).
+ 
+ 
+ 
+has_load_i(2).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+html_i(2,div(2)).
+ 
+html_sub_i(2,3,html_i(0,div(3))).
+html_sub_i(3,4,html_i(0,div(4))).
+html_sub_i(4,5,html_i(0,div(5))).
+html_sub_i(5,6,html_i(0,t('Products per Country',3))).
+html_sub_i(3,7,html_i(1,div(7))).
+html_sub_i(7,8,html_i(0,div(8))).
+html_sub_i(8,9,html_i(0,div(9))).
+html_sub_i(9,10,html_i(0,div(10))).
+html_sub_i(10,11,html_i(0,t('Countryid',23))).
+html_sub_i(3,12,html_i(2,div(12))).
+html_sub_i(12,13,html_i(0,div(13))).
+html_sub_i(13,14,html_i(0,s(14))).
+ 
+html_tags_i(1,'Class','form-horizontal Form').
+html_tags_i(2,'data-gx-base-lib',none).
+html_tags_i(2,'data-abstract-form','').
+html_tags_i(6,'ControlType','').
+html_tags_i(9,'data-gx-att','var:5').
+html_tags_i(11,'data-gx-att','var:5').
+ 
+html_comp_i(2,'Isabstractlayoutcontrol',0,d,[ bool ]).
+html_comp_i(2,'Class','Section',d,[ str ]).
+html_comp_i(2,'Id','',d,[ str ]).
+html_comp_i(2,'Height',measure(0,px),d,[ measure ]).
+html_comp_i(2,'Width',measure(0,px),d,[ measure ]).
+html_comp_i(2,'Semanticcontent',div,d,[ str ]).
+html_comp_i(2,'Align',left,d,[ str ]).
+html_comp_i(2,'Valign',top,d,[ str ]).
+html_comp_i(3,'Isabstractlayoutcontrol',0,d,[ bool ]).
+html_comp_i(3,'Class','Table',v,[ str ]).
+html_comp_i(3,'Id','Maintable',v,[ str ]).
+html_comp_i(3,'Height',measure(0,px),d,[ measure ]).
+html_comp_i(3,'Width',measure(0,px),d,[ measure ]).
+html_comp_i(3,'Semanticcontent',div,d,[ str ]).
+html_comp_i(3,'Align',left,d,[ str ]).
+html_comp_i(3,'Valign',top,d,[ str ]).
+html_comp_i(4,'Isabstractlayoutcontrol',0,d,[ bool ]).
+html_comp_i(4,'Class',row,v,[ str ]).
+html_comp_i(4,'Id','',d,[ str ]).
+html_comp_i(4,'Height',measure(0,px),d,[ measure ]).
+html_comp_i(4,'Width',measure(0,px),d,[ measure ]).
+html_comp_i(4,'Semanticcontent',div,d,[ str ]).
+html_comp_i(4,'Align',left,d,[ str ]).
+html_comp_i(4,'Valign',top,d,[ str ]).
+html_comp_i(5,'Isabstractlayoutcontrol',0,d,[ bool ]).
+html_comp_i(5,'Class','col-xs-12',v,[ str ]).
+html_comp_i(5,'Id','',d,[ str ]).
+html_comp_i(5,'Height',measure(0,px),d,[ measure ]).
+html_comp_i(5,'Width',measure(0,px),d,[ measure ]).
+html_comp_i(5,'Semanticcontent',div,d,[ str ]).
+html_comp_i(5,'Align',left,d,[ str ]).
+html_comp_i(5,'Valign',top,d,[ str ]).
+html_comp_i(6,'Isabstractlayoutcontrol',0,d,[ bool ]).
+html_comp_i(6,'Caption','Products per Country',d,[ str ]).
+html_comp_i(6,'Id','Textblock1',v,[ str ]).
+html_comp_i(6,'Class','TextBlock',v,[ str ]).
+html_comp_i(6,'Event','',d,[ str ]).
+html_comp_i(6,'Returnonclick',0,d,[ bool ]).
+html_comp_i(6,'Gxformat',0,d,[ num ]).
+html_comp_i(6,'Title','',d,[ str ]).
+html_comp_i(6,'Fill',-1,d,[ bool ]).
+html_comp_i(6,'Backcolor',rgb(255,255,255),d,[ color ]).
+html_comp_i(6,'Forecolor',rgb(0,0,0),d,[ color ]).
+html_comp_i(6,'Font','',d,[ str ]).
+html_comp_i(7,'Isabstractlayoutcontrol',0,d,[ bool ]).
+html_comp_i(7,'Class',row,v,[ str ]).
+html_comp_i(7,'Id','',d,[ str ]).
+html_comp_i(7,'Height',measure(0,px),d,[ measure ]).
+html_comp_i(7,'Width',measure(0,px),d,[ measure ]).
+html_comp_i(7,'Semanticcontent',div,d,[ str ]).
+html_comp_i(7,'Align',left,d,[ str ]).
+html_comp_i(7,'Valign',top,d,[ str ]).
+html_comp_i(8,'Isabstractlayoutcontrol',0,d,[ bool ]).
+html_comp_i(8,'Class','col-xs-12',v,[ str ]).
+html_comp_i(8,'Id','',d,[ str ]).
+html_comp_i(8,'Height',measure(0,px),d,[ measure ]).
+html_comp_i(8,'Width',measure(0,px),d,[ measure ]).
+html_comp_i(8,'Semanticcontent',div,d,[ str ]).
+html_comp_i(8,'Align',left,d,[ str ]).
+html_comp_i(8,'Valign',top,d,[ str ]).
+html_comp_i(9,'Isabstractlayoutcontrol',0,d,[ bool ]).
+html_comp_i(9,'Class','form-group gx-form-group ',v,[ str ]).
+html_comp_i(9,'Id','',d,[ str ]).
+html_comp_i(9,'Height',measure(0,px),d,[ measure ]).
+html_comp_i(9,'Width',measure(0,px),d,[ measure ]).
+html_comp_i(9,'Semanticcontent',div,d,[ str ]).
+html_comp_i(9,'Align',left,d,[ str ]).
+html_comp_i(9,'Valign',top,d,[ str ]).
+html_comp_i(10,'Isabstractlayoutcontrol',0,d,[ bool ]).
+html_comp_i(10,'Class','col-sm-9 gx-attribute',v,[ str ]).
+html_comp_i(10,'Id','',d,[ str ]).
+html_comp_i(10,'Height',measure(0,px),d,[ measure ]).
+html_comp_i(10,'Width',measure(0,px),d,[ measure ]).
+html_comp_i(10,'Semanticcontent',div,d,[ str ]).
+html_comp_i(10,'Align',left,d,[ str ]).
+html_comp_i(10,'Valign',top,d,[ str ]).
+html_comp_i(11,'Isabstractlayoutcontrol',0,d,[ bool ]).
+html_comp_i(11,'Colcount',50,d,[ num ]).
+html_comp_i(11,'Attid',-5,v,[ num ]).
+html_comp_i(11,'Class','Attribute',v,[ str ]).
+html_comp_i(11,'Controlname','&Countryid',d,[ str ]).
+html_comp_i(11,'Returnonclick',0,v,[ bool ]).
+html_comp_i(11,'Captionclass','col-sm-3 AttributeLabel',v,[ str ]).
+html_comp_i(11,'Captionstyle','',v,[ str ]).
+html_comp_i(11,'Captionposition','Left',v,[ str ]).
+html_comp_i(11,'Captionvalue','Country Id',d,[ str ]).
+html_comp_i(11,'Layoutclass','col-sm-9',v,[ str ]).
+html_comp_i(11,'Controltype',4,v,[ num ]).
+html_comp_i(11,'Datasourcefrom','Attributes',d,[ str ]).
+html_comp_i(11,'Controlitemvalues',3,v,[ num ]).
+html_comp_i(11,'Controlitemdescription',4,v,[ num ]).
+html_comp_i(11,'Controlsortdescription',-1,d,[ bool ]).
+html_comp_i(11,'Controlwhere','$[]$',v,[ str ]).
+html_comp_i(11,'Controlrestrictedby','$[]$',v,[ str ]).
+html_comp_i(11,'Addemptyitem',-1,v,[ bool ]).
+html_comp_i(11,'Emptyitemtext','All',v,[ str ]).
+html_comp_i(11,'Notifycontextchange',0,d,[ bool ]).
+html_comp_i(11,'Emptyasnull','Yes',d,[ str ]).
+html_comp_i(11,'Readonly',0,v,[ bool ]).
+html_comp_i(11,'Autocomplete',-1,d,[ bool ]).
+html_comp_i(11,'Autoresize',-1,d,[ bool ]).
+html_comp_i(11,'Gxwidth',measure(50,chr),d,[ measure ]).
+html_comp_i(11,'Ismultiline',0,d,[ bool ]).
+html_comp_i(11,'Maxtextnumberlines',0,d,[ num ]).
+html_comp_i(11,'Fill',-1,d,[ bool ]).
+html_comp_i(11,'Backcolor',rgb(255,255,255),d,[ color ]).
+html_comp_i(11,'Forecolor',rgb(0,0,0),d,[ color ]).
+html_comp_i(11,'Font',font('Verdana',12,[]),d,[ font ]).
+html_comp_i(11,'Horizontalalignment',left,d,[ str ]).
+html_comp_i(11,'Title','',d,[ str ]).
+html_comp_i(11,'Invitemsg','',v,[ str ]).
+html_comp_i(12,'Isabstractlayoutcontrol',0,d,[ bool ]).
+html_comp_i(12,'Class',row,v,[ str ]).
+html_comp_i(12,'Id','',d,[ str ]).
+html_comp_i(12,'Height',measure(0,px),d,[ measure ]).
+html_comp_i(12,'Width',measure(0,px),d,[ measure ]).
+html_comp_i(12,'Semanticcontent',div,d,[ str ]).
+html_comp_i(12,'Align',left,d,[ str ]).
+html_comp_i(12,'Valign',top,d,[ str ]).
+html_comp_i(13,'Isabstractlayoutcontrol',0,d,[ bool ]).
+html_comp_i(13,'Class','col-xs-12',v,[ str ]).
+html_comp_i(13,'Id','',d,[ str ]).
+html_comp_i(13,'Height',measure(0,px),d,[ measure ]).
+html_comp_i(13,'Width',measure(0,px),d,[ measure ]).
+html_comp_i(13,'Semanticcontent',div,d,[ str ]).
+html_comp_i(13,'Align',left,d,[ str ]).
+html_comp_i(13,'Valign',top,d,[ str ]).
+html_comp_i(14,'Isabstractlayoutcontrol',-1,v,[ bool ]).
+html_comp_i(14,'Controlname','Grid1',v,[ str ]).
+html_comp_i(14,'Controlwhere','',d,[ str ]).
+html_comp_i(14,'Controlunique','',d,[ str ]).
+html_comp_i(14,'Save_state',0,d,[ bool ]).
+html_comp_i(14,'Iddataselector','',d,[ str ]).
+html_comp_i(14,'Sflrender','',d,[ str ]).
+html_comp_i(14,'Class','Grid',v,[ str ]).
+html_comp_i(14,'Prop_emptydatasettext','',d,[ str ]).
+html_comp_i(14,'Autoresize',-1,d,[ bool ]).
+html_comp_i(14,'Gxwidth',measure(0,px),d,[ measure ]).
+html_comp_i(14,'Gxheight',measure(0,px),d,[ measure ]).
+html_comp_i(14,'Maxcols',1,d,[ num ]).
+html_comp_i(14,'Maxrows',0,d,[ num ]).
+html_comp_i(14,'Header','',d,[ str ]).
+html_comp_i(14,'Title','',d,[ str ]).
+html_comp_i(14,'Linescolor',rgb(0,0,0),d,[ color ]).
+html_comp_i(14,'Linesfont',font('Courier New',9,[]),d,[ font ]).
+html_comp_i(14,'Titlecolor',rgb(0,0,0),d,[ color ]).
+html_comp_i(14,'Titlefont',font('Microsoft Sans Serif',8,[ bold ]),d,[ font ]).
+html_comp_i(14,'Align',left,d,[ str ]).
+html_comp_i(14,'Cellpadding','1',d,[ str ]).
+html_comp_i(14,'Cellspacing','2',d,[ str ]).
+html_comp_i(14,'Sortable',-1,d,[ bool ]).
+html_comp_i(14,'Allowdrop',0,d,[ bool ]).
+html_comp_i(14,'Allowdrag',0,d,[ bool ]).
+html_comp_i(14,'Notifycontextchange',0,d,[ bool ]).
+html_comp_i(14,'Allowcollapsing',0,d,[ bool ]).
+html_comp_i(14,'Allowselection',0,d,[ bool ]).
+html_comp_i(15,'Isabstractlayoutcontrol',0,d,[ bool ]).
+html_comp_i(15,'Colcount',80,d,[ num ]).
+html_comp_i(15,'Colattid',-6,v,[ num ]).
+html_comp_i(15,'Controlname','&Productname',d,[ str ]).
+html_comp_i(15,'Class','Attribute',v,[ str ]).
+html_comp_i(15,'Columnclass','',d,[ str ]).
+html_comp_i(15,'Returnonclick',0,d,[ bool ]).
+html_comp_i(15,'Controltype',2,d,[ num ]).
+html_comp_i(15,'Inputtype',0,d,[ num ]).
+html_comp_i(15,'Editautocomplete',0,d,[ num ]).
+html_comp_i(15,'Autocorrection',-1,d,[ bool ]).
+html_comp_i(15,'Autocapitalization','FirstWord',d,[ str ]).
+html_comp_i(15,'Notifycontextchange',0,d,[ bool ]).
+html_comp_i(15,'Colreadonly',0,d,[ bool ]).
+html_comp_i(15,'Autocomplete',-1,d,[ bool ]).
+html_comp_i(15,'Emptyasnull','Yes',d,[ str ]).
+html_comp_i(15,'Ispassword',0,d,[ bool ]).
+html_comp_i(15,'Colautoresize',-1,d,[ bool ]).
+html_comp_i(15,'Colwidth',measure(0,px),d,[ measure ]).
+html_comp_i(15,'Height',measure(17,px),d,[ measure ]).
+html_comp_i(15,'Collinesfont',font('Courier New',9,[]),d,[ font ]).
+html_comp_i(15,'Collinescolor',rgb(0,0,0),d,[ color ]).
+html_comp_i(15,'Coltitle','Product Name',d,[ str ]).
+html_comp_i(15,'Coltitlefont',font('Microsoft Sans Serif',8,[ bold ]),d,[ font ]).
+html_comp_i(15,'Coltitlecolor',rgb(0,0,0),d,[ color ]).
+html_comp_i(15,'Horizontalalignment',left,d,[ str ]).
+html_comp_i(15,'Gxformat',0,d,[ num ]).
+html_comp_i(15,'Colvisible',-1,d,[ bool ]).
+html_comp_i(15,'Title','',d,[ str ]).
+html_comp_i(15,'Invitemsg','',d,[ str ]).
+html_comp_i(16,'Isabstractlayoutcontrol',0,d,[ bool ]).
+html_comp_i(16,'Colcount',5,d,[ num ]).
+html_comp_i(16,'Colattid',-7,v,[ num ]).
+html_comp_i(16,'Controlname','&Productphoto',d,[ str ]).
+html_comp_i(16,'Class','Image',v,[ str ]).
+html_comp_i(16,'Columnclass','',d,[ str ]).
+html_comp_i(16,'Returnonclick',0,d,[ bool ]).
+html_comp_i(16,'Eventgx','',d,[ str ]).
+html_comp_i(16,'Controltype',2,d,[ num ]).
+html_comp_i(16,'Inputtype',0,d,[ num ]).
+html_comp_i(16,'Notifycontextchange',0,d,[ bool ]).
+html_comp_i(16,'Autocomplete',0,d,[ bool ]).
+html_comp_i(16,'Emptyasnull','Yes',d,[ str ]).
+html_comp_i(16,'Colautoresize',-1,d,[ bool ]).
+html_comp_i(16,'Colwidth',measure(0,px),d,[ measure ]).
+html_comp_i(16,'Height',measure(17,px),d,[ measure ]).
+html_comp_i(16,'Coltitle','Product Photo',d,[ str ]).
+html_comp_i(16,'Coltitlefont',font('Microsoft Sans Serif',8,[ bold ]),d,[ font ]).
+html_comp_i(16,'Coltitlecolor',rgb(0,0,0),d,[ color ]).
+html_comp_i(16,'Colvisible',-1,d,[ bool ]).
+html_comp_i(16,'Border','0',d,[ str ]).
+html_comp_i(16,'Alt','',d,[ str ]).
+html_comp_i(16,'Title','',d,[ str ]).
+html_comp_i(16,'Hspace',0,d,[ num ]).
+html_comp_i(16,'Vspace',0,d,[ num ]).
+html_comp_i(17,'Isabstractlayoutcontrol',0,d,[ bool ]).
+html_comp_i(17,'Colcount',12,d,[ num ]).
+html_comp_i(17,'Colattid',-8,v,[ num ]).
+html_comp_i(17,'Controlname','&Productprice',d,[ str ]).
+html_comp_i(17,'Class','Attribute',v,[ str ]).
+html_comp_i(17,'Columnclass','',d,[ str ]).
+html_comp_i(17,'Returnonclick',0,d,[ bool ]).
+html_comp_i(17,'Controltype',2,d,[ num ]).
+html_comp_i(17,'Inputtype',0,d,[ num ]).
+html_comp_i(17,'Notifycontextchange',0,d,[ bool ]).
+html_comp_i(17,'Colreadonly',0,d,[ bool ]).
+html_comp_i(17,'Autocomplete',-1,d,[ bool ]).
+html_comp_i(17,'Emptyasnull','Yes',d,[ str ]).
+html_comp_i(17,'Ispassword',0,d,[ bool ]).
+html_comp_i(17,'Colautoresize',-1,d,[ bool ]).
+html_comp_i(17,'Colwidth',measure(0,px),d,[ measure ]).
+html_comp_i(17,'Height',measure(17,px),d,[ measure ]).
+html_comp_i(17,'Collinesfont',font('Courier New',9,[]),d,[ font ]).
+html_comp_i(17,'Collinescolor',rgb(0,0,0),d,[ color ]).
+html_comp_i(17,'Coltitle','Product Price',d,[ str ]).
+html_comp_i(17,'Coltitlefont',font('Microsoft Sans Serif',8,[ bold ]),d,[ font ]).
+html_comp_i(17,'Coltitlecolor',rgb(0,0,0),d,[ color ]).
+html_comp_i(17,'Horizontalalignment',right,d,[ str ]).
+html_comp_i(17,'Gxformat',0,d,[ num ]).
+html_comp_i(17,'Colvisible',-1,d,[ bool ]).
+html_comp_i(17,'Title','',d,[ str ]).
+html_comp_i(17,'Invitemsg','',d,[ str ]).
+html_comp_i(18,'Isabstractlayoutcontrol',0,d,[ bool ]).
+html_comp_i(18,'Colcount',50,d,[ num ]).
+html_comp_i(18,'Colattid',-9,v,[ num ]).
+html_comp_i(18,'Controlname','&Productcountryname',d,[ str ]).
+html_comp_i(18,'Class','Attribute',v,[ str ]).
+html_comp_i(18,'Columnclass','',d,[ str ]).
+html_comp_i(18,'Returnonclick',0,d,[ bool ]).
+html_comp_i(18,'Controltype',2,d,[ num ]).
+html_comp_i(18,'Inputtype',0,d,[ num ]).
+html_comp_i(18,'Editautocomplete',0,d,[ num ]).
+html_comp_i(18,'Autocorrection',-1,d,[ bool ]).
+html_comp_i(18,'Autocapitalization','FirstWord',d,[ str ]).
+html_comp_i(18,'Notifycontextchange',0,d,[ bool ]).
+html_comp_i(18,'Colreadonly',0,d,[ bool ]).
+html_comp_i(18,'Autocomplete',-1,d,[ bool ]).
+html_comp_i(18,'Emptyasnull','Yes',d,[ str ]).
+html_comp_i(18,'Ispassword',0,d,[ bool ]).
+html_comp_i(18,'Colautoresize',-1,d,[ bool ]).
+html_comp_i(18,'Colwidth',measure(0,px),d,[ measure ]).
+html_comp_i(18,'Height',measure(17,px),d,[ measure ]).
+html_comp_i(18,'Collinesfont',font('Courier New',9,[]),d,[ font ]).
+html_comp_i(18,'Collinescolor',rgb(0,0,0),d,[ color ]).
+html_comp_i(18,'Coltitle','Product Country Name',d,[ str ]).
+html_comp_i(18,'Coltitlefont',font('Microsoft Sans Serif',8,[ bold ]),d,[ font ]).
+html_comp_i(18,'Coltitlecolor',rgb(0,0,0),d,[ color ]).
+html_comp_i(18,'Horizontalalignment',left,d,[ str ]).
+html_comp_i(18,'Gxformat',0,d,[ num ]).
+html_comp_i(18,'Colvisible',-1,d,[ bool ]).
+html_comp_i(18,'Title','',d,[ str ]).
+html_comp_i(18,'Invitemsg','',d,[ str ]).
+html_comp_i(19,'Isabstractlayoutcontrol',0,d,[ bool ]).
+html_comp_i(19,'Colcount',50,d,[ num ]).
+html_comp_i(19,'Colattid',-10,v,[ num ]).
+html_comp_i(19,'Controlname','&Categoryname',d,[ str ]).
+html_comp_i(19,'Class','Attribute',v,[ str ]).
+html_comp_i(19,'Columnclass','',d,[ str ]).
+html_comp_i(19,'Returnonclick',0,d,[ bool ]).
+html_comp_i(19,'Controltype',2,d,[ num ]).
+html_comp_i(19,'Inputtype',0,d,[ num ]).
+html_comp_i(19,'Editautocomplete',0,d,[ num ]).
+html_comp_i(19,'Autocorrection',-1,d,[ bool ]).
+html_comp_i(19,'Autocapitalization','FirstWord',d,[ str ]).
+html_comp_i(19,'Notifycontextchange',0,d,[ bool ]).
+html_comp_i(19,'Colreadonly',0,d,[ bool ]).
+html_comp_i(19,'Autocomplete',-1,d,[ bool ]).
+html_comp_i(19,'Emptyasnull','Yes',d,[ str ]).
+html_comp_i(19,'Ispassword',0,d,[ bool ]).
+html_comp_i(19,'Colautoresize',-1,d,[ bool ]).
+html_comp_i(19,'Colwidth',measure(0,px),d,[ measure ]).
+html_comp_i(19,'Height',measure(17,px),d,[ measure ]).
+html_comp_i(19,'Collinesfont',font('Courier New',9,[]),d,[ font ]).
+html_comp_i(19,'Collinescolor',rgb(0,0,0),d,[ color ]).
+html_comp_i(19,'Coltitle','Category Name',d,[ str ]).
+html_comp_i(19,'Coltitlefont',font('Microsoft Sans Serif',8,[ bold ]),d,[ font ]).
+html_comp_i(19,'Coltitlecolor',rgb(0,0,0),d,[ color ]).
+html_comp_i(19,'Horizontalalignment',left,d,[ str ]).
+html_comp_i(19,'Gxformat',0,d,[ num ]).
+html_comp_i(19,'Colvisible',-1,d,[ bool ]).
+html_comp_i(19,'Title','',d,[ str ]).
+html_comp_i(19,'Invitemsg','',d,[ str ]).
+html_comp_i(20,'Isabstractlayoutcontrol',0,d,[ bool ]).
+html_comp_i(20,'Colcount',5,d,[ num ]).
+html_comp_i(20,'Colattid',-11,v,[ num ]).
+html_comp_i(20,'Controlname','&Sellerphoto',d,[ str ]).
+html_comp_i(20,'Class','Image',v,[ str ]).
+html_comp_i(20,'Columnclass','',d,[ str ]).
+html_comp_i(20,'Returnonclick',0,d,[ bool ]).
+html_comp_i(20,'Eventgx','',d,[ str ]).
+html_comp_i(20,'Controltype',2,d,[ num ]).
+html_comp_i(20,'Inputtype',0,d,[ num ]).
+html_comp_i(20,'Notifycontextchange',0,d,[ bool ]).
+html_comp_i(20,'Autocomplete',0,d,[ bool ]).
+html_comp_i(20,'Emptyasnull','Yes',d,[ str ]).
+html_comp_i(20,'Colautoresize',-1,d,[ bool ]).
+html_comp_i(20,'Colwidth',measure(0,px),d,[ measure ]).
+html_comp_i(20,'Height',measure(17,px),d,[ measure ]).
+html_comp_i(20,'Coltitle','Seller Photo',d,[ str ]).
+html_comp_i(20,'Coltitlefont',font('Microsoft Sans Serif',8,[ bold ]),d,[ font ]).
+html_comp_i(20,'Coltitlecolor',rgb(0,0,0),d,[ color ]).
+html_comp_i(20,'Colvisible',-1,d,[ bool ]).
+html_comp_i(20,'Border','0',d,[ str ]).
+html_comp_i(20,'Alt','',d,[ str ]).
+html_comp_i(20,'Title','',d,[ str ]).
+html_comp_i(20,'Hspace',0,d,[ num ]).
+html_comp_i(20,'Vspace',0,d,[ num ]).
+ 
+ 
+ 
+ 
+ 
+ 
+warn_gen_i(msg([],spc0053,[ 'Conditional constraint "',[ att(2,10),' ',=,' ',att(2,'&Countryid') ],'" cannot be generated',[ ' in group starting at line ','2','' ],'. Changed to standard constraint.' ])).
+ 
+ 
+ 
+lit_i(6,1,t('Products per Country',3),[ ctlname('Textblock1') ]).
+lit_i(5,1,div(5),[ ctlname('') ]).
+lit_i(4,1,div(4),[ ctlname('') ]).
+lit_i(11,1,t('Countryid',23),[ ctlname('&Countryid'),ctrltype(dyncombo,11),pos(11),ispwd(0),e2n(1),width(0),rect(0,0,10,10),title('Nothing') ]).
+lit_i(10,1,div(10),[ ctlname('') ]).
+lit_i(9,1,div(9),[ ctlname('') ]).
+lit_i(8,1,div(8),[ ctlname('') ]).
+lit_i(7,1,div(7),[ ctlname('') ]).
+lit_i(15,1,s(t('Productname',23),14),[ ctlname('&Productname'),ctrltype(edit,15),pos(15),ispwd(0),e2n(1),width(0),rect(0,0,10,10),title('Nothing') ]).
+lit_i(16,1,s(t('Productphoto',23),14),[ ctlname('&Productphoto'),ctrltype(edit,16),pos(16),readonly,ispwd(0),e2n(1),width(0),rect(0,0,10,10),title('Nothing') ]).
+lit_i(17,1,s(t('Productprice',23),14),[ ctlname('&Productprice'),ctrltype(edit,17),pos(17),ispwd(0),e2n(1),width(0),rect(0,0,10,10),title('Nothing') ]).
+lit_i(18,1,s(t('Productcountryname',23),14),[ ctlname('&Productcountryname'),ctrltype(edit,18),pos(18),ispwd(0),e2n(1),width(0),rect(0,0,10,10),title('Nothing') ]).
+lit_i(19,1,s(t('Categoryname',23),14),[ ctlname('&Categoryname'),ctrltype(edit,19),pos(19),ispwd(0),e2n(1),width(0),rect(0,0,10,10),title('Nothing') ]).
+lit_i(20,1,s(t('Sellerphoto',23),14),[ ctlname('&Sellerphoto'),ctrltype(edit,20),pos(20),readonly,ispwd(0),e2n(1),width(0),rect(0,0,10,10),title('Nothing') ]).
+lit_i(14,1,s(14),[ ctlname('Grid1'),el([ t('Productname',23),t('Productphoto',23),t('Productprice',23),t('Productcountryname',23),t('Categoryname',23),t('Sellerphoto',23) ]),width(0),rect(0,0,10,10),title('Nothing') ]).
+lit_i(13,1,div(13),[ ctlname('') ]).
+lit_i(12,1,div(12),[ ctlname('') ]).
+lit_i(3,1,div(3),[ ctlname('Maintable') ]).
+lit_i(2,1,div(2),[ ctlname('') ]).
+lit_i(1,1,window,[ rect(0,0,1000,1000),ctlname('Form') ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ctrl_info_i(1,16,[ [ 0,0,sort,[],[],0,0,5,0,0 ] ]).
+ctrl_info_i(1,20,[ [ 0,0,sort,[],[],0,0,5,0,0 ] ]).
+ 
+ 
+ 
+att_prop_i(2,11,'ExternalName','ProductEQ1Name',d).
+att_prop_i(2,11,'ExternalNamespace','EP8ADCH_SHC_CMGI',d).
+att_prop_i(2,11,'EmptyAsNull','Yes',d).
+att_prop_i(2,11,idBasedOn,'',d).
+att_prop_i(2,11,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,11,'DB_NLS_SUPPORT','Yes',d).
+att_prop_i(2,11,'AttRegEx','',d).
+att_prop_i(2,11,'AttValidationFailedMsg','',d).
+att_prop_i(2,11,'DownloadOffline','0',d).
+att_prop_i(2,11,'VarServiceExtName','',d).
+att_prop_i(2,11,'FullName','ProductEQ1Name',v).
+att_prop_i(2,25,'ExternalName','SellerEQ1Photo',d).
+att_prop_i(2,25,'ExternalNamespace','EP8ADCH_SHC_CMGI',d).
+att_prop_i(2,25,'EmptyAsNull','Yes',d).
+att_prop_i(2,25,'ExternalStorage','-1',d).
+att_prop_i(2,25,idBasedOn,'',d).
+att_prop_i(2,25,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,25,'AttRegEx','',d).
+att_prop_i(2,25,'AttValidationFailedMsg','',d).
+att_prop_i(2,25,'DownloadOffline','0',d).
+att_prop_i(2,25,'VarServiceExtName','',d).
+att_prop_i(2,25,'FullName','SellerEQ1Photo',v).
+att_prop_i(2,2,'ExternalName','CategoryEQ1Name',d).
+att_prop_i(2,2,'ExternalNamespace','EP8ADCH_SHC_CMGI',d).
+att_prop_i(2,2,'EmptyAsNull','Yes',d).
+att_prop_i(2,2,idBasedOn,'',d).
+att_prop_i(2,2,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,2,'DB_NLS_SUPPORT','Yes',d).
+att_prop_i(2,2,'AttRegEx','',d).
+att_prop_i(2,2,'AttValidationFailedMsg','',d).
+att_prop_i(2,2,'DownloadOffline','0',d).
+att_prop_i(2,2,'VarServiceExtName','',d).
+att_prop_i(2,2,'FullName','CategoryEQ1Name',v).
+att_prop_i(2,42,'ExternalName','ProductEQ1CountryName',d).
+att_prop_i(2,42,'ExternalNamespace','EP8ADCH_SHC_CMGI',d).
+att_prop_i(2,42,'EmptyAsNull','Yes',d).
+att_prop_i(2,42,idBasedOn,'',d).
+att_prop_i(2,42,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,42,'DB_NLS_SUPPORT','Yes',d).
+att_prop_i(2,42,'AttRegEx','',d).
+att_prop_i(2,42,'AttValidationFailedMsg','',d).
+att_prop_i(2,42,'DownloadOffline','0',d).
+att_prop_i(2,42,'VarServiceExtName','',d).
+att_prop_i(2,42,'FullName','ProductEQ1CountryName',v).
+att_prop_i(2,29,'ExternalName','ProductEQ1Price',d).
+att_prop_i(2,29,'ExternalNamespace','EP8ADCH_SHC_CMGI',d).
+att_prop_i(2,29,'EmptyAsNull','Yes',d).
+att_prop_i(2,29,idBasedOn,'',d).
+att_prop_i(2,29,'AUTONUMBER','0',d).
+att_prop_i(2,29,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,29,'AttRegEx','',d).
+att_prop_i(2,29,'AttValidationFailedMsg','',d).
+att_prop_i(2,29,'DownloadOffline','0',d).
+att_prop_i(2,29,'VarServiceExtName','',d).
+att_prop_i(2,29,'FullName','ProductEQ1Price',v).
+att_prop_i(2,30,'ExternalName','ProductEQ1Photo',d).
+att_prop_i(2,30,'ExternalNamespace','EP8ADCH_SHC_CMGI',d).
+att_prop_i(2,30,'EmptyAsNull','Yes',d).
+att_prop_i(2,30,'ExternalStorage','-1',d).
+att_prop_i(2,30,idBasedOn,'',d).
+att_prop_i(2,30,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,30,'AttRegEx','',d).
+att_prop_i(2,30,'AttValidationFailedMsg','',d).
+att_prop_i(2,30,'DownloadOffline','0',d).
+att_prop_i(2,30,'VarServiceExtName','',d).
+att_prop_i(2,30,'FullName','ProductEQ1Photo',v).
+att_prop_i(2,10,'ExternalName','ProductEQ1CountryId',d).
+att_prop_i(2,10,'ExternalNamespace','EP8ADCH_SHC_CMGI',d).
+att_prop_i(2,10,'EmptyAsNull','Yes',d).
+att_prop_i(2,10,idBasedOn,'',d).
+att_prop_i(2,10,'AUTONUMBER','-1',d).
+att_prop_i(2,10,'AUTONUMBER_START','1',d).
+att_prop_i(2,10,'AUTONUMBER_STEP','1',d).
+att_prop_i(2,10,'AUTONUMBER_FORREPLICATION','-1',d).
+att_prop_i(2,10,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,10,'AttRegEx','',d).
+att_prop_i(2,10,'AttValidationFailedMsg','',d).
+att_prop_i(2,10,'DownloadOffline','0',d).
+att_prop_i(2,10,'VarServiceExtName','',d).
+att_prop_i(2,10,'FullName','ProductEQ1CountryId',v).
+att_prop_i(2,8,'ExternalName','SellerEQ1Id',d).
+att_prop_i(2,8,'ExternalNamespace','EP8ADCH_SHC_CMGI',d).
+att_prop_i(2,8,'EmptyAsNull','Yes',d).
+att_prop_i(2,8,idBasedOn,'',d).
+att_prop_i(2,8,'AUTONUMBER','-1',v).
+att_prop_i(2,8,'AUTONUMBER_START','1',d).
+att_prop_i(2,8,'AUTONUMBER_STEP','1',d).
+att_prop_i(2,8,'AUTONUMBER_FORREPLICATION','-1',d).
+att_prop_i(2,8,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,8,'AttRegEx','',d).
+att_prop_i(2,8,'AttValidationFailedMsg','',d).
+att_prop_i(2,8,'DownloadOffline','0',d).
+att_prop_i(2,8,'VarServiceExtName','',d).
+att_prop_i(2,8,'FullName','SellerEQ1Id',v).
+att_prop_i(2,1,'ExternalName','CategoryEQ1Id',d).
+att_prop_i(2,1,'ExternalNamespace','EP8ADCH_SHC_CMGI',d).
+att_prop_i(2,1,'EmptyAsNull','Yes',d).
+att_prop_i(2,1,idBasedOn,'',d).
+att_prop_i(2,1,'AUTONUMBER','-1',v).
+att_prop_i(2,1,'AUTONUMBER_START','1',d).
+att_prop_i(2,1,'AUTONUMBER_STEP','1',d).
+att_prop_i(2,1,'AUTONUMBER_FORREPLICATION','-1',d).
+att_prop_i(2,1,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,1,'AttRegEx','',d).
+att_prop_i(2,1,'AttValidationFailedMsg','',d).
+att_prop_i(2,1,'DownloadOffline','0',d).
+att_prop_i(2,1,'VarServiceExtName','',d).
+att_prop_i(2,1,'FullName','CategoryEQ1Id',v).
+att_prop_i(2,3,'ExternalName','CountryEQ1Id',d).
+att_prop_i(2,3,'ExternalNamespace','EP8ADCH_SHC_CMGI',d).
+att_prop_i(2,3,'EmptyAsNull','Yes',d).
+att_prop_i(2,3,idBasedOn,'',d).
+att_prop_i(2,3,'AUTONUMBER','-1',v).
+att_prop_i(2,3,'AUTONUMBER_START','1',d).
+att_prop_i(2,3,'AUTONUMBER_STEP','1',d).
+att_prop_i(2,3,'AUTONUMBER_FORREPLICATION','-1',d).
+att_prop_i(2,3,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,3,'AttRegEx','',d).
+att_prop_i(2,3,'AttValidationFailedMsg','',d).
+att_prop_i(2,3,'DownloadOffline','0',d).
+att_prop_i(2,3,'VarServiceExtName','',d).
+att_prop_i(2,3,'FullName','CountryEQ1Id',v).
+att_prop_i(2,9,'ExternalName','ProductEQ1Id',d).
+att_prop_i(2,9,'ExternalNamespace','EP8ADCH_SHC_CMGI',d).
+att_prop_i(2,9,'EmptyAsNull','Yes',d).
+att_prop_i(2,9,idBasedOn,'',d).
+att_prop_i(2,9,'AUTONUMBER','-1',v).
+att_prop_i(2,9,'AUTONUMBER_START','1',d).
+att_prop_i(2,9,'AUTONUMBER_STEP','1',d).
+att_prop_i(2,9,'AUTONUMBER_FORREPLICATION','-1',d).
+att_prop_i(2,9,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,9,'AttRegEx','',d).
+att_prop_i(2,9,'AttValidationFailedMsg','',d).
+att_prop_i(2,9,'DownloadOffline','0',d).
+att_prop_i(2,9,'VarServiceExtName','',d).
+att_prop_i(2,9,'FullName','ProductEQ1Id',v).
+att_prop_i(2,4,'ExternalName','CountryEQ1Name',d).
+att_prop_i(2,4,'ExternalNamespace','EP8ADCH_SHC_CMGI',d).
+att_prop_i(2,4,'EmptyAsNull','Yes',d).
+att_prop_i(2,4,idBasedOn,'',d).
+att_prop_i(2,4,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,4,'DB_NLS_SUPPORT','Yes',d).
+att_prop_i(2,4,'AttRegEx','',d).
+att_prop_i(2,4,'AttValidationFailedMsg','',d).
+att_prop_i(2,4,'DownloadOffline','0',d).
+att_prop_i(2,4,'VarServiceExtName','',d).
+att_prop_i(2,4,'FullName','CountryEQ1Name',v).
+att_prop_i(2,40000,'ExternalName','',d).
+att_prop_i(2,40000,'ExternalNamespace','',d).
+att_prop_i(2,40000,'EmptyAsNull','Yes',d).
+att_prop_i(2,40000,idBasedOn,'',d).
+att_prop_i(2,40000,'AUTONUMBER','0',d).
+att_prop_i(2,40000,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,40000,'AttRegEx','',d).
+att_prop_i(2,40000,'AttValidationFailedMsg','',d).
+att_prop_i(2,40000,'FullName','',v).
+att_prop_i(2,40001,'ExternalName','',d).
+att_prop_i(2,40001,'ExternalNamespace','',d).
+att_prop_i(2,40001,'EmptyAsNull','Yes',d).
+att_prop_i(2,40001,idBasedOn,'',d).
+att_prop_i(2,40001,'AUTONUMBER','0',d).
+att_prop_i(2,40001,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,40001,'AttRegEx','',d).
+att_prop_i(2,40001,'AttValidationFailedMsg','',d).
+att_prop_i(2,40001,'FullName','',v).
+ 
+tbl_prop_i(2,6,'AllDirSuper',[ [ 2,[ 3 ] ] ],v).
+tbl_prop_i(2,7,'AllDirSuper',[ [ 512,[ 10 ] ],[ 1,[ 1 ] ],[ 6,[ 8 ] ] ],v).
+tbl_prop_i(2,2,'DirSubor',[ [ 6,[ 3 ] ],[ 7,[ 10 ] ] ],v).
+tbl_prop_i(2,512,'DirSubor',[ [ 6,[ 3 ] ],[ 7,[ 10 ] ] ],v).
+tbl_prop_i(2,1,'DirSubor',[ [ 7,[ 1 ] ] ],v).
+tbl_prop_i(2,6,'DirSubor',[ [ 7,[ 8 ] ] ],v).
+tbl_prop_i(2,6,'DirSuper',[ [ 2,[ 3 ] ] ],v).
+tbl_prop_i(2,7,'DirSuper',[ [ 512,[ 10 ] ],[ 1,[ 1 ] ],[ 6,[ 8 ] ] ],v).
+ 
+tbl_att_prop_i(2,7,9,'AllowNulls',n).
+tbl_att_prop_i(2,7,9,'AUTONUMBER',y).
+tbl_att_prop_i(2,7,11,'AllowNulls',n).
+tbl_att_prop_i(2,7,29,'AllowNulls',n).
+tbl_att_prop_i(2,7,30,'AllowNulls',n).
+tbl_att_prop_i(2,7,40000,'AllowNulls',n).
+tbl_att_prop_i(2,7,8,'AllowNulls',n).
+tbl_att_prop_i(2,7,10,'AllowNulls',n).
+tbl_att_prop_i(2,7,1,'AllowNulls',n).
+tbl_att_prop_i(2,6,8,'AllowNulls',n).
+tbl_att_prop_i(2,6,8,'AUTONUMBER',y).
+tbl_att_prop_i(2,6,25,'AllowNulls',n).
+tbl_att_prop_i(2,6,40001,'AllowNulls',n).
+tbl_att_prop_i(2,1,1,'AllowNulls',n).
+tbl_att_prop_i(2,1,1,'AUTONUMBER',y).
+tbl_att_prop_i(2,1,2,'AllowNulls',n).
+tbl_att_prop_i(2,512,10,'AllowNulls',n).
+tbl_att_prop_i(2,512,42,'AllowNulls',n).
+tbl_att_prop_i(2,2,3,'AllowNulls',n).
+tbl_att_prop_i(2,2,3,'AUTONUMBER',y).
+tbl_att_prop_i(2,2,4,'AllowNulls',n).
+ 
+ 
+ 
+ 
+a_alias_i(10,'ProductEQ1CountryId').
+a_alias_i(42,'ProductEQ1CountryName').
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+sub_info_i(146,[ t('Grid1',3,1,7),t('Load',3,1,13) ],1,15,[ [ 11,10,'Countryid',30,40000,29,42,2,25,40001 ],[ 'Productname','Productphoto','Productprice','Productcountryname','Categoryname','Sellerphoto' ] ]).
+ 
+ 
+pgm_callprotocol_i(web,47,'L6_PRODUCTSPERCOUNTRY','INTERNAL','Unsecure').
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

@@ -1,0 +1,213 @@
+
+<ObjectSpec>
+<SpecVersion>18_0_10-184260</SpecVersion>
+<Object>
+<ObjClsGuid>1db606f2-af09-4cf9-a3b5-b481519d28f6</ObjClsGuid>
+<ObjCls>0</ObjCls>
+<ObjId>8</ObjId>
+<ObjName>PromotionEQ1_BC</ObjName>
+<ObjDesc>Promotion EQ1</ObjDesc>
+<ObjPgmName>PromotionEQ1_BC</ObjPgmName>
+<ObjClsName>Transaction</ObjClsName></Object>
+<Result>genreq</Result>
+<Warnings></Warnings>
+<Errors></Errors>
+<Generator>
+<GenId>41</GenId>
+<GenName>Default (.NET)</GenName></Generator>
+<FormClass>HTML</FormClass>
+<Parameters></Parameters>
+<Levels>
+<Level>
+<LevelType>Trn</LevelType>
+<LevelNumber>8</LevelNumber>
+<BaseTable>
+<Table>
+<TableId>8</TableId>
+<TableName>PromotionEQ1</TableName>
+<Description>Promotion EQ1</Description></Table></BaseTable>
+<NavigationTree>
+<Table>
+<TableId>8</TableId>
+<TableName>PromotionEQ1</TableName>
+<Description>Promotion EQ1</Description>
+<Updated>Yes</Updated>
+<RecordsToRead>many</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>12</AttriId>
+<AttriName>PromotionEQ1Id</AttriName>
+<Description>Promotion EQ1 Id</Description></Attribute></KeyAttributes>
+<Tables></Tables></Table></NavigationTree>
+<Formulas>
+<VerticalFormulas></VerticalFormulas>
+<AggSelFormulas></AggSelFormulas></Formulas>
+<DynamicLoads></DynamicLoads>
+<Rules></Rules>
+<AfterAttributeRules></AfterAttributeRules>
+<AfterConfirmRules></AfterConfirmRules>
+<TablesToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>8</TableId>
+<TableName>PromotionEQ1</TableName>
+<Description>Promotion EQ1</Description></Table>
+<TableAction>insert</TableAction>
+<AttrisToUpdate>
+<Attribute>
+<AttriId>31</AttriId>
+<AttriName>PromotionEQ1Description</AttriName>
+<Description>Promotion EQ1 Description</Description></Attribute>
+<Attribute>
+<AttriId>32</AttriId>
+<AttriName>PromotionEQ1Image</AttriName>
+<Description>Promotion EQ1 Image</Description></Attribute>
+<Attribute>
+<AttriId>40000</AttriId>
+<AttriName>PromotionEQ1Image.Uri  </AttriName>
+<Description></Description></Attribute>
+<Attribute>
+<AttriId>33</AttriId>
+<AttriName>PromotionEQ1StarteDate</AttriName>
+<Description>Promotion EQ1 Starte Date</Description></Attribute>
+<Attribute>
+<AttriId>34</AttriId>
+<AttriName>PromotionEQ1EndDate</AttriName>
+<Description>Promotion EQ1 End Date</Description></Attribute>
+<Attribute>
+<AttriId>44</AttriId>
+<AttriName>PromotionLastLine</AttriName>
+<Description>Promotion Last Line</Description></Attribute></AttrisToUpdate></TableToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>8</TableId>
+<TableName>PromotionEQ1</TableName>
+<Description>Promotion EQ1</Description></Table>
+<TableAction>update</TableAction>
+<AttrisToUpdate>
+<Attribute>
+<AttriId>31</AttriId>
+<AttriName>PromotionEQ1Description</AttriName>
+<Description>Promotion EQ1 Description</Description></Attribute>
+<Attribute>
+<AttriId>32</AttriId>
+<AttriName>PromotionEQ1Image</AttriName>
+<Description>Promotion EQ1 Image</Description></Attribute>
+<Attribute>
+<AttriId>40000</AttriId>
+<AttriName>PromotionEQ1Image.Uri  </AttriName>
+<Description></Description></Attribute>
+<Attribute>
+<AttriId>33</AttriId>
+<AttriName>PromotionEQ1StarteDate</AttriName>
+<Description>Promotion EQ1 Starte Date</Description></Attribute>
+<Attribute>
+<AttriId>34</AttriId>
+<AttriName>PromotionEQ1EndDate</AttriName>
+<Description>Promotion EQ1 End Date</Description></Attribute>
+<Attribute>
+<AttriId>44</AttriId>
+<AttriName>PromotionLastLine</AttriName>
+<Description>Promotion Last Line</Description></Attribute></AttrisToUpdate></TableToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>8</TableId>
+<TableName>PromotionEQ1</TableName>
+<Description>Promotion EQ1</Description></Table>
+<TableAction>delete</TableAction>
+<AttrisToUpdate></AttrisToUpdate></TableToUpdate></TablesToUpdate>
+<AfterInsertRules></AfterInsertRules>
+<AfterUpdateRules></AfterUpdateRules>
+<AfterDeleteRules></AfterDeleteRules>
+<TablesToControlOnDelete></TablesToControlOnDelete>
+<Levels>
+<Level>
+<LevelType>Trn</LevelType>
+<LevelNumber>9</LevelNumber>
+<BaseTable>
+<Table>
+<TableId>9</TableId>
+<TableName>PromotionEQ1PromotionProduct</TableName>
+<Description>Promotion Product</Description></Table></BaseTable>
+<NavigationTree>
+<Table>
+<TableId>9</TableId>
+<TableName>PromotionEQ1PromotionProduct</TableName>
+<Description>Promotion Product</Description>
+<Updated>Yes</Updated>
+<RecordsToRead>many</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>12</AttriId>
+<AttriName>PromotionEQ1Id</AttriName>
+<Description>Promotion EQ1 Id</Description></Attribute>
+<Attribute>
+<AttriId>9</AttriId>
+<AttriName>ProductEQ1Id</AttriName>
+<Description>Product EQ1 Id</Description></Attribute></KeyAttributes>
+<Tables>
+<Table>
+<TableId>7</TableId>
+<TableName>ProductEQ1</TableName>
+<Description></Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>9</AttriId>
+<AttriName>ProductEQ1Id</AttriName>
+<Description>Product EQ1 Id</Description></Attribute></KeyAttributes>
+<Tables></Tables></Table></Tables></Table></NavigationTree>
+<Formulas>
+<VerticalFormulas></VerticalFormulas>
+<AggSelFormulas></AggSelFormulas></Formulas>
+<DynamicLoads></DynamicLoads>
+<Rules></Rules>
+<AfterAttributeRules></AfterAttributeRules>
+<AfterConfirmRules></AfterConfirmRules>
+<TablesToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>9</TableId>
+<TableName>PromotionEQ1PromotionProduct</TableName>
+<Description>Promotion Product</Description></Table>
+<TableAction>insert</TableAction>
+<AttrisToUpdate>
+<Attribute>
+<AttriId>12</AttriId>
+<AttriName>PromotionEQ1Id</AttriName>
+<Description>Promotion EQ1 Id</Description></Attribute>
+<Attribute>
+<AttriId>45</AttriId>
+<AttriName>PromotionLineId</AttriName>
+<Description>Promotion Line Id</Description></Attribute>
+<Attribute>
+<AttriId>9</AttriId>
+<AttriName>ProductEQ1Id</AttriName>
+<Description>Product EQ1 Id</Description></Attribute></AttrisToUpdate></TableToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>9</TableId>
+<TableName>PromotionEQ1PromotionProduct</TableName>
+<Description>Promotion Product</Description></Table>
+<TableAction>update</TableAction>
+<AttrisToUpdate>
+<Attribute>
+<AttriId>45</AttriId>
+<AttriName>PromotionLineId</AttriName>
+<Description>Promotion Line Id</Description></Attribute></AttrisToUpdate></TableToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>9</TableId>
+<TableName>PromotionEQ1PromotionProduct</TableName>
+<Description>Promotion Product</Description></Table>
+<TableAction>delete</TableAction>
+<AttrisToUpdate></AttrisToUpdate></TableToUpdate></TablesToUpdate>
+<AfterInsertRules></AfterInsertRules>
+<AfterUpdateRules></AfterUpdateRules>
+<AfterDeleteRules></AfterDeleteRules>
+<TablesToControlOnDelete></TablesToControlOnDelete>
+<Levels></Levels>
+<AfterLevelRules></AfterLevelRules></Level></Levels>
+<AfterTrnRules></AfterTrnRules>
+<AfterLevelRules></AfterLevelRules></Level></Levels>
+<Suggests></Suggests></ObjectSpec>

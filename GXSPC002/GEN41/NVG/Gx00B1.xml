@@ -1,0 +1,146 @@
+
+<ObjectSpec>
+<SpecVersion>18_0_10-184260</SpecVersion>
+<Object>
+<ObjClsGuid>c9584656-94b6-4ccd-890f-332d11fc2c25</ObjClsGuid>
+<ObjCls>13</ObjCls>
+<ObjId>56</ObjId>
+<ObjName>Gx00B1</ObjName>
+<ObjDesc>Selection List Product EQ1</ObjDesc>
+<ObjPgmName>Gx00B1</ObjPgmName>
+<ObjClsName>Web Panel</ObjClsName></Object>
+<Result>genreq</Result>
+<Warnings></Warnings>
+<Errors></Errors>
+<Generator>
+<GenId>41</GenId>
+<GenName>Default (.NET)</GenName></Generator>
+<FormClass>HTML</FormClass>
+<Parameters>
+<Parameter>
+<IO>in</IO>
+<Variable>
+<VarId>Pshoppingcarteq1id</VarId>
+<VarName>&amp;pShoppingCartEQ1Id</VarName></Variable></Parameter>
+<Parameter>
+<IO>out</IO>
+<Variable>
+<VarId>Pproducteq1id</VarId>
+<VarName>&amp;pProductEQ1Id</VarName></Variable></Parameter></Parameters>
+<StandAloneRules></StandAloneRules>
+<Event>
+<EventName>Start</EventName></Event>
+<Event>
+<EventName>'Toggle'</EventName></Event>
+<Event>
+<EventName>Lblproducteq1idfilter.Click</EventName></Event>
+<Event>
+<EventName>Lblshoppingcarteq1productqtyfilter.Click</EventName></Event>
+<Event>
+<EventName>Load</EventName>
+<LoadMethod>Auto</LoadMethod>
+<ImplicitForEach>
+<LevelType>For Each</LevelType>
+<LevelBeginRow>0</LevelBeginRow>
+<BaseTable>
+<Table>
+<TableId>11</TableId>
+<TableName>ShoppingCartEQ1ProductEQ1</TableName>
+<Description>Product EQ1</Description></Table></BaseTable>
+<Order>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute>
+<Token>,</Token>
+<Attribute>
+<AttriId>9</AttriId>
+<AttriName>ProductEQ1Id</AttriName>
+<Description>Product EQ1 Id</Description></Attribute></Order>
+<Condition></Condition>
+<IndexName>ISHOPPINGCARTEQ1PRODUCTEQ1</IndexName>
+<LevelOptions></LevelOptions>
+<Optimizations>
+<Optimization>
+<Type>ServerPaging</Type></Optimization></Optimizations>
+<OptimizedWhere>
+<StartFrom>
+<Condition>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute>
+<Sp></Sp>
+<Token>=</Token>
+<Sp></Sp>
+<Variable>
+<VarId>Pshoppingcarteq1id</VarId>
+<VarName>&amp;pShoppingCartEQ1Id</VarName></Variable></Condition>
+<Condition>
+<Attribute>
+<AttriId>9</AttriId>
+<AttriName>ProductEQ1Id</AttriName>
+<Description>Product EQ1 Id</Description></Attribute>
+<Sp></Sp>
+<Token>&gt;=</Token>
+<Sp></Sp>
+<Variable>
+<VarId>Cproducteq1id</VarId>
+<VarName>&amp;cProductEQ1Id</VarName></Variable></Condition></StartFrom>
+<LoopWhile>
+<Condition>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute>
+<Sp></Sp>
+<Token>=</Token>
+<Sp></Sp>
+<Variable>
+<VarId>Pshoppingcarteq1id</VarId>
+<VarName>&amp;pShoppingCartEQ1Id</VarName></Variable></Condition></LoopWhile></OptimizedWhere>
+<NonOptimizedWhere>
+<ConditionalConstraint>
+<Constraint>
+<Attribute>
+<AttriId>46</AttriId>
+<AttriName>ShoppingCartEQ1ProductQty</AttriName>
+<Description>Shopping Cart EQ1 Product Qty</Description></Attribute>
+<Sp></Sp>
+<Token>&gt;=</Token>
+<Sp></Sp>
+<Variable>
+<VarId>Cshoppingcarteq1productqty</VarId>
+<VarName>&amp;cShoppingCartEQ1ProductQty</VarName></Variable></Constraint>
+<Condition>
+<Token>not</Token>
+<Sp></Sp>
+<Variable>
+<VarId>Cshoppingcarteq1productqty</VarId>
+<VarName>&amp;cShoppingCartEQ1ProductQty</VarName></Variable>
+<Token>.</Token>
+<Token>isempty(</Token>
+<Token>)</Token></Condition></ConditionalConstraint></NonOptimizedWhere>
+<NavigationTree>
+<Table>
+<TableId>11</TableId>
+<TableName>ShoppingCartEQ1ProductEQ1</TableName>
+<Description>Product EQ1</Description>
+<RecordsToRead>many</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>ShoppingCartEQ1Id</AttriName>
+<Description>Shopping Cart EQ1 Id</Description></Attribute>
+<Attribute>
+<AttriId>9</AttriId>
+<AttriName>ProductEQ1Id</AttriName>
+<Description>Product EQ1 Id</Description></Attribute></KeyAttributes>
+<Tables></Tables></Table></NavigationTree>
+<TablesToUpdate></TablesToUpdate>
+<Formulas>
+<VerticalFormulas></VerticalFormulas>
+<AggSelFormulas></AggSelFormulas></Formulas></ImplicitForEach></Event>
+<Event>
+<EventName>Enter</EventName></Event>
+<Suggests></Suggests></ObjectSpec>

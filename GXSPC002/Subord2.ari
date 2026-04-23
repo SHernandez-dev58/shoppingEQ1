@@ -1,0 +1,13 @@
+dir_subordinates_i(2,1,[ [ 7,[ 1 ] ] ]).
+dir_subordinates_i(2,7,[ [ 9,[ 9 ] ],[ 11,[ 9 ] ] ]).
+dir_subordinates_i(2,9,[]).
+dir_subordinates_i(2,11,[]).
+dir_subordinates_i(2,2,[ [ 4,[ 3 ] ],[ 6,[ 3 ] ],[ 7,[ 10 ] ] ]).
+dir_subordinates_i(2,4,[ [ 3,[ 6 ] ],[ 10,[ 6 ] ] ]).
+dir_subordinates_i(2,3,[]).
+dir_subordinates_i(2,10,[ [ 11,[ 13 ] ] ]).
+dir_subordinates_i(2,6,[ [ 7,[ 8 ] ] ]).
+dir_subordinates_i(2,5,[ [ 7,[ 7 ] ] ]).
+dir_subordinates_i(2,8,[ [ 9,[ 12 ] ] ]).
+dir_subordinates_i(2,512,[ [ 4,[ 3 ] ],[ 6,[ 3 ] ],[ 7,[ 10 ] ] ]).
+ 

@@ -1,0 +1,8 @@
+
+*.mdf
+*.ldf
+*.log
+PublicTempStorage/
+web/
+Mobile/
+*.user

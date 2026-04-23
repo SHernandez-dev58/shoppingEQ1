@@ -1,0 +1,7 @@
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\aprintshoppingcartticket\bin\Release\net8.0\aprintshoppingcartticket.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\aprintshoppingcartticket\obj\Release\net8.0\aprintshoppingcartticket.csproj.AssemblyReference.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\aprintshoppingcartticket\obj\Release\net8.0\aprintshoppingcartticket.GeneratedMSBuildEditorConfig.editorconfig
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\aprintshoppingcartticket\obj\Release\net8.0\aprintshoppingcartticket.csproj.CoreCompileInputs.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\aprintshoppingcartticket\obj\Release\net8.0\aprintshoppingcartticket.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\aprintshoppingcartticket\obj\Release\net8.0\refint\aprintshoppingcartticket.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\aprintshoppingcartticket\obj\Release\net8.0\ref\aprintshoppingcartticket.dll

@@ -1,0 +1,14 @@
+bc_dt_elem_i([ 0,8,0 ],'Promotioneq1id',allownulls,no).
+bc_dt_elem_i([ 0,8,0 ],'Promotioneq1description',allownulls,no).
+bc_dt_elem_i([ 0,8,0 ],'Promotioneq1image',allownulls,no).
+bc_dt_elem_i([ 0,8,0 ],'Promotioneq1startedate',allownulls,no).
+bc_dt_elem_i([ 0,8,0 ],'Promotioneq1enddate',allownulls,no).
+bc_dt_elem_i([ 0,8,0 ],'Promotionlastline',readonly,yes).
+bc_dt_elem_i([ 0,8,0 ],'Promotionlastline',allownulls,no).
+bc_dt_elem_i([ 0,8,0 ],'Promotioneq1image_gxi',allownulls,no).
+bc_dt_elem_i([ 0,8,[ 9,12 ] ],'Producteq1id',allownulls,no).
+bc_dt_elem_i([ 0,8,[ 9,12 ] ],'Producteq1name',readonly,yes).
+bc_dt_elem_i([ 0,8,[ 9,12 ] ],'Producteq1name',allownulls,no).
+bc_dt_elem_i([ 0,8,[ 9,12 ] ],'Promotionlineid',readonly,yes).
+bc_dt_elem_i([ 0,8,[ 9,12 ] ],'Promotionlineid',allownulls,no).
+ 

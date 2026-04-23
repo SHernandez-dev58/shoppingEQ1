@@ -1,0 +1,225 @@
+
+<ObjectSpec>
+<SpecVersion>18_0_10-184260</SpecVersion>
+<Object>
+<ObjClsGuid>1db606f2-af09-4cf9-a3b5-b481519d28f6</ObjClsGuid>
+<ObjCls>0</ObjCls>
+<ObjId>2</ObjId>
+<ObjName>ProductEQ1_BC</ObjName>
+<ObjDesc></ObjDesc>
+<ObjPgmName>ProductEQ1_BC</ObjPgmName>
+<ObjClsName>Transaction</ObjClsName></Object>
+<Result>genreq</Result>
+<Warnings></Warnings>
+<Errors></Errors>
+<Generator>
+<GenId>41</GenId>
+<GenName>Default (.NET)</GenName></Generator>
+<FormClass>HTML</FormClass>
+<Parameters></Parameters>
+<Levels>
+<Level>
+<LevelType>Trn</LevelType>
+<LevelNumber>7</LevelNumber>
+<BaseTable>
+<Table>
+<TableId>7</TableId>
+<TableName>ProductEQ1</TableName>
+<Description></Description></Table></BaseTable>
+<NavigationTree>
+<Table>
+<TableId>7</TableId>
+<TableName>ProductEQ1</TableName>
+<Description></Description>
+<Updated>Yes</Updated>
+<RecordsToRead>many</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>9</AttriId>
+<AttriName>ProductEQ1Id</AttriName>
+<Description>Product EQ1 Id</Description></Attribute></KeyAttributes>
+<Tables>
+<Table>
+<TableId>6</TableId>
+<TableName>SellerEQ1</TableName>
+<Description>Seller EQ1</Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>8</AttriId>
+<AttriName>SellerEQ1Id</AttriName>
+<Description>Seller EQ1 Id</Description></Attribute></KeyAttributes>
+<Tables>
+<Table>
+<TableId>2</TableId>
+<TableName>CountryEQ1</TableName>
+<Description>Country EQ1</Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>3</AttriId>
+<AttriName>CountryEQ1Id</AttriName>
+<Description>Country EQ1 Id</Description></Attribute></KeyAttributes>
+<Tables></Tables></Table></Tables></Table>
+<Table>
+<TableId>5</TableId>
+<TableName>SupplierEQ1</TableName>
+<Description>Supplier EQ1</Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>7</AttriId>
+<AttriName>SupplierEQ1Id</AttriName>
+<Description>Supplier EQ1 Id</Description></Attribute></KeyAttributes>
+<Tables></Tables></Table>
+<Table>
+<TableId>1</TableId>
+<TableName>CategoryEQ1</TableName>
+<Description>Category EQ1</Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>1</AttriId>
+<AttriName>CategoryEQ1Id</AttriName>
+<Description>Category EQ1 Id</Description></Attribute></KeyAttributes>
+<Tables></Tables></Table>
+<Table>
+<TableId>2</TableId>
+<TableName>CountryEQ1</TableName>
+<Description>Country EQ1</Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>10</AttriId>
+<AttriName>ProductEQ1CountryId</AttriName>
+<Description>Product EQ1 Country Id</Description></Attribute></KeyAttributes>
+<Tables></Tables></Table></Tables></Table></NavigationTree>
+<Formulas>
+<VerticalFormulas></VerticalFormulas>
+<AggSelFormulas></AggSelFormulas></Formulas>
+<DynamicLoads></DynamicLoads>
+<Rules></Rules>
+<AfterAttributeRules></AfterAttributeRules>
+<AfterConfirmRules></AfterConfirmRules>
+<TablesToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>7</TableId>
+<TableName>ProductEQ1</TableName>
+<Description></Description></Table>
+<TableAction>insert</TableAction>
+<AttrisToUpdate>
+<Attribute>
+<AttriId>11</AttriId>
+<AttriName>ProductEQ1Name</AttriName>
+<Description>Product EQ1 Name</Description></Attribute>
+<Attribute>
+<AttriId>28</AttriId>
+<AttriName>ProductEQ1Description</AttriName>
+<Description>Product EQ1 Description</Description></Attribute>
+<Attribute>
+<AttriId>29</AttriId>
+<AttriName>ProductEQ1Price</AttriName>
+<Description>Product EQ1 Price</Description></Attribute>
+<Attribute>
+<AttriId>30</AttriId>
+<AttriName>ProductEQ1Photo</AttriName>
+<Description>Product EQ1 Photo</Description></Attribute>
+<Attribute>
+<AttriId>40000</AttriId>
+<AttriName>ProductEQ1Photo.Uri  </AttriName>
+<Description></Description></Attribute>
+<Attribute>
+<AttriId>8</AttriId>
+<AttriName>SellerEQ1Id</AttriName>
+<Description>Seller EQ1 Id</Description></Attribute>
+<Attribute>
+<AttriId>7</AttriId>
+<AttriName>SupplierEQ1Id</AttriName>
+<Description>Supplier EQ1 Id</Description></Attribute>
+<Attribute>
+<AttriId>1</AttriId>
+<AttriName>CategoryEQ1Id</AttriName>
+<Description>Category EQ1 Id</Description></Attribute>
+<Attribute>
+<AttriId>10</AttriId>
+<AttriName>ProductEQ1CountryId</AttriName>
+<Description>Product EQ1 Country Id</Description></Attribute></AttrisToUpdate></TableToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>7</TableId>
+<TableName>ProductEQ1</TableName>
+<Description></Description></Table>
+<TableAction>update</TableAction>
+<AttrisToUpdate>
+<Attribute>
+<AttriId>11</AttriId>
+<AttriName>ProductEQ1Name</AttriName>
+<Description>Product EQ1 Name</Description></Attribute>
+<Attribute>
+<AttriId>28</AttriId>
+<AttriName>ProductEQ1Description</AttriName>
+<Description>Product EQ1 Description</Description></Attribute>
+<Attribute>
+<AttriId>29</AttriId>
+<AttriName>ProductEQ1Price</AttriName>
+<Description>Product EQ1 Price</Description></Attribute>
+<Attribute>
+<AttriId>30</AttriId>
+<AttriName>ProductEQ1Photo</AttriName>
+<Description>Product EQ1 Photo</Description></Attribute>
+<Attribute>
+<AttriId>40000</AttriId>
+<AttriName>ProductEQ1Photo.Uri  </AttriName>
+<Description></Description></Attribute>
+<Attribute>
+<AttriId>8</AttriId>
+<AttriName>SellerEQ1Id</AttriName>
+<Description>Seller EQ1 Id</Description></Attribute>
+<Attribute>
+<AttriId>7</AttriId>
+<AttriName>SupplierEQ1Id</AttriName>
+<Description>Supplier EQ1 Id</Description></Attribute>
+<Attribute>
+<AttriId>1</AttriId>
+<AttriName>CategoryEQ1Id</AttriName>
+<Description>Category EQ1 Id</Description></Attribute>
+<Attribute>
+<AttriId>10</AttriId>
+<AttriName>ProductEQ1CountryId</AttriName>
+<Description>Product EQ1 Country Id</Description></Attribute></AttrisToUpdate></TableToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>7</TableId>
+<TableName>ProductEQ1</TableName>
+<Description></Description></Table>
+<TableAction>delete</TableAction>
+<AttrisToUpdate></AttrisToUpdate></TableToUpdate></TablesToUpdate>
+<AfterInsertRules></AfterInsertRules>
+<AfterUpdateRules></AfterUpdateRules>
+<AfterDeleteRules></AfterDeleteRules>
+<TablesToControlOnDelete>
+<Table>
+<TableId>11</TableId>
+<TableName>ShoppingCartEQ1ProductEQ1</TableName>
+<Description>Product EQ1</Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>9</AttriId>
+<AttriName>ProductEQ1Id</AttriName>
+<Description>Product EQ1 Id</Description></Attribute></KeyAttributes></Table>
+<Table>
+<TableId>9</TableId>
+<TableName>PromotionEQ1PromotionProduct</TableName>
+<Description>Promotion Product</Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>9</AttriId>
+<AttriName>ProductEQ1Id</AttriName>
+<Description>Product EQ1 Id</Description></Attribute></KeyAttributes></Table></TablesToControlOnDelete>
+<Levels></Levels>
+<AfterTrnRules></AfterTrnRules>
+<AfterLevelRules></AfterLevelRules></Level></Levels>
+<Suggests></Suggests></ObjectSpec>

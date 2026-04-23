@@ -1,0 +1,5 @@
+bc_dt_elem_i([ 0,3,0 ],'Countryeq1id',allownulls,no).
+bc_dt_elem_i([ 0,3,0 ],'Countryeq1name',allownulls,no).
+bc_dt_elem_i([ 0,3,0 ],'Countryeq1flag',allownulls,no).
+bc_dt_elem_i([ 0,3,0 ],'Countryeq1flag_gxi',allownulls,no).
+ 

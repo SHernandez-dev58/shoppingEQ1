@@ -1,0 +1,142 @@
+
+<ObjectSpec>
+<SpecVersion>18_0_10-184260</SpecVersion>
+<Object>
+<ObjClsGuid>1db606f2-af09-4cf9-a3b5-b481519d28f6</ObjClsGuid>
+<ObjCls>0</ObjCls>
+<ObjId>3</ObjId>
+<ObjName>CountryEQ1</ObjName>
+<ObjDesc>Country EQ1</ObjDesc>
+<ObjPgmName>CountryEQ1</ObjPgmName>
+<ObjClsName>Transaction</ObjClsName></Object>
+<Result>genreq</Result>
+<Warnings></Warnings>
+<Errors></Errors>
+<Generator>
+<GenId>41</GenId>
+<GenName>Default (.NET)</GenName></Generator>
+<FormClass>HTML</FormClass>
+<Parameters>
+<Parameter>
+<IO>in</IO>
+<Variable>
+<VarId>Mode</VarId>
+<VarName>&amp;Mode</VarName></Variable></Parameter>
+<Parameter>
+<IO>in</IO>
+<Variable>
+<VarId>Countryeq1id</VarId>
+<VarName>&amp;CountryEQ1Id</VarName></Variable></Parameter></Parameters>
+<Levels>
+<Level>
+<LevelType>Trn</LevelType>
+<LevelNumber>2</LevelNumber>
+<BaseTable>
+<Table>
+<TableId>2</TableId>
+<TableName>CountryEQ1</TableName>
+<Description>Country EQ1</Description></Table></BaseTable>
+<NavigationTree>
+<Table>
+<TableId>2</TableId>
+<TableName>CountryEQ1</TableName>
+<Description>Country EQ1</Description>
+<Updated>Yes</Updated>
+<RecordsToRead>many</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>3</AttriId>
+<AttriName>CountryEQ1Id</AttriName>
+<Description>Country EQ1 Id</Description></Attribute></KeyAttributes>
+<Tables></Tables></Table></NavigationTree>
+<Formulas>
+<VerticalFormulas></VerticalFormulas>
+<AggSelFormulas></AggSelFormulas></Formulas>
+<DynamicLoads></DynamicLoads>
+<Rules></Rules>
+<AfterAttributeRules></AfterAttributeRules>
+<AfterConfirmRules></AfterConfirmRules>
+<TablesToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>2</TableId>
+<TableName>CountryEQ1</TableName>
+<Description>Country EQ1</Description></Table>
+<TableAction>insert</TableAction>
+<AttrisToUpdate>
+<Attribute>
+<AttriId>4</AttriId>
+<AttriName>CountryEQ1Name</AttriName>
+<Description>Country EQ1 Name</Description></Attribute>
+<Attribute>
+<AttriId>15</AttriId>
+<AttriName>CountryEQ1Flag</AttriName>
+<Description>Country EQ1 Flag</Description></Attribute>
+<Attribute>
+<AttriId>40000</AttriId>
+<AttriName>CountryEQ1Flag.Uri  </AttriName>
+<Description></Description></Attribute></AttrisToUpdate></TableToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>2</TableId>
+<TableName>CountryEQ1</TableName>
+<Description>Country EQ1</Description></Table>
+<TableAction>update</TableAction>
+<AttrisToUpdate>
+<Attribute>
+<AttriId>4</AttriId>
+<AttriName>CountryEQ1Name</AttriName>
+<Description>Country EQ1 Name</Description></Attribute>
+<Attribute>
+<AttriId>15</AttriId>
+<AttriName>CountryEQ1Flag</AttriName>
+<Description>Country EQ1 Flag</Description></Attribute>
+<Attribute>
+<AttriId>40000</AttriId>
+<AttriName>CountryEQ1Flag.Uri  </AttriName>
+<Description></Description></Attribute></AttrisToUpdate></TableToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>2</TableId>
+<TableName>CountryEQ1</TableName>
+<Description>Country EQ1</Description></Table>
+<TableAction>delete</TableAction>
+<AttrisToUpdate></AttrisToUpdate></TableToUpdate></TablesToUpdate>
+<AfterInsertRules></AfterInsertRules>
+<AfterUpdateRules></AfterUpdateRules>
+<AfterDeleteRules></AfterDeleteRules>
+<TablesToControlOnDelete>
+<Table>
+<TableId>7</TableId>
+<TableName>ProductEQ1</TableName>
+<Description></Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>10</AttriId>
+<AttriName>ProductEQ1CountryId</AttriName>
+<Description>Product EQ1 Country Id</Description></Attribute></KeyAttributes></Table>
+<Table>
+<TableId>6</TableId>
+<TableName>SellerEQ1</TableName>
+<Description>Seller EQ1</Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>3</AttriId>
+<AttriName>CountryEQ1Id</AttriName>
+<Description>Country EQ1 Id</Description></Attribute></KeyAttributes></Table>
+<Table>
+<TableId>4</TableId>
+<TableName>CustomerEQ1</TableName>
+<Description>Customer EQ1</Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>3</AttriId>
+<AttriName>CountryEQ1Id</AttriName>
+<Description>Country EQ1 Id</Description></Attribute></KeyAttributes></Table></TablesToControlOnDelete>
+<Levels></Levels>
+<AfterTrnRules></AfterTrnRules>
+<AfterLevelRules></AfterLevelRules></Level></Levels>
+<Suggests></Suggests></ObjectSpec>

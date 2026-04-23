@@ -1,0 +1,7 @@
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\pointcardeq1\bin\Release\net8.0\pointcardeq1.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\pointcardeq1\obj\Release\net8.0\pointcardeq1.csproj.AssemblyReference.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\pointcardeq1\obj\Release\net8.0\pointcardeq1.GeneratedMSBuildEditorConfig.editorconfig
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\pointcardeq1\obj\Release\net8.0\pointcardeq1.csproj.CoreCompileInputs.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\pointcardeq1\obj\Release\net8.0\pointcardeq1.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\pointcardeq1\obj\Release\net8.0\refint\pointcardeq1.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\pointcardeq1\obj\Release\net8.0\ref\pointcardeq1.dll

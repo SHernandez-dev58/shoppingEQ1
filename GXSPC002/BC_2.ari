@@ -1,0 +1,27 @@
+bc_dt_elem_i([ 0,2,0 ],'Producteq1id',allownulls,no).
+bc_dt_elem_i([ 0,2,0 ],'Producteq1name',allownulls,no).
+bc_dt_elem_i([ 0,2,0 ],'Producteq1description',allownulls,no).
+bc_dt_elem_i([ 0,2,0 ],'Producteq1price',allownulls,no).
+bc_dt_elem_i([ 0,2,0 ],'Producteq1photo',allownulls,no).
+bc_dt_elem_i([ 0,2,0 ],'Sellereq1id',allownulls,no).
+bc_dt_elem_i([ 0,2,0 ],'Sellereq1name',readonly,yes).
+bc_dt_elem_i([ 0,2,0 ],'Sellereq1name',allownulls,no).
+bc_dt_elem_i([ 0,2,0 ],'Sellereq1photo',readonly,yes).
+bc_dt_elem_i([ 0,2,0 ],'Sellereq1photo',allownulls,no).
+bc_dt_elem_i([ 0,2,0 ],'Suppliereq1id',allownulls,no).
+bc_dt_elem_i([ 0,2,0 ],'Suppliereq1name',readonly,yes).
+bc_dt_elem_i([ 0,2,0 ],'Suppliereq1name',allownulls,no).
+bc_dt_elem_i([ 0,2,0 ],'Countryeq1id',readonly,yes).
+bc_dt_elem_i([ 0,2,0 ],'Countryeq1id',allownulls,no).
+bc_dt_elem_i([ 0,2,0 ],'Countryeq1name',readonly,yes).
+bc_dt_elem_i([ 0,2,0 ],'Countryeq1name',allownulls,no).
+bc_dt_elem_i([ 0,2,0 ],'Producteq1countryid',allownulls,no).
+bc_dt_elem_i([ 0,2,0 ],'Producteq1countryname',readonly,yes).
+bc_dt_elem_i([ 0,2,0 ],'Producteq1countryname',allownulls,no).
+bc_dt_elem_i([ 0,2,0 ],'Categoryeq1id',allownulls,no).
+bc_dt_elem_i([ 0,2,0 ],'Categoryeq1name',readonly,yes).
+bc_dt_elem_i([ 0,2,0 ],'Categoryeq1name',allownulls,no).
+bc_dt_elem_i([ 0,2,0 ],'Producteq1photo_gxi',allownulls,no).
+bc_dt_elem_i([ 0,2,0 ],'Sellereq1photo_gxi',readonly,yes).
+bc_dt_elem_i([ 0,2,0 ],'Sellereq1photo_gxi',allownulls,no).
+ 

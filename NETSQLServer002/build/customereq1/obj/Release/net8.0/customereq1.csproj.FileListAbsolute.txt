@@ -1,0 +1,7 @@
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\customereq1\bin\Release\net8.0\customereq1.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\customereq1\obj\Release\net8.0\customereq1.csproj.AssemblyReference.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\customereq1\obj\Release\net8.0\customereq1.GeneratedMSBuildEditorConfig.editorconfig
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\customereq1\obj\Release\net8.0\customereq1.csproj.CoreCompileInputs.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\customereq1\obj\Release\net8.0\customereq1.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\customereq1\obj\Release\net8.0\refint\customereq1.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\customereq1\obj\Release\net8.0\ref\customereq1.dll

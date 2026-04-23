@@ -1,0 +1,522 @@
+spec_i([ mnproc,7,'DP_Load Product','DP_LoadProduct',0,spa,'18_0_10-184260' ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+rule_i(0,datastore(1,'DS_LAST_CHANGE','')).
+rule_i(0,datastore(1,'LOCK_RETRY','10')).
+rule_i(0,datastore(1,'WAIT_RECORD','0')).
+rule_i(0,datastore(1,'ISOLATION_LEVEL','CR')).
+rule_i(0,datastore(1,'SQLSERVER_VERSION','10')).
+rule_i(0,datastore(1,'COMMENT_ON','No')).
+rule_i(0,datastore(1,'DFT_TMP_TBLSPACE','')).
+rule_i(0,datastore(1,'DFT_IDX_TBLSPACE','')).
+rule_i(0,datastore(1,'DFT_TBL_TBLSPACE','')).
+rule_i(0,datastore(1,'DCL_REF_INT_DB','Yes')).
+rule_i(0,datastore(1,'PRIMARY_KEY_TYPE','PK')).
+rule_i(0,datastore(1,'CS_SCHEMA','')).
+rule_i(0,datastore(1,'SORT_ATTRIBUTES','Yes')).
+rule_i(0,datastore(1,'JRN400','QSQJRN')).
+rule_i(0,datastore(1,'CREATE_SAVF','Yes')).
+rule_i(0,datastore(1,'PGMLIB','')).
+rule_i(0,datastore(1,'DTALIB','')).
+rule_i(0,datastore(1,'RecycleRWMin','30')).
+rule_i(0,datastore(1,'RecycleRWType','1')).
+rule_i(0,datastore(1,'RecycleRW','-1')).
+rule_i(0,datastore(1,'POOL_STARTUP','No')).
+rule_i(0,datastore(1,'POOLSIZE_RW','10')).
+rule_i(0,datastore(1,'UnlimitedRWPool','-1')).
+rule_i(0,datastore(1,'PoolRWEnabled','-1')).
+rule_i(0,datastore(1,'CS_RPCPGML','')).
+rule_i(0,datastore(1,'DS_READ_REPLICA','No')).
+rule_i(0,datastore(1,'JDBC_DATASOURCE','')).
+rule_i(0,datastore(1,'USE_JDBC_DATASOURCE','0')).
+rule_i(0,datastore(1,'DS_DBMS_ADDINFO','')).
+rule_i(0,datastore(1,'USER_PASSWORD','')).
+rule_i(0,datastore(1,'USER_ID','')).
+rule_i(0,datastore(1,'TRUSTED_CONNECTION','Yes')).
+rule_i(0,datastore(1,'CS_CONNECT','First')).
+rule_i(0,datastore(1,'DBMS_PORT','')).
+rule_i(0,datastore(1,'CS_SERVER','.\SQLEXPRESS')).
+rule_i(0,datastore(1,'CS_DBNAME',shoppingeq1)).
+rule_i(0,datastore(1,'CS_FLEDSNAME','')).
+rule_i(0,datastore(1,'CS_DRVNAME','sql server')).
+rule_i(0,datastore(1,'CS_DSNAME','')).
+rule_i(0,datastore(1,'DB_URL','')).
+rule_i(0,datastore(1,'JDBC_CUSTOM_URL','0')).
+rule_i(0,datastore(1,'JDBC_CUSTOM_DRIVER','')).
+rule_i(0,datastore(1,'JDBC_DRIVER','com.microsoft.sqlserver.jdbc.SQLServerDriver')).
+rule_i(0,datastore(1,'CONNECT_METHOD','OPSYS')).
+rule_i(0,datastore(1,'ACCESS_TECHNO','ADONET')).
+rule_i(0,datastore(1,'MAIN_DS','-1')).
+rule_i(0,datastore(1,'REORG_GEN','8')).
+rule_i(0,datastore(1,'HelpKeyword','20')).
+rule_i(0,datastore(1,'DBMS',12)).
+rule_i(0,datastore(1,'NAME','Default')).
+rule_i(0,prop(idNULLS_BEHAVIOR,idNB_Current)).
+rule_i(0,prop(gxtest_ignoreForTestCoverage,'0')).
+rule_i(0,prop('ObjectVisibility','KnowledgeBase')).
+rule_i(0,prop('FullyQualifiedName','DP_LoadProduct')).
+rule_i(0,prop('Folder',o(120,'Root Module'))).
+rule_i(0,prop('GenerateObject','-1')).
+rule_i(0,prop('SPC_WARNINGS_DISABLED','spc0096 spc0107 spc0142')).
+rule_i(0,prop(idConnectivitySupport,idInherit)).
+rule_i(0,prop('OutputCollectionName','ProductEQ1Collection')).
+rule_i(0,prop('OutputCollection','-1')).
+rule_i(0,prop('OutputSDT',o(0,'ProductEQ1'))).
+rule_i(0,prop(idINFER_SDT,idINFER_STRUCTURE_NO)).
+rule_i(0,prop('OBJECT_METADATA','')).
+rule_i(0,prop('CALL_PROTOCOL','INTERNAL')).
+rule_i(0,prop('IsMain','0')).
+rule_i(0,prop('Theme',o(102,'EP8ADCH_SHC_CMGI'))).
+rule_i(0,prop(idISWEBSERVICE,'0')).
+rule_i(0,prop('ObjDesc','DP_Load Product')).
+rule_i(0,prop('ObjName','DP_LoadProduct')).
+rule_i(0,rule([ a(22,[ 'Rfr','"Renovar"','5' ]) ],[],[],[])).
+rule_i(0,maingen(41)).
+rule_i(0,parm([ 'Gxm2rootcol' ],[])).
+rule_i(0,parmio([ [ 'Gxm2rootcol',out ] ])).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+attri_i('Gxm1producteq1',[ 'Gxm1producteq1',o('ProductEQ1'),0,0,'',0,'Gxm1producteq1','',6 ]).
+attri_i('Gxm2rootcol',[ 'Gxm2rootcol',o(objectcollection('ProductEQ1')),0,0,'',0,'Gxm2rootcol','',5 ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+break_i(1,rpt,0,[],[ [],[],[] ]).
+ 
+b_group_i(1,1,lit,0,1,0).
+ 
+b_line_i(3,1,1,cmd,3,[ t('',107,3,0),t('Gxm1producteq1',23,3,0),t(=,10,3,0),t([ 'ProductEQ1',[ t('(',0,3,0),t(')',4,3,0) ],n ],46,3,0) ]).
+b_line_i([ 3,1 ],1,1,cmd,3,[ t('',107,3,0),t([ t('Gxm2rootcol',23,3,0),t('add(',1,3,0) ],31,3,0),t('Gxm1producteq1',23,3,0),t(')',4,3,0) ]).
+b_line_i(5,1,1,cmd,5,[ t('',107,5,0),t([ t('Gxm1producteq1',23,5,0),t('Producteq1name',3,5,0) ],29,5,0),t(=,10,5,0),t('''Esmeralda ring''',3,5,0) ]).
+b_line_i(6,1,1,cmd,5,[ t('',107,6,0),t([ t('Gxm1producteq1',23,5,0),t('Producteq1description',3,5,0) ],29,5,0),t(=,10,5,0),t('''Beautiful esmeralda ring''',3,5,0) ]).
+b_line_i(7,1,1,cmd,5,[ t('',107,7,0),t([ t('Gxm1producteq1',23,5,0),t('Producteq1price',3,5,0) ],29,5,0),t(=,10,5,0),t('125.00',3,5,0) ]).
+b_line_i(8,1,1,cmd,5,[ t('',107,8,0),t([ t('Gxm1producteq1',23,5,0),t('Producteq1photo',3,5,0) ],29,5,0),t(=,10,5,0),t([ t(i(98,'a659cfa0-f914-471c-8ca1-46066eb1f307'),69,5,0),t('link(',1,5,0) ],31,5,0),t(')',4,5,0) ]).
+b_line_i(9,1,1,cmd,5,[ t('',107,9,0),t([ t('Gxm1producteq1',23,5,0),t('Categoryeq1id',3,5,0) ],29,5,0),t(=,10,5,0),t('2',3,5,0) ]).
+b_line_i(10,1,1,cmd,5,[ t('',107,10,0),t([ t('Gxm1producteq1',23,5,0),t('Sellereq1id',3,5,0) ],29,5,0),t(=,10,5,0),t('1',3,5,0) ]).
+b_line_i(11,1,1,cmd,5,[ t('',107,11,0),t([ t('Gxm1producteq1',23,5,0),t('Producteq1countryid',3,5,0) ],29,5,0),t(=,10,5,0),t('5',3,5,0) ]).
+b_line_i(12,1,1,cmd,5,[ t('',107,12,0),t([ t('Gxm1producteq1',23,5,0),t('Suppliereq1id',3,5,0) ],29,5,0),t(=,10,5,0),t('1',3,5,0) ]).
+b_line_i(14,1,1,cmd,5,[ t('',107,14,0),t('Gxm1producteq1',23,5,0),t(=,10,5,0),t([ 'ProductEQ1',[ t('(',0,14,0),t(')',4,14,0) ],n ],46,5,0) ]).
+b_line_i([ 14,1 ],1,1,cmd,5,[ t('',107,14,0),t([ t('Gxm2rootcol',23,14,0),t('add(',1,14,0) ],31,14,0),t('Gxm1producteq1',23,5,0),t(')',4,5,0) ]).
+b_line_i(16,1,1,cmd,7,[ t('',107,16,0),t([ t('Gxm1producteq1',23,7,0),t('Producteq1name',3,7,0) ],29,7,0),t(=,10,7,0),t('''Bracelet''',3,7,0) ]).
+b_line_i(17,1,1,cmd,7,[ t('',107,17,0),t([ t('Gxm1producteq1',23,7,0),t('Producteq1description',3,7,0) ],29,7,0),t(=,10,7,0),t('''Silver bracelet''',3,7,0) ]).
+b_line_i(18,1,1,cmd,7,[ t('',107,18,0),t([ t('Gxm1producteq1',23,7,0),t('Producteq1price',3,7,0) ],29,7,0),t(=,10,7,0),t('180.00',3,7,0) ]).
+b_line_i(19,1,1,cmd,7,[ t('',107,19,0),t([ t('Gxm1producteq1',23,7,0),t('Producteq1photo',3,7,0) ],29,7,0),t(=,10,7,0),t([ t(i(98,'c4c7a662-2390-4e3e-81bf-5326f57878e6'),69,7,0),t('link(',1,7,0) ],31,7,0),t(')',4,7,0) ]).
+b_line_i(20,1,1,cmd,7,[ t('',107,20,0),t([ t('Gxm1producteq1',23,7,0),t('Categoryeq1id',3,7,0) ],29,7,0),t(=,10,7,0),t('2',3,7,0) ]).
+b_line_i(21,1,1,cmd,7,[ t('',107,21,0),t([ t('Gxm1producteq1',23,7,0),t('Sellereq1id',3,7,0) ],29,7,0),t(=,10,7,0),t('2',3,7,0) ]).
+b_line_i(22,1,1,cmd,7,[ t('',107,22,0),t([ t('Gxm1producteq1',23,7,0),t('Producteq1countryid',3,7,0) ],29,7,0),t(=,10,7,0),t('2',3,7,0) ]).
+b_line_i(23,1,1,cmd,7,[ t('',107,23,0),t([ t('Gxm1producteq1',23,7,0),t('Suppliereq1id',3,7,0) ],29,7,0),t(=,10,7,0),t('2',3,7,0) ]).
+b_line_i(25,1,1,cmd,7,[ t('',107,25,0),t('Gxm1producteq1',23,7,0),t(=,10,7,0),t([ 'ProductEQ1',[ t('(',0,25,0),t(')',4,25,0) ],n ],46,7,0) ]).
+b_line_i([ 25,1 ],1,1,cmd,7,[ t('',107,25,0),t([ t('Gxm2rootcol',23,25,0),t('add(',1,25,0) ],31,25,0),t('Gxm1producteq1',23,7,0),t(')',4,7,0) ]).
+b_line_i(27,1,1,cmd,9,[ t('',107,27,0),t([ t('Gxm1producteq1',23,9,0),t('Producteq1name',3,9,0) ],29,9,0),t(=,10,9,0),t('''Girl boots''',3,9,0) ]).
+b_line_i(28,1,1,cmd,9,[ t('',107,28,0),t([ t('Gxm1producteq1',23,9,0),t('Producteq1description',3,9,0) ],29,9,0),t(=,10,9,0),t('''Fashion girl boots''',3,9,0) ]).
+b_line_i(29,1,1,cmd,9,[ t('',107,29,0),t([ t('Gxm1producteq1',23,9,0),t('Producteq1price',3,9,0) ],29,9,0),t(=,10,9,0),t('85.00',3,9,0) ]).
+b_line_i(30,1,1,cmd,9,[ t('',107,30,0),t([ t('Gxm1producteq1',23,9,0),t('Producteq1photo',3,9,0) ],29,9,0),t(=,10,9,0),t([ t(i(98,'44e53972-5590-4e88-beb7-bfc0ed78427c'),69,9,0),t('link(',1,9,0) ],31,9,0),t(')',4,9,0) ]).
+b_line_i(31,1,1,cmd,9,[ t('',107,31,0),t([ t('Gxm1producteq1',23,9,0),t('Categoryeq1id',3,9,0) ],29,9,0),t(=,10,9,0),t('1',3,9,0) ]).
+b_line_i(32,1,1,cmd,9,[ t('',107,32,0),t([ t('Gxm1producteq1',23,9,0),t('Sellereq1id',3,9,0) ],29,9,0),t(=,10,9,0),t('3',3,9,0) ]).
+b_line_i(33,1,1,cmd,9,[ t('',107,33,0),t([ t('Gxm1producteq1',23,9,0),t('Producteq1countryid',3,9,0) ],29,9,0),t(=,10,9,0),t('4',3,9,0) ]).
+b_line_i(34,1,1,cmd,9,[ t('',107,34,0),t([ t('Gxm1producteq1',23,9,0),t('Suppliereq1id',3,9,0) ],29,9,0),t(=,10,9,0),t('3',3,9,0) ]).
+b_line_i(36,1,1,cmd,9,[ t('',107,36,0),t('Gxm1producteq1',23,9,0),t(=,10,9,0),t([ 'ProductEQ1',[ t('(',0,36,0),t(')',4,36,0) ],n ],46,9,0) ]).
+b_line_i([ 36,1 ],1,1,cmd,9,[ t('',107,36,0),t([ t('Gxm2rootcol',23,36,0),t('add(',1,36,0) ],31,36,0),t('Gxm1producteq1',23,9,0),t(')',4,9,0) ]).
+b_line_i(38,1,1,cmd,11,[ t('',107,38,0),t([ t('Gxm1producteq1',23,11,0),t('Producteq1name',3,11,0) ],29,11,0),t(=,10,11,0),t('''Ball''',3,11,0) ]).
+b_line_i(39,1,1,cmd,11,[ t('',107,39,0),t([ t('Gxm1producteq1',23,11,0),t('Producteq1description',3,11,0) ],29,11,0),t(=,10,11,0),t('''Soccer ball''',3,11,0) ]).
+b_line_i(40,1,1,cmd,11,[ t('',107,40,0),t([ t('Gxm1producteq1',23,11,0),t('Producteq1price',3,11,0) ],29,11,0),t(=,10,11,0),t('24.00',3,11,0) ]).
+b_line_i(41,1,1,cmd,11,[ t('',107,41,0),t([ t('Gxm1producteq1',23,11,0),t('Producteq1photo',3,11,0) ],29,11,0),t(=,10,11,0),t([ t(i(98,'bb7b85e0-ad55-4d6a-a126-b08bd589c13a'),69,11,0),t('link(',1,11,0) ],31,11,0),t(')',4,11,0) ]).
+b_line_i(42,1,1,cmd,11,[ t('',107,42,0),t([ t('Gxm1producteq1',23,11,0),t('Categoryeq1id',3,11,0) ],29,11,0),t(=,10,11,0),t('3',3,11,0) ]).
+b_line_i(43,1,1,cmd,11,[ t('',107,43,0),t([ t('Gxm1producteq1',23,11,0),t('Sellereq1id',3,11,0) ],29,11,0),t(=,10,11,0),t('4',3,11,0) ]).
+b_line_i(44,1,1,cmd,11,[ t('',107,44,0),t([ t('Gxm1producteq1',23,11,0),t('Producteq1countryid',3,11,0) ],29,11,0),t(=,10,11,0),t('2',3,11,0) ]).
+b_line_i(45,1,1,cmd,11,[ t('',107,45,0),t([ t('Gxm1producteq1',23,11,0),t('Suppliereq1id',3,11,0) ],29,11,0),t(=,10,11,0),t('4',3,11,0) ]).
+b_line_i(47,1,1,cmd,11,[ t('',107,47,0),t('Gxm1producteq1',23,11,0),t(=,10,11,0),t([ 'ProductEQ1',[ t('(',0,47,0),t(')',4,47,0) ],n ],46,11,0) ]).
+b_line_i([ 47,1 ],1,1,cmd,11,[ t('',107,47,0),t([ t('Gxm2rootcol',23,47,0),t('add(',1,47,0) ],31,47,0),t('Gxm1producteq1',23,11,0),t(')',4,11,0) ]).
+b_line_i(49,1,1,cmd,13,[ t('',107,49,0),t([ t('Gxm1producteq1',23,13,0),t('Producteq1name',3,13,0) ],29,13,0),t(=,10,13,0),t('''Blood pressure meter''',3,13,0) ]).
+b_line_i(50,1,1,cmd,13,[ t('',107,50,0),t([ t('Gxm1producteq1',23,13,0),t('Producteq1description',3,13,0) ],29,13,0),t(=,10,13,0),t('''Digital blood pressure meter''',3,13,0) ]).
+b_line_i(51,1,1,cmd,13,[ t('',107,51,0),t([ t('Gxm1producteq1',23,13,0),t('Producteq1price',3,13,0) ],29,13,0),t(=,10,13,0),t('130.00',3,13,0) ]).
+b_line_i(52,1,1,cmd,13,[ t('',107,52,0),t([ t('Gxm1producteq1',23,13,0),t('Producteq1photo',3,13,0) ],29,13,0),t(=,10,13,0),t([ t(i(98,'547bc77b-629c-498a-9d8b-ca8303f5e5e8'),69,13,0),t('link(',1,13,0) ],31,13,0),t(')',4,13,0) ]).
+b_line_i(53,1,1,cmd,13,[ t('',107,53,0),t([ t('Gxm1producteq1',23,13,0),t('Categoryeq1id',3,13,0) ],29,13,0),t(=,10,13,0),t('5',3,13,0) ]).
+b_line_i(54,1,1,cmd,13,[ t('',107,54,0),t([ t('Gxm1producteq1',23,13,0),t('Sellereq1id',3,13,0) ],29,13,0),t(=,10,13,0),t('3',3,13,0) ]).
+b_line_i(55,1,1,cmd,13,[ t('',107,55,0),t([ t('Gxm1producteq1',23,13,0),t('Producteq1countryid',3,13,0) ],29,13,0),t(=,10,13,0),t('5',3,13,0) ]).
+b_line_i(56,1,1,cmd,13,[ t('',107,56,0),t([ t('Gxm1producteq1',23,13,0),t('Suppliereq1id',3,13,0) ],29,13,0),t(=,10,13,0),t('5',3,13,0) ]).
+ 
+ 
+ 
+ 
+ 
+ 
+page_layout_i([ 66,0,6 ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+struct_dt_i([ 0,2,0 ],name,'ProductEQ1').
+struct_dt_i([ 0,2,0 ],namespace,'EP8ADCH_SHC_CMGI').
+struct_dt_i([ 0,2,0 ],significantName,'ProductEQ1').
+struct_dt_i([ 0,2,0 ],'ObjName','ProductEQ1').
+struct_dt_i([ 0,2,0 ],'ObjDesc','').
+struct_dt_i([ 0,2,0 ],'ExternalName','ProductEQ1').
+struct_dt_i([ 0,2,0 ],'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_i([ 0,2,0 ],key,[ 9 ]).
+struct_dt_i([ 0,2,0 ],lvl,7).
+struct_dt_i([ 26,1,0 ],name,'GeneXus\Common\Messages').
+struct_dt_i([ 26,1,0 ],namespace,'GeneXus').
+struct_dt_i([ 26,1,0 ],'ObjName','Messages').
+struct_dt_i([ 26,1,0 ],'ObjDesc','Messages').
+struct_dt_i([ 26,1,0 ],'ExternalName','Messages').
+struct_dt_i([ 26,1,0 ],'ExternalNamespace','GeneXus').
+struct_dt_i([ 26,1,0 ],'JsonInputFormat','JsonInputWrapped').
+struct_dt_i([ 26,1,0 ],collection,'True').
+struct_dt_i([ 26,1,0 ],datatype,[ 26,1,1 ]).
+struct_dt_i([ 26,1,0 ],'CollectionItemName','Message').
+struct_dt_i([ 26,1,0 ],'XmlName','').
+struct_dt_i([ 26,1,0 ],'XmlCollectionItemName','').
+struct_dt_i([ 26,1,0 ],'XmlNamespace','').
+struct_dt_i([ 26,1,0 ],'CollectionSerialization',idXmlCollectionWrapped).
+struct_dt_i([ 26,1,0 ],'XmlInclude',idXmlIncludeAlways).
+struct_dt_i([ 26,1,0 ],'JsonName','').
+struct_dt_i([ 26,1,0 ],'JsonInclude',idJsonNoProperty).
+struct_dt_i([ 26,1,0 ],'JsonCollectionSerialization',idXmlCollectionWrapped).
+struct_dt_i([ 26,1,0 ],isexternal,'True').
+struct_dt_i([ 26,1,1 ],name,'Message').
+struct_dt_i([ 26,1,1 ],namespace,'GeneXus.Messages').
+struct_dt_i([ 0,2,0 ],fullname,'ProductEQ1').
+struct_dt_i([ 26,1,0 ],fullname,'GeneXus\Common\Messages').
+struct_dt_i([ 26,1,1 ],fullname,'GeneXus\Common\Messages.Message').
+struct_dt_i([ 0,2,0 ],camelname,'Producteq1').
+struct_dt_i([ 26,1,0 ],camelname,'Genexus\common\messages').
+struct_dt_i([ 26,1,1 ],camelname,'Message').
+ 
+struct_dt_elem_i([ 0,2,0 ],1,name,'Producteq1id').
+struct_dt_elem_i([ 0,2,0 ],1,camelname,'ProductEQ1Id').
+struct_dt_elem_i([ 0,2,0 ],1,length,4).
+struct_dt_elem_i([ 0,2,0 ],1,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],1,sign,0).
+struct_dt_elem_i([ 0,2,0 ],1,type,[ 4,4,0 ]).
+struct_dt_elem_i([ 0,2,0 ],1,pic,'ZZZ9').
+struct_dt_elem_i([ 0,2,0 ],1,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],1,attributeid,'9').
+struct_dt_elem_i([ 0,2,0 ],1,'ExternalName','ProductEQ1Id').
+struct_dt_elem_i([ 0,2,0 ],1,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],2,name,'Producteq1name').
+struct_dt_elem_i([ 0,2,0 ],2,camelname,'ProductEQ1Name').
+struct_dt_elem_i([ 0,2,0 ],2,length,80).
+struct_dt_elem_i([ 0,2,0 ],2,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],2,type,[ 5,80,0 ]).
+struct_dt_elem_i([ 0,2,0 ],2,pic,'').
+struct_dt_elem_i([ 0,2,0 ],2,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],2,attributeid,'11').
+struct_dt_elem_i([ 0,2,0 ],2,'ExternalName','ProductEQ1Name').
+struct_dt_elem_i([ 0,2,0 ],2,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],3,name,'Producteq1description').
+struct_dt_elem_i([ 0,2,0 ],3,camelname,'ProductEQ1Description').
+struct_dt_elem_i([ 0,2,0 ],3,length,200).
+struct_dt_elem_i([ 0,2,0 ],3,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],3,type,[ 5,200,0 ]).
+struct_dt_elem_i([ 0,2,0 ],3,pic,'').
+struct_dt_elem_i([ 0,2,0 ],3,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],3,attributeid,'28').
+struct_dt_elem_i([ 0,2,0 ],3,'ExternalName','ProductEQ1Description').
+struct_dt_elem_i([ 0,2,0 ],3,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],4,name,'Producteq1price').
+struct_dt_elem_i([ 0,2,0 ],4,camelname,'ProductEQ1Price').
+struct_dt_elem_i([ 0,2,0 ],4,length,10).
+struct_dt_elem_i([ 0,2,0 ],4,decimals,2).
+struct_dt_elem_i([ 0,2,0 ],4,sign,0).
+struct_dt_elem_i([ 0,2,0 ],4,type,[ 4,10,2 ]).
+struct_dt_elem_i([ 0,2,0 ],4,pic,'ZZZZZZ9.99').
+struct_dt_elem_i([ 0,2,0 ],4,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],4,attributeid,'29').
+struct_dt_elem_i([ 0,2,0 ],4,'ExternalName','ProductEQ1Price').
+struct_dt_elem_i([ 0,2,0 ],4,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],5,name,'Producteq1photo').
+struct_dt_elem_i([ 0,2,0 ],5,camelname,'ProductEQ1Photo').
+struct_dt_elem_i([ 0,2,0 ],5,length,4).
+struct_dt_elem_i([ 0,2,0 ],5,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],5,type,[ 7,4,0 ]).
+struct_dt_elem_i([ 0,2,0 ],5,pic,'').
+struct_dt_elem_i([ 0,2,0 ],5,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],5,attributeid,'30').
+struct_dt_elem_i([ 0,2,0 ],5,'ExternalName','ProductEQ1Photo').
+struct_dt_elem_i([ 0,2,0 ],5,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],6,name,'Producteq1photo_gxi').
+struct_dt_elem_i([ 0,2,0 ],6,camelname,'ProductEQ1Photo_GXI').
+struct_dt_elem_i([ 0,2,0 ],6,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],6,isadd,'True').
+struct_dt_elem_i([ 0,2,0 ],6,length,2048).
+struct_dt_elem_i([ 0,2,0 ],6,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],6,type,[ 13,2048,0 ]).
+struct_dt_elem_i([ 0,2,0 ],7,name,'Sellereq1id').
+struct_dt_elem_i([ 0,2,0 ],7,camelname,'SellerEQ1Id').
+struct_dt_elem_i([ 0,2,0 ],7,length,4).
+struct_dt_elem_i([ 0,2,0 ],7,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],7,sign,0).
+struct_dt_elem_i([ 0,2,0 ],7,type,[ 4,4,0 ]).
+struct_dt_elem_i([ 0,2,0 ],7,pic,'ZZZ9').
+struct_dt_elem_i([ 0,2,0 ],7,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],7,attributeid,'8').
+struct_dt_elem_i([ 0,2,0 ],7,'ExternalName','SellerEQ1Id').
+struct_dt_elem_i([ 0,2,0 ],7,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],8,name,'Sellereq1name').
+struct_dt_elem_i([ 0,2,0 ],8,camelname,'SellerEQ1Name').
+struct_dt_elem_i([ 0,2,0 ],8,length,50).
+struct_dt_elem_i([ 0,2,0 ],8,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],8,type,[ 5,50,0 ]).
+struct_dt_elem_i([ 0,2,0 ],8,pic,'').
+struct_dt_elem_i([ 0,2,0 ],8,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],8,attributeid,'24').
+struct_dt_elem_i([ 0,2,0 ],8,'ExternalName','SellerEQ1Name').
+struct_dt_elem_i([ 0,2,0 ],8,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],9,name,'Sellereq1photo').
+struct_dt_elem_i([ 0,2,0 ],9,camelname,'SellerEQ1Photo').
+struct_dt_elem_i([ 0,2,0 ],9,length,4).
+struct_dt_elem_i([ 0,2,0 ],9,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],9,type,[ 7,4,0 ]).
+struct_dt_elem_i([ 0,2,0 ],9,pic,'').
+struct_dt_elem_i([ 0,2,0 ],9,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],9,attributeid,'25').
+struct_dt_elem_i([ 0,2,0 ],9,'ExternalName','SellerEQ1Photo').
+struct_dt_elem_i([ 0,2,0 ],9,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],10,name,'Sellereq1photo_gxi').
+struct_dt_elem_i([ 0,2,0 ],10,camelname,'SellerEQ1Photo_GXI').
+struct_dt_elem_i([ 0,2,0 ],10,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],10,isadd,'True').
+struct_dt_elem_i([ 0,2,0 ],10,length,2048).
+struct_dt_elem_i([ 0,2,0 ],10,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],10,type,[ 13,2048,0 ]).
+struct_dt_elem_i([ 0,2,0 ],11,name,'Suppliereq1id').
+struct_dt_elem_i([ 0,2,0 ],11,camelname,'SupplierEQ1Id').
+struct_dt_elem_i([ 0,2,0 ],11,length,4).
+struct_dt_elem_i([ 0,2,0 ],11,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],11,sign,0).
+struct_dt_elem_i([ 0,2,0 ],11,type,[ 4,4,0 ]).
+struct_dt_elem_i([ 0,2,0 ],11,pic,'ZZZ9').
+struct_dt_elem_i([ 0,2,0 ],11,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],11,attributeid,'7').
+struct_dt_elem_i([ 0,2,0 ],11,'ExternalName','SupplierEQ1Id').
+struct_dt_elem_i([ 0,2,0 ],11,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],12,name,'Suppliereq1name').
+struct_dt_elem_i([ 0,2,0 ],12,camelname,'SupplierEQ1Name').
+struct_dt_elem_i([ 0,2,0 ],12,length,100).
+struct_dt_elem_i([ 0,2,0 ],12,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],12,type,[ 5,100,0 ]).
+struct_dt_elem_i([ 0,2,0 ],12,pic,'').
+struct_dt_elem_i([ 0,2,0 ],12,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],12,attributeid,'20').
+struct_dt_elem_i([ 0,2,0 ],12,'ExternalName','SupplierEQ1Name').
+struct_dt_elem_i([ 0,2,0 ],12,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],13,name,'Countryeq1id').
+struct_dt_elem_i([ 0,2,0 ],13,camelname,'CountryEQ1Id').
+struct_dt_elem_i([ 0,2,0 ],13,length,4).
+struct_dt_elem_i([ 0,2,0 ],13,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],13,sign,0).
+struct_dt_elem_i([ 0,2,0 ],13,type,[ 4,4,0 ]).
+struct_dt_elem_i([ 0,2,0 ],13,pic,'ZZZ9').
+struct_dt_elem_i([ 0,2,0 ],13,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],13,attributeid,'3').
+struct_dt_elem_i([ 0,2,0 ],13,'ExternalName','CountryEQ1Id').
+struct_dt_elem_i([ 0,2,0 ],13,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],14,name,'Countryeq1name').
+struct_dt_elem_i([ 0,2,0 ],14,camelname,'CountryEQ1Name').
+struct_dt_elem_i([ 0,2,0 ],14,length,50).
+struct_dt_elem_i([ 0,2,0 ],14,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],14,type,[ 5,50,0 ]).
+struct_dt_elem_i([ 0,2,0 ],14,pic,'').
+struct_dt_elem_i([ 0,2,0 ],14,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],14,attributeid,'4').
+struct_dt_elem_i([ 0,2,0 ],14,'ExternalName','CountryEQ1Name').
+struct_dt_elem_i([ 0,2,0 ],14,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],15,name,'Producteq1countryid').
+struct_dt_elem_i([ 0,2,0 ],15,camelname,'ProductEQ1CountryId').
+struct_dt_elem_i([ 0,2,0 ],15,length,4).
+struct_dt_elem_i([ 0,2,0 ],15,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],15,sign,0).
+struct_dt_elem_i([ 0,2,0 ],15,type,[ 4,4,0 ]).
+struct_dt_elem_i([ 0,2,0 ],15,pic,'ZZZ9').
+struct_dt_elem_i([ 0,2,0 ],15,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],15,attributeid,'10').
+struct_dt_elem_i([ 0,2,0 ],15,'ExternalName','ProductEQ1CountryId').
+struct_dt_elem_i([ 0,2,0 ],15,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],16,name,'Producteq1countryname').
+struct_dt_elem_i([ 0,2,0 ],16,camelname,'ProductEQ1CountryName').
+struct_dt_elem_i([ 0,2,0 ],16,length,50).
+struct_dt_elem_i([ 0,2,0 ],16,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],16,type,[ 5,50,0 ]).
+struct_dt_elem_i([ 0,2,0 ],16,pic,'').
+struct_dt_elem_i([ 0,2,0 ],16,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],16,attributeid,'42').
+struct_dt_elem_i([ 0,2,0 ],16,'ExternalName','ProductEQ1CountryName').
+struct_dt_elem_i([ 0,2,0 ],16,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],17,name,'Categoryeq1id').
+struct_dt_elem_i([ 0,2,0 ],17,camelname,'CategoryEQ1Id').
+struct_dt_elem_i([ 0,2,0 ],17,length,4).
+struct_dt_elem_i([ 0,2,0 ],17,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],17,sign,0).
+struct_dt_elem_i([ 0,2,0 ],17,type,[ 4,4,0 ]).
+struct_dt_elem_i([ 0,2,0 ],17,pic,'ZZZ9').
+struct_dt_elem_i([ 0,2,0 ],17,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],17,attributeid,'1').
+struct_dt_elem_i([ 0,2,0 ],17,'ExternalName','CategoryEQ1Id').
+struct_dt_elem_i([ 0,2,0 ],17,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 0,2,0 ],18,name,'Categoryeq1name').
+struct_dt_elem_i([ 0,2,0 ],18,camelname,'CategoryEQ1Name').
+struct_dt_elem_i([ 0,2,0 ],18,length,50).
+struct_dt_elem_i([ 0,2,0 ],18,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],18,type,[ 5,50,0 ]).
+struct_dt_elem_i([ 0,2,0 ],18,pic,'').
+struct_dt_elem_i([ 0,2,0 ],18,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],18,attributeid,'2').
+struct_dt_elem_i([ 0,2,0 ],18,'ExternalName','CategoryEQ1Name').
+struct_dt_elem_i([ 0,2,0 ],18,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 26,1,1 ],1,name,'Id').
+struct_dt_elem_i([ 26,1,1 ],1,camelname,'Id').
+struct_dt_elem_i([ 26,1,1 ],1,length,128).
+struct_dt_elem_i([ 26,1,1 ],1,decimals,0).
+struct_dt_elem_i([ 26,1,1 ],1,type,[ 13,128,0 ]).
+struct_dt_elem_i([ 26,1,1 ],1,pic,'').
+struct_dt_elem_i([ 26,1,1 ],1,collection,'False').
+struct_dt_elem_i([ 26,1,1 ],1,'ExternalName','Id').
+struct_dt_elem_i([ 26,1,1 ],1,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 26,1,1 ],1,'XmlType','Element').
+struct_dt_elem_i([ 26,1,1 ],1,'XmlName','').
+struct_dt_elem_i([ 26,1,1 ],1,'XmlNamespace','').
+struct_dt_elem_i([ 26,1,1 ],1,soaptype,'').
+struct_dt_elem_i([ 26,1,1 ],1,'XmlInclude',idXmlIncludeAlways).
+struct_dt_elem_i([ 26,1,1 ],1,'JsonName','').
+struct_dt_elem_i([ 26,1,1 ],1,'JsonInclude',idJsonEmpty).
+struct_dt_elem_i([ 26,1,1 ],2,name,'Type').
+struct_dt_elem_i([ 26,1,1 ],2,camelname,'Type').
+struct_dt_elem_i([ 26,1,1 ],2,basedon,7).
+struct_dt_elem_i([ 26,1,1 ],2,length,2).
+struct_dt_elem_i([ 26,1,1 ],2,decimals,0).
+struct_dt_elem_i([ 26,1,1 ],2,sign,0).
+struct_dt_elem_i([ 26,1,1 ],2,type,[ 4,2,0 ]).
+struct_dt_elem_i([ 26,1,1 ],2,pic,'Z9').
+struct_dt_elem_i([ 26,1,1 ],2,collection,'False').
+struct_dt_elem_i([ 26,1,1 ],2,'ExternalName','Type').
+struct_dt_elem_i([ 26,1,1 ],2,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 26,1,1 ],2,'XmlType','Element').
+struct_dt_elem_i([ 26,1,1 ],2,'XmlName','').
+struct_dt_elem_i([ 26,1,1 ],2,'XmlNamespace','').
+struct_dt_elem_i([ 26,1,1 ],2,soaptype,'').
+struct_dt_elem_i([ 26,1,1 ],2,'XmlInclude',idXmlIncludeAlways).
+struct_dt_elem_i([ 26,1,1 ],2,'JsonName','').
+struct_dt_elem_i([ 26,1,1 ],2,'JsonInclude',idJsonEmpty).
+struct_dt_elem_i([ 26,1,1 ],3,name,'Description').
+struct_dt_elem_i([ 26,1,1 ],3,camelname,'Description').
+struct_dt_elem_i([ 26,1,1 ],3,length,256).
+struct_dt_elem_i([ 26,1,1 ],3,decimals,0).
+struct_dt_elem_i([ 26,1,1 ],3,type,[ 13,256,0 ]).
+struct_dt_elem_i([ 26,1,1 ],3,pic,'').
+struct_dt_elem_i([ 26,1,1 ],3,collection,'False').
+struct_dt_elem_i([ 26,1,1 ],3,'ExternalName','Description').
+struct_dt_elem_i([ 26,1,1 ],3,'ExternalNamespace','EP8ADCH_SHC_CMGI').
+struct_dt_elem_i([ 26,1,1 ],3,'XmlType','Element').
+struct_dt_elem_i([ 26,1,1 ],3,'XmlName','').
+struct_dt_elem_i([ 26,1,1 ],3,'XmlNamespace','').
+struct_dt_elem_i([ 26,1,1 ],3,soaptype,'').
+struct_dt_elem_i([ 26,1,1 ],3,'XmlInclude',idXmlIncludeAlways).
+struct_dt_elem_i([ 26,1,1 ],3,'JsonName','').
+struct_dt_elem_i([ 26,1,1 ],3,'JsonInclude',idJsonEmpty).
+struct_dt_elem_i([ 26,1,1 ],2,pic,'ZZZ9').
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+pgm_callprotocol_i(mnproc,7,'DP_LOADPRODUCT','INTERNAL','').
+ 
+ 
+ 
+ 
+ 
+module_info_i('GeneXus\Common','CSHARP_NAME_SPACE','GeneXus.Core').
+module_info_i('GeneXus\Common','AssemblyName','GeneXus.dll').
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

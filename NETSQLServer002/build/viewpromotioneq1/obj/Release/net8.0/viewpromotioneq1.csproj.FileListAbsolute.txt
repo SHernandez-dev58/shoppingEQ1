@@ -1,0 +1,7 @@
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\viewpromotioneq1\bin\Release\net8.0\viewpromotioneq1.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\viewpromotioneq1\obj\Release\net8.0\viewpromotioneq1.csproj.AssemblyReference.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\viewpromotioneq1\obj\Release\net8.0\viewpromotioneq1.GeneratedMSBuildEditorConfig.editorconfig
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\viewpromotioneq1\obj\Release\net8.0\viewpromotioneq1.csproj.CoreCompileInputs.cache
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\viewpromotioneq1\obj\Release\net8.0\viewpromotioneq1.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\viewpromotioneq1\obj\Release\net8.0\refint\viewpromotioneq1.dll
+C:\KBs\EP8.ADCH_SHC_CMGI\NETSQLServer002\build\viewpromotioneq1\obj\Release\net8.0\ref\viewpromotioneq1.dll
